@@ -3,6 +3,8 @@
 Bu proje, HBB ve BRCA1 genlerindeki bir mutasyonun zararlı olup olmadığını
 **evrimsel korunum** bilgisiyle tahmin eden bir makine öğrenmesi modeli geliştirir.
 
+**Web sitesi:** https://evrimsel-korunum-mutasyon.vercel.app
+
 ## Temel fikir
 
 Aynı geni 6 türde (insan, şempanze, fare, inek, domuz, at) alt alta dizeriz.
@@ -51,8 +53,9 @@ At         KGPSQ C PLCKN    RQSFA L FSNPG
             │                           ilişkiyi öğrenir, başarısını ölçer
             │
             ▼
- ADIM 5  adim5_uygulama.py              Web uygulaması (Streamlit): kullanıcının girdiği
-                                        mutasyona Model A'nın risk skorunu gösterir
+ ADIM 5  index.html + web/              Web sitesi (Vercel): kullanıcının girdiği mutasyona
+         adim5_uygulama.py              Model A'nın risk skorunu gösterir. Python dosyası
+                                        aynı arayüzün Streamlit sürümüdür.
 ```
 
 ## Dosyalar
@@ -70,8 +73,11 @@ At         KGPSQ C PLCKN    RQSFA L FSNPG
 | `sonuclar/roc_egrisi.png`, `sonuclar/ozellik_onemi.png` | Rapor için grafikler |
 | `sonuclar/*_risk_skorlari.csv` | Gendeki olası her tek harf mutasyonunun risk skoru (0–1, Model A) |
 | `modeller/model_A.joblib`, `modeller/model_B.joblib` | Tüm veriyle eğitilmiş son modeller |
-| `adim5_uygulama.py` | Web uygulaması (Streamlit) |
-| `.streamlit/config.toml` | Uygulamanın görünümü (sade, beyaz tema) |
+| `index.html` | Web sitesinin sayfası (Vercel'de açılan) |
+| `web/stil.css` | Web sitesinin görünümü (sade, beyaz tema) |
+| `web/uygulama.js` | Web sitesinin çalışma mantığı: tabloları okur, sonucu ve grafiği çizer |
+| `adim5_uygulama.py` | Aynı arayüzün Streamlit sürümü (bilgisayarda çalıştırmak için) |
+| `.streamlit/config.toml` | Streamlit sürümünün görünümü |
 | `veri/BRCA1_clustalo_nukleotid.fasta` | BRCA1 için Clustal Omega çıktısı (6 tür) |
 | `veri/HBB_CDS_diziler.fasta` | HBB için 6 türün kodlayan dizileri (CDS) |
 | `veri/BRCA1_kodon_hizalama.fasta` | Adım 1'in BRCA1 çıktısı |
@@ -258,16 +264,21 @@ mutasyonunun skoru var. ClinVar'da sınıfı bilinen mutasyonların skoru, onlar
 görmemiş modelden (çapraz doğrulama) geliyor; diğerlerininki tüm veriyle eğitilmiş son
 modelden. Hangisinin kullanıldığı `skor_kaynagi` sütununda yazıyor.
 
-### Adım 5: `adim5_uygulama.py` (web uygulaması)
+### Adım 5: Web sitesi (`index.html`, `web/stil.css`, `web/uygulama.js`)
 
-**Streamlit nedir?** Python kodunu web sayfasına çeviren ücretsiz bir kütüphane. Kodda
-`st.text_input(...)` yazınca sayfada bir yazı kutusu, `st.dataframe(...)` yazınca bir tablo
-çıkar. HTML ya da JavaScript bilmeye gerek kalmaz.
+**Site nerede?** https://evrimsel-korunum-mutasyon.vercel.app adresinde yayında. Vercel, GitHub'daki bu repoya bağlı:
+GitHub'a yeni bir değişiklik yüklendiğinde site kendiliğinden güncellenir.
 
-**Uygulama ne yapıyor?** Kullanıcı geni (HBB ya da BRCA1) seçer ve iki yoldan birini kullanır:
+| Dosya | Görevi |
+|---|---|
+| `index.html` | Sayfanın iskeleti: başlık, seçim düğmeleri, yazı kutuları, sonuç alanı |
+| `web/stil.css` | Görünüm: renkler, yazı tipleri, telefon ekranına uyum |
+| `web/uygulama.js` | Çalışma mantığı: tabloları okur, mutasyonu bulur, sonucu ve grafiği çizer |
+
+**Site ne yapıyor?** Kullanıcı geni (HBB ya da BRCA1) seçer ve iki yoldan birini kullanır:
 
 - **Mutasyon adı:** ör. `c.181T>G`
-- **DNA dizisi:** Kodlayan diziyi (CDS) yapıştırır. Uygulama diziyi insan dizisiyle harf
+- **DNA dizisi:** Kodlayan diziyi (CDS) yapıştırır. Site diziyi insan dizisiyle harf
   harf karşılaştırıp mutasyonları bulur. "Örnek dizi yükle" düğmesi denemek için hazır bir
   dizi koyar.
 
@@ -275,37 +286,49 @@ Her mutasyon için risk skoru (0–1), risk düzeyi, ClinVar sınıfı, skorun n
 cümleler, 6 türün o bölgedeki amino asitleri ve gen boyunca korunum grafiği gösterilir.
 
 **Model her seferinde çalışıyor mu?** Hayır. Adım 4'te gendeki olası bütün tek harf
-mutasyonlarının skoru önceden hesaplandı. Uygulama bu tablodan okuyor, bu yüzden hızlı.
+mutasyonlarının skoru önceden hesaplandı. Site `sonuclar/<GEN>_risk_skorlari.csv` ve
+`sonuclar/<GEN>_pozisyon_korunum.csv` tablolarını tarayıcıya indirip oradan okuyor. Bu
+yüzden sunucuda Python çalışması gerekmiyor ve site hızlı.
 
 Risk düzeyleri: 0,7 ve üstü **yüksek**, 0,3–0,7 **orta**, 0,3'ün altı **düşük**.
 
+`web/uygulama.js` içindeki fonksiyonlar (parantez içinde Python sürümündeki karşılığı):
+
 | Fonksiyon | Ne yapar |
 |---|---|
-| `verileri_oku` | Risk skorlarını ve korunum tablosunu okur, insan dizisini oluşturur |
-| `mutasyon_adi_kontrol` | Yazılan mutasyon adının biçimini ve insan dizisiyle uyumunu kontrol eder |
-| `dizi_temizle`, `dizideki_mutasyonlar` | Yapıştırılan diziyi temizler, insan dizisiyle karşılaştırıp farkları bulur |
-| `ornek_dizi_yukle` | İnsan dizisine iki örnek mutasyon ekleyip yazı kutusuna koyar |
-| `tur_penceresi` | 6 türün mutasyon çevresindeki amino asitlerini tablo olarak hazırlar |
-| `korunum_grafigi` | Gen boyunca bölgesel korunum grafiğini çizer |
-| `mutasyon_ayrintisi` | Seçilen mutasyonun skorunu, açıklamasını, tablosunu ve grafiğini gösterir |
+| `verileriOku` (`verileri_oku`) | Risk skorlarını ve korunum tablosunu indirir, insan dizisini oluşturur |
+| `mutasyonAdiKontrol` (`mutasyon_adi_kontrol`) | Yazılan mutasyon adının biçimini ve insan dizisiyle uyumunu kontrol eder |
+| `diziTemizle`, `dizidekiMutasyonlar` (`dizi_temizle`, `dizideki_mutasyonlar`) | Yapıştırılan diziyi temizler, insan dizisiyle karşılaştırıp farkları bulur |
+| `ornekDiziYukle` (`ornek_dizi_yukle`) | İnsan dizisine iki örnek mutasyon ekleyip yazı kutusuna koyar |
+| `turPenceresi` (`tur_penceresi`) | 6 türün mutasyon çevresindeki amino asitlerini tablo olarak hazırlar |
+| `korunumGrafigi` (`korunum_grafigi`) | Gen boyunca bölgesel korunum grafiğini çizer; fareyle üzerine gelince değeri gösterir |
+| `mutasyonAyrintisi` (`mutasyon_ayrintisi`) | Seçilen mutasyonun skorunu, açıklamasını, tablosunu ve grafiğini gösterir |
+| `ekraniGuncelle` | Her seçimde sayfayı baştan çizer (Streamlit'in her tıklamada kodu baştan çalıştırmasının karşılığı) |
 
-**Bilgisayarda çalıştırmak için:**
+**Neden bir de Python sürümü var?** Vercel, Streamlit uygulamalarını çalıştıramıyor, çünkü
+Streamlit sürekli açık duran bir Python sunucusu istiyor. Bu yüzden internetteki site
+HTML/JavaScript ile yazıldı. `adim5_uygulama.py` aynı arayüzün Python (Streamlit) sürümü;
+ikisi aynı tabloları okuyup aynı sonuçları gösteriyor.
+
+**Bilgisayarda denemek için:**
 
 ```
-pip install -r requirements.txt
+python -m http.server 8000          # web sitesi: tarayıcıda http://localhost:8000 adresini aç
+
+pip install -r requirements.txt     # Streamlit sürümü
 streamlit run adim5_uygulama.py
 ```
 
-**İnternette yayınlamak için (Streamlit Community Cloud, ücretsiz):**
+`index.html` dosyasına çift tıklayarak açınca tarayıcı tabloları okumaya izin vermez. Bu
+yüzden ilk satırdaki küçük sunucu gerekiyor.
 
-1. share.streamlit.io adresine gidip GitHub hesabıyla giriş yap.
-2. Sağ üstteki **Create app** düğmesine bas ve GitHub'daki bir uygulamayı yayınlamayı seç.
-3. Repository olarak bu repoyu, branch olarak `main`'i, dosya yolu olarak
-   `adim5_uygulama.py`'yi seç.
-4. İstersen **App URL** kısmında adresi belirle (ör. evrimsel-korunum.streamlit.app),
-   sonra **Deploy**'a bas. Birkaç dakika sonra uygulama bu adreste açılır.
+**Vercel'de yayınlama (bir kez yapılır):**
 
-GitHub'a yeni dosya yüklendiğinde uygulama kendiliğinden güncellenir.
+1. vercel.com'a GitHub hesabıyla giriş yap.
+2. **Add New → Project** de, listeden bu repoyu seçip **Import**'a bas. Repo listede yoksa
+   "Adjust GitHub App Permissions" ile Vercel'e bu repo için izin ver.
+3. Framework Preset olarak **Other** kalsın, başka ayar gerekmez. **Deploy**'a bas.
+4. Birkaç saniye sonra site `<proje-adı>.vercel.app` adresinde açılır.
 
 ## Modelin özellikleri
 
