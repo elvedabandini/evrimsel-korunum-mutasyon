@@ -34,6 +34,10 @@ const ORNEK_MUTASYONLAR = {
 };
 const TURLER = [["insan", "İnsan"], ["sempanze", "Şempanze"], ["fare", "Fare"],
                 ["inek", "İnek"], ["domuz", "Domuz"], ["at", "At"]];
+const GEN_NOTU = {  // gen düğmelerinin altındaki açıklama
+  HBB: "Hemoglobin beta geni (NM_000518.5), 147 amino asit",
+  BRCA1: "BRCA1 geni (NM_007294.4), 1863 amino asit",
+};
 
 const TUR_ACIKLAMA = {
   missense: "Amino asit değişimi (missense)",
@@ -156,6 +160,18 @@ function riskDuzeyi(skor) {
 
 function clinvarKisa(sinif) {
   return CLINVAR_TR[sinif] || "Bilinmiyor";
+}
+
+function duzeySinifi(skor) {
+  /* Risk düzeyinin renk sınıfı (renkleri stil.css'te): "yuksek", "orta" ya da "dusuk" */
+  if (skor >= 0.7) return "yuksek";
+  if (skor >= 0.3) return "orta";
+  return "dusuk";
+}
+
+function duzeyEtiketi(skor, ek = "") {
+  /* Renkli noktalı küçük etiket, ör. "Orta risk" */
+  return `<span class="duzey ${duzeySinifi(skor)}">${riskDuzeyi(skor)}${ek}</span>`;
 }
 
 function kacir(metin) {
@@ -305,7 +321,7 @@ function korunumGrafigi(kutu, veri, kodonNo) {
   const dikey = kutu.querySelector(".gezinme-cizgisi");
   const nokta = kutu.querySelector(".gezinme-noktasi");
   const ipucu = kutu.querySelector(".grafik-ipucu");
-  alan.addEventListener("pointermove", (olay) => {
+  const degeriGoster = (olay) => {
     const fareX = olay.clientX - svgEl.getBoundingClientRect().left;
     const oran = (fareX - kenar.sol) / cizimG;
     const k = Math.min(veri.sonKodon, Math.max(1, Math.round(1 + oran * (veri.sonKodon - 1))));
@@ -323,7 +339,9 @@ function korunumGrafigi(kutu, veri, kodonNo) {
     const ipucuG = ipucu.offsetWidth;
     ipucu.style.left = `${x + 12 + ipucuG > genislik ? x - 12 - ipucuG : x + 12}px`;
     ipucu.style.top = `${Math.max(0, y - 52)}px`;
-  });
+  };
+  alan.addEventListener("pointermove", degeriGoster);
+  alan.addEventListener("pointerdown", degeriGoster);  // telefonda dokununca da göster
   alan.addEventListener("pointerleave", () => {
     dikey.setAttribute("visibility", "hidden");
     nokta.setAttribute("visibility", "hidden");
@@ -357,24 +375,44 @@ function mutasyonAyrintisi(hgvsC, veri) {
                   "görmemiş bir modelden (çapraz doğrulama) geliyor.");
   }
   const clinvarNotu = satir.clinvar_sinifi || "ClinVar'da kayıtlı değil ya da anlamı belirsiz (VUS)";
+  const yuzde = Math.round(satir.risk_skoru * 100);  // çubuğun dolu kısmı
 
   eleman("ayrinti").innerHTML = `
-    <h2>${kacir(hgvsC)} · ${kacir(satir.hgvs_p)}</h2>
-    <p class="alt-baslik">${TUR_ACIKLAMA[satir.mutasyon_turu]}</p>
-    <div class="olcumler">
-      <div><div class="olcum-ad">Risk skoru (0–1)</div>
-           <div class="olcum-deger">${virgul(satir.risk_skoru)}</div></div>
-      <div><div class="olcum-ad">Risk düzeyi</div>
-           <div class="olcum-deger">${riskDuzeyi(satir.risk_skoru)}</div></div>
-      <div><div class="olcum-ad">ClinVar sınıfı</div>
-           <div class="olcum-deger">${clinvarKisa(satir.clinvar_sinifi)}</div>
-           <div class="olcum-not">${kacir(clinvarNotu)}</div></div>
+    <div class="sonuc-baslik">
+      <h2>${kacir(hgvsC)} <span class="protein">${kacir(satir.hgvs_p)}</span></h2>
+      <p>${TUR_ACIKLAMA[satir.mutasyon_turu]}</p>
     </div>
-    <ul class="cumleler">${cumleler.map((c) => `<li>${c}</li>`).join("")}</ul>
-    <p class="kutu-baslik"><strong>6 türde bu bölgedeki amino asitler</strong> (vurgulu sütun: mutasyonun yeri)</p>
-    <div class="kaydirma">${turPenceresi(veri, satir.kodon_no)}</div>
-    <p class="kutu-baslik"><strong>Gen boyunca bölgesel korunum</strong> (kesikli çizgi: mutasyonun yeri)</p>
-    <figure class="grafik" id="grafik"></figure>`;
+    <div class="ozet-kutulari">
+      <section class="kart">
+        <h3 class="kucuk-baslik">Risk skoru (Model A)</h3>
+        <div class="risk-satiri">
+          <span class="deger">${virgul(satir.risk_skoru)}</span>
+          ${duzeyEtiketi(satir.risk_skoru, " risk")}
+        </div>
+        <div class="olcer ${duzeySinifi(satir.risk_skoru)}" role="img"
+             aria-label="0 ile 1 arasındaki ölçekte ${virgul(satir.risk_skoru)}"><span style="width:${yuzde}%"></span></div>
+        <div class="olcek" aria-hidden="true"><span style="left:0">0</span><span style="left:30%">0,3</span><span style="left:70%">0,7</span><span style="left:100%">1</span></div>
+      </section>
+      <section class="kart">
+        <h3 class="kucuk-baslik">ClinVar sınıfı</h3>
+        <p class="clinvar-degeri">${clinvarKisa(satir.clinvar_sinifi)}</p>
+        <p class="kart-notu">${kacir(clinvarNotu)}</p>
+      </section>
+    </div>
+    <section class="kart">
+      <h3>Skor neden böyle?</h3>
+      <ul class="cumleler">${cumleler.map((c) => `<li>${c}</li>`).join("")}</ul>
+    </section>
+    <section class="kart">
+      <h3>6 türde bu bölgedeki amino asitler</h3>
+      <p class="kart-notu">Vurgulu sütun mutasyonun yeri.</p>
+      <div class="kaydirma">${turPenceresi(veri, satir.kodon_no)}</div>
+    </section>
+    <section class="kart">
+      <h3>Gen boyunca bölgesel korunum</h3>
+      <p class="kart-notu">Kesikli çizgi mutasyonun yeri. Çizginin üzerine gelince ya da dokununca değer görünür.</p>
+      <figure class="grafik" id="grafik"></figure>
+    </section>`;
 
   sonGrafik = { veri, kodonNo: satir.kodon_no };
   korunumGrafigi(eleman("grafik"), veri, satir.kodon_no);
@@ -444,26 +482,35 @@ function sonuclariGoster(mutasyonlar, veri) {
   /* 2) Sonuçlar: birden fazla mutasyon varsa özet tablo, sonra seçilenin ayrıntısı. */
   let html = "";
   if (mutasyonlar.length > 1) {
-    html += `<p class="ozet-baslik"><strong>${mutasyonlar.length} mutasyon bulundu</strong></p>`;
-    html += '<div class="kaydirma"><table class="ozet-tablosu"><thead><tr><th>Mutasyon</th>' +
+    html += `<section class="kart ozet-karti"><h3>${mutasyonlar.length} mutasyon bulundu</h3>` +
+            '<p class="kart-notu">Ayrıntısını görmek istediğin mutasyona dokun.</p>' +
+            '<div class="kaydirma"><table class="ozet-tablosu"><thead><tr><th>Mutasyon</th>' +
             '<th>Protein</th><th>Tür</th><th class="sayi">Risk skoru</th><th>Risk düzeyi</th>' +
             "<th>ClinVar</th></tr></thead><tbody>";
     for (const ad of mutasyonlar) {
       const s = veri.risk.get(ad);
-      html += `<tr><td>${kacir(ad)}</td><td>${kacir(s.hgvs_p)}</td><td>${s.mutasyon_turu}</td>` +
-              `<td class="sayi">${virgul(s.risk_skoru)}</td><td>${riskDuzeyi(s.risk_skoru)}</td>` +
+      html += `<tr data-mutasyon="${kacir(ad)}">` +
+              `<td><button type="button" class="satir-dugmesi">${kacir(ad)}</button></td>` +
+              `<td>${kacir(s.hgvs_p)}</td><td>${s.mutasyon_turu}</td>` +
+              `<td class="sayi">${virgul(s.risk_skoru)}</td><td>${duzeyEtiketi(s.risk_skoru)}</td>` +
               `<td>${clinvarKisa(s.clinvar_sinifi)}</td></tr>`;
     }
-    html += "</tbody></table></div>";
-    html += '<label class="etiket" for="secim">Ayrıntısını görmek istediğin mutasyon</label><select id="secim">';
-    html += mutasyonlar.map((ad) => `<option value="${kacir(ad)}">${kacir(ad)}</option>`).join("");
-    html += "</select>";
+    html += "</tbody></table></div></section>";
   }
-  html += '<hr><div id="ayrinti"></div>';
+  html += '<div id="ayrinti"></div>';
   eleman("sonuc").innerHTML = html;
 
-  const secimKutusu = eleman("secim");
-  if (secimKutusu) secimKutusu.addEventListener("change", () => mutasyonAyrintisi(secimKutusu.value, veri));
+  // Tablodaki bir satıra dokununca o mutasyonun ayrıntısını göster ve oraya kaydır
+  const satirlar = eleman("sonuc").querySelectorAll("tr[data-mutasyon]");
+  const yumusak = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  for (const satir of satirlar) {
+    satir.addEventListener("click", () => {
+      satirlar.forEach((s) => s.classList.toggle("secili", s === satir));
+      mutasyonAyrintisi(satir.dataset.mutasyon, veri);
+      eleman("ayrinti").scrollIntoView({ behavior: yumusak, block: "start" });
+    });
+  }
+  if (satirlar.length) satirlar[0].classList.add("secili");
   mutasyonAyrintisi(mutasyonlar[0], veri);
 }
 
@@ -508,6 +555,10 @@ function girisFormunuGoster() {
   eleman("dizi-formu").hidden = durum.giris !== "dizi";
 }
 
+function genNotunuGoster() {
+  eleman("gen-notu").textContent = GEN_NOTU[durum.gen];
+}
+
 function baslat() {
   // Tarayıcı geri gelindiğinde eski seçimleri hatırlayabilir; durumu onlara göre ayarla
   durum.gen = document.querySelector('input[name="gen"]:checked').value;
@@ -518,6 +569,7 @@ function baslat() {
       girdileriKaydet();
       durum.gen = secenek.value;
       girdileriYukle();
+      genNotunuGoster();
       ekraniGuncelle();
     });
   }
@@ -558,6 +610,7 @@ function baslat() {
 
   girdileriYukle();
   girisFormunuGoster();
+  genNotunuGoster();
   ekraniGuncelle();
 }
 
