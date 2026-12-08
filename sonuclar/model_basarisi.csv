@@ -1,0 +1,13 @@
+veri,yontem,n,zararli,zararsiz,AUC,dogruluk,duyarlilik,ozgulluk
+Tüm mutasyonlar,Sadece aa_korunum,3143,900,2243,0.611,,,
+Tüm mutasyonlar,Model A,3143,900,2243,0.988,0.946,0.924,0.954
+Tüm mutasyonlar,Model B,3143,900,2243,0.99,0.95,0.937,0.955
+Missense (iki gen),Sadece aa_korunum,767,294,473,0.773,,,
+Missense (iki gen),Model A,767,294,473,0.872,0.785,0.789,0.782
+Missense (iki gen),Model B,767,294,473,0.897,0.803,0.827,0.789
+Missense BRCA1,Sadece aa_korunum,676,220,456,0.782,,,
+Missense BRCA1,Model A,676,220,456,0.883,0.796,0.818,0.785
+Missense BRCA1,Model B,676,220,456,0.916,0.815,0.864,0.792
+Missense HBB,Sadece aa_korunum,91,74,17,0.766,,,
+Missense HBB,Model A,91,74,17,0.782,0.703,0.703,0.706
+Missense HBB,Model B,91,74,17,0.785,0.714,0.716,0.706

@@ -1,0 +1,3144 @@
+gen,hgvs_c,hgvs_p,mutasyon_turu,clinvar_sinifi,etiket,skor_A,skor_B
+HBB,c.1A>C,p.Met1?,start_kaybi,Pathogenic/Likely pathogenic,1,0.913,0.772
+HBB,c.1A>G,p.Met1?,start_kaybi,Pathogenic,1,0.913,0.82
+HBB,c.2T>A,p.Met1?,start_kaybi,Pathogenic/Likely pathogenic,1,0.913,0.818
+HBB,c.2T>C,p.Met1?,start_kaybi,Pathogenic,1,0.913,0.73
+HBB,c.2T>G,p.Met1?,start_kaybi,Pathogenic,1,0.913,0.82
+HBB,c.3G>A,p.Met1?,start_kaybi,Pathogenic,1,0.913,0.831
+HBB,c.3G>T,p.Met1?,start_kaybi,Likely pathogenic,1,0.913,0.831
+HBB,c.6G>A,p.Val2=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.6G>T,p.Val2=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.9T>A,p.His3Gln,missense,Likely benign,0,0.016,0.027
+HBB,c.9T>C,p.His3=,sinonim,Benign,0,0.0,0.001
+HBB,c.9T>G,p.His3Gln,missense,Likely benign,0,0.069,0.07
+HBB,c.10C>T,p.Leu4=,sinonim,Likely benign,0,0.003,0.004
+HBB,c.12G>A,p.Leu4=,sinonim,Likely benign,0,0.003,0.004
+HBB,c.12G>C,p.Leu4=,sinonim,Likely benign,0,0.003,0.004
+HBB,c.16C>G,p.Pro6Ala,missense,Likely benign,0,0.006,0.02
+HBB,c.18T>C,p.Pro6=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.19G>A,p.Glu7Lys,missense,Pathogenic/Likely pathogenic,1,0.315,0.218
+HBB,c.20A>C,p.Glu7Ala,missense,Likely benign,0,0.11,0.093
+HBB,c.20A>T,p.Glu7Val,missense,Pathogenic,1,0.402,0.235
+HBB,c.21G>A,p.Glu7=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.22G>T,p.Glu8Ter,nonsense,Pathogenic,1,0.998,0.999
+HBB,c.23A>G,p.Glu8Gly,missense,Likely benign,0,0.265,0.369
+HBB,c.25A>G,p.Lys9Glu,missense,Pathogenic,1,0.265,0.284
+HBB,c.27G>A,p.Lys9=,sinonim,Likely benign,0,0.002,0.002
+HBB,c.29C>G,p.Ser10Cys,missense,Benign/Likely benign,0,0.076,0.089
+HBB,c.33C>T,p.Ala11=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.39T>C,p.Thr13=,sinonim,Likely benign,0,0.001,0.0
+HBB,c.45G>A,p.Leu15=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.45G>T,p.Leu15=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.47G>A,p.Trp16Ter,nonsense,Pathogenic,1,0.998,0.998
+HBB,c.48G>A,p.Trp16Ter,nonsense,Pathogenic,1,0.998,0.998
+HBB,c.51C>T,p.Gly17=,sinonim,Pathogenic/Likely pathogenic,1,0.0,0.0
+HBB,c.52A>T,p.Lys18Ter,nonsense,Pathogenic,1,0.998,0.999
+HBB,c.54G>A,p.Lys18=,sinonim,Likely benign,0,0.004,0.008
+HBB,c.59A>G,p.Asn20Ser,missense,Pathogenic,1,0.326,0.25
+HBB,c.61G>A,p.Val21Met,missense,Pathogenic/Likely pathogenic,1,0.452,0.362
+HBB,c.64G>T,p.Asp22Tyr,missense,Likely benign,0,0.392,0.484
+HBB,c.67G>T,p.Glu23Ter,nonsense,Pathogenic,1,0.998,0.999
+HBB,c.75T>A,p.Gly25=,sinonim,Pathogenic/Likely pathogenic,1,0.007,0.005
+HBB,c.78T>C,p.Gly26=,sinonim,Likely benign,0,0.123,0.119
+HBB,c.78T>G,p.Gly26=,sinonim,Likely benign,0,0.123,0.119
+HBB,c.79G>A,p.Glu27Lys,missense,Pathogenic,1,0.816,0.498
+HBB,c.79G>T,p.Glu27Ter,nonsense,Pathogenic,1,0.997,0.999
+HBB,c.82G>T,p.Ala28Ser,missense,Pathogenic,1,0.878,0.776
+HBB,c.83C>A,p.Ala28Asp,missense,Pathogenic,1,0.878,0.963
+HBB,c.83C>G,p.Ala28Gly,missense,Likely pathogenic,1,0.878,0.69
+HBB,c.84C>A,p.Ala28=,sinonim,Likely benign,0,0.008,0.005
+HBB,c.84C>T,p.Ala28=,sinonim,Likely benign,0,0.008,0.005
+HBB,c.86T>C,p.Leu29Pro,missense,Pathogenic,1,0.87,0.98
+HBB,c.86T>G,p.Leu29Arg,missense,Likely pathogenic,1,0.87,0.906
+HBB,c.87G>A,p.Leu29=,sinonim,Likely benign,0,0.015,0.014
+HBB,c.87G>C,p.Leu29=,sinonim,Likely benign,0,0.015,0.014
+HBB,c.89G>A,p.Gly30Asp,missense,Likely pathogenic,1,0.867,0.907
+HBB,c.90C>A,p.Gly30=,sinonim,Likely benign,0,0.157,0.133
+HBB,c.91A>C,p.Arg31=,sinonim,Likely pathogenic,1,0.021,0.018
+HBB,c.91A>G,p.Arg31Gly,missense,Pathogenic/Likely pathogenic,1,0.874,0.939
+HBB,c.92G>A,p.Arg31Lys,missense,Likely pathogenic,1,0.874,0.765
+HBB,c.92G>C,p.Arg31Thr,missense,Pathogenic,1,0.874,0.909
+HBB,c.92G>T,p.Arg31Met,missense,Likely pathogenic,1,0.874,0.933
+HBB,c.96G>T,p.Leu32=,sinonim,Likely benign,0,0.01,0.01
+HBB,c.98T>A,p.Leu33Gln,missense,Likely pathogenic,1,0.853,0.969
+HBB,c.98T>C,p.Leu33Pro,missense,Pathogenic,1,0.853,0.946
+HBB,c.102G>A,p.Val34=,sinonim,Likely benign,0,0.003,0.003
+HBB,c.102G>T,p.Val34=,sinonim,Likely benign,0,0.002,0.002
+HBB,c.103G>T,p.Val35Phe,missense,Likely pathogenic,1,0.878,0.842
+HBB,c.107A>G,p.Tyr36Cys,missense,Likely pathogenic,1,0.957,0.922
+HBB,c.108C>A,p.Tyr36Ter,nonsense,Pathogenic,1,0.995,0.999
+HBB,c.109C>A,p.Pro37Thr,missense,Pathogenic,1,0.945,0.712
+HBB,c.111T>G,p.Pro37=,sinonim,Likely benign,0,0.005,0.006
+HBB,c.113G>A,p.Trp38Ter,nonsense,Pathogenic,1,0.998,0.999
+HBB,c.114G>A,p.Trp38Ter,nonsense,Pathogenic,1,0.998,0.999
+HBB,c.117C>T,p.Thr39=,sinonim,Likely benign,0,0.002,0.002
+HBB,c.118C>T,p.Gln40Ter,nonsense,Pathogenic,1,0.996,1.0
+HBB,c.127T>C,p.Phe43Leu,missense,Likely pathogenic,1,0.87,0.524
+HBB,c.128T>C,p.Phe43Ser,missense,Pathogenic,1,0.87,0.948
+HBB,c.129T>C,p.Phe43=,sinonim,Likely benign,0,0.004,0.006
+HBB,c.130G>T,p.Glu44Ter,nonsense,Pathogenic,1,0.995,0.998
+HBB,c.135C>G,p.Ser45=,sinonim,Likely benign,0,0.006,0.004
+HBB,c.137T>G,p.Phe46Cys,missense,Likely pathogenic,1,0.881,0.91
+HBB,c.141G>A,p.Gly47=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.141G>C,p.Gly47=,sinonim,Likely benign,0,0.01,0.008
+HBB,c.144T>C,p.Asp48=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.147G>C,p.Leu49=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.150C>A,p.Ser50=,sinonim,Likely benign,0,0.001,0.002
+HBB,c.150C>T,p.Ser50=,sinonim,Likely benign,0,0.001,0.002
+HBB,c.153T>A,p.Thr51=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.156T>C,p.Pro52=,sinonim,Likely benign,0,0.002,0.0
+HBB,c.159T>C,p.Asp53=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.160G>A,p.Ala54Thr,missense,Likely pathogenic,1,0.567,0.498
+HBB,c.165T>C,p.Val55=,sinonim,Likely benign,0,0.001,0.003
+HBB,c.169G>C,p.Gly57Arg,missense,Likely benign,0,0.313,0.567
+HBB,c.171C>A,p.Gly57=,sinonim,Likely benign,0,0.125,0.097
+HBB,c.171C>T,p.Gly57=,sinonim,Likely benign,0,0.037,0.03
+HBB,c.174C>T,p.Asn58=,sinonim,Likely benign,0,0.002,0.002
+HBB,c.180G>A,p.Lys60=,sinonim,Likely benign,0,0.002,0.005
+HBB,c.184A>T,p.Lys62Ter,nonsense,Pathogenic,1,0.999,1.0
+HBB,c.186G>A,p.Lys62=,sinonim,Likely benign,0,0.246,0.229
+HBB,c.189T>C,p.Ala63=,sinonim,Benign,0,0.002,0.001
+HBB,c.190C>A,p.His64Asn,missense,Pathogenic/Likely pathogenic,1,0.934,0.876
+HBB,c.190C>T,p.His64Tyr,missense,Pathogenic/Likely pathogenic,1,0.934,0.81
+HBB,c.191A>G,p.His64Arg,missense,Likely pathogenic,1,0.934,0.837
+HBB,c.195C>G,p.Gly65=,sinonim,Likely benign,0,0.007,0.006
+HBB,c.195C>T,p.Gly65=,sinonim,Likely benign,0,0.007,0.006
+HBB,c.196A>T,p.Lys66Ter,nonsense,Pathogenic,1,0.998,1.0
+HBB,c.198G>A,p.Lys66=,sinonim,Likely benign,0,0.002,0.003
+HBB,c.200A>C,p.Lys67Thr,missense,Likely pathogenic,1,0.555,0.752
+HBB,c.202G>A,p.Val68Met,missense,Pathogenic,1,0.478,0.497
+HBB,c.205C>T,p.Leu69Phe,missense,Pathogenic/Likely pathogenic,1,0.612,0.31
+HBB,c.206T>C,p.Leu69Pro,missense,Likely pathogenic,1,0.369,0.785
+HBB,c.207C>A,p.Leu69=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.207C>T,p.Leu69=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.210T>A,p.Gly70=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.213C>T,p.Ala71=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.225C>G,p.Gly75=,sinonim,Likely benign,0,0.001,0.003
+HBB,c.233A>T,p.His78Leu,missense,Likely benign,0,0.512,0.639
+HBB,c.234C>T,p.His78=,sinonim,Likely benign,0,0.007,0.002
+HBB,c.237G>T,p.Leu79=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.238G>T,p.Asp80Tyr,missense,Likely benign,0,0.645,0.642
+HBB,c.246C>G,p.Leu82=,sinonim,Likely benign,0,0.003,0.004
+HBB,c.246C>T,p.Leu82=,sinonim,Likely benign,0,0.003,0.004
+HBB,c.248A>T,p.Lys83Met,missense,Pathogenic,1,0.898,0.845
+HBB,c.249G>A,p.Lys83=,sinonim,Likely benign,0,0.212,0.203
+HBB,c.249G>C,p.Lys83Asn,missense,Likely pathogenic,1,0.898,0.584
+HBB,c.252C>A,p.Gly84=,sinonim,Likely benign,0,0.038,0.033
+HBB,c.252C>T,p.Gly84=,sinonim,Likely benign,0,0.038,0.033
+HBB,c.255C>T,p.Thr85=,sinonim,Likely benign,0,0.005,0.005
+HBB,c.257T>C,p.Phe86Ser,missense,Pathogenic,1,0.89,0.938
+HBB,c.258T>C,p.Phe86=,sinonim,Likely benign,0,0.01,0.008
+HBB,c.261C>T,p.Ala87=,sinonim,Likely benign,0,0.0,0.003
+HBB,c.262A>C,p.Thr88Pro,missense,Benign/Likely benign,0,0.483,0.463
+HBB,c.263C>T,p.Thr88Ile,missense,Likely pathogenic,1,0.483,0.336
+HBB,c.265C>T,p.Leu89=,sinonim,Likely benign,0,0.021,0.019
+HBB,c.266T>C,p.Leu89Pro,missense,Pathogenic/Likely pathogenic,1,0.886,0.931
+HBB,c.267G>A,p.Leu89=,sinonim,Likely benign,0,0.008,0.005
+HBB,c.270T>C,p.Ser90=,sinonim,Likely benign,0,0.003,0.003
+HBB,c.271G>T,p.Glu91Ter,nonsense,Pathogenic,1,0.995,1.0
+HBB,c.273G>A,p.Glu91=,sinonim,Likely benign,0,0.081,0.069
+HBB,c.273G>C,p.Glu91Asp,missense,Pathogenic,1,0.611,0.447
+HBB,c.275T>C,p.Leu92Pro,missense,Pathogenic,1,0.718,0.935
+HBB,c.276G>A,p.Leu92=,sinonim,Likely benign,0,0.001,0.001
+HBB,c.276G>T,p.Leu92=,sinonim,Likely benign,0,0.001,0.001
+HBB,c.277C>T,p.His93Tyr,missense,Pathogenic,1,0.893,0.797
+HBB,c.279C>A,p.His93Gln,missense,Pathogenic,1,0.893,0.821
+HBB,c.279C>G,p.His93Gln,missense,Likely pathogenic,1,0.893,0.821
+HBB,c.279C>T,p.His93=,sinonim,Likely benign,0,0.023,0.011
+HBB,c.282T>C,p.Cys94=,sinonim,Likely benign,0,0.167,0.153
+HBB,c.285C>T,p.Asp95=,sinonim,Likely benign,0,0.002,0.003
+HBB,c.288G>A,p.Lys96=,sinonim,Likely benign,0,0.009,0.007
+HBB,c.289C>T,p.Leu97=,sinonim,Likely benign,0,0.006,0.004
+HBB,c.290T>G,p.Leu97Arg,missense,Pathogenic,1,0.851,0.905
+HBB,c.292C>A,p.His98Asn,missense,Likely pathogenic,1,0.963,0.931
+HBB,c.293A>T,p.His98Leu,missense,Likely pathogenic,1,0.963,0.908
+HBB,c.294C>A,p.His98Gln,missense,Pathogenic,1,0.666,0.577
+HBB,c.294C>G,p.His98Gln,missense,Pathogenic/Likely pathogenic,1,0.666,0.577
+HBB,c.295G>A,p.Val99Met,missense,Pathogenic,1,0.851,0.725
+HBB,c.298G>T,p.Asp100Tyr,missense,Pathogenic,1,0.899,0.901
+HBB,c.300T>C,p.Asp100=,sinonim,Likely benign,0,0.086,0.077
+HBB,c.303T>C,p.Pro101=,sinonim,Likely benign,0,0.089,0.075
+HBB,c.303T>G,p.Pro101=,sinonim,Likely benign,0,0.089,0.075
+HBB,c.304G>C,p.Glu102Gln,missense,Likely pathogenic,1,0.872,0.702
+HBB,c.306G>A,p.Glu102=,sinonim,Likely benign,0,0.129,0.113
+HBB,c.312C>T,p.Phe104=,sinonim,Likely benign,0,0.04,0.034
+HBB,c.314G>C,p.Arg105Thr,missense,Likely benign,0,0.528,0.466
+HBB,c.320T>A,p.Leu107Gln,missense,Pathogenic,1,0.872,0.965
+HBB,c.320T>C,p.Leu107Pro,missense,Likely pathogenic,1,0.872,0.979
+HBB,c.323G>A,p.Gly108Asp,missense,Likely pathogenic,1,0.392,0.559
+HBB,c.327C>A,p.Asn109Lys,missense,Likely pathogenic,1,0.424,0.409
+HBB,c.327C>G,p.Asn109Lys,missense,Likely pathogenic,1,0.424,0.409
+HBB,c.327C>T,p.Asn109=,sinonim,Likely benign,0,0.003,0.001
+HBB,c.328G>A,p.Val110Met,missense,Pathogenic,1,0.025,0.112
+HBB,c.328G>C,p.Val110Leu,missense,Pathogenic,1,0.593,0.374
+HBB,c.330G>A,p.Val110=,sinonim,Likely benign,0,0.001,0.002
+HBB,c.331C>T,p.Leu111=,sinonim,Likely benign,0,0.003,0.002
+HBB,c.332T>C,p.Leu111Pro,missense,Pathogenic,1,0.324,0.656
+HBB,c.336C>T,p.Val112=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.339T>C,p.Cys113=,sinonim,Likely benign,0,0.002,0.001
+HBB,c.343C>A,p.Leu115Met,missense,Likely pathogenic,1,0.341,0.411
+HBB,c.344T>C,p.Leu115Pro,missense,Pathogenic/Likely pathogenic,1,0.341,0.717
+HBB,c.345G>A,p.Leu115=,sinonim,Likely benign,0,0.003,0.004
+HBB,c.346G>C,p.Ala116Pro,missense,Pathogenic,1,0.079,0.218
+HBB,c.347C>A,p.Ala116Asp,missense,Pathogenic,1,0.136,0.314
+HBB,c.348C>T,p.Ala116=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.349C>T,p.His117Tyr,missense,Likely benign,0,0.446,0.22
+HBB,c.351T>C,p.His117=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.354C>T,p.His118=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.357T>C,p.Phe119=,sinonim,Likely benign,0,0.0,0.001
+HBB,c.363A>C,p.Lys121Asn,missense,Benign/Likely benign,0,0.223,0.159
+HBB,c.363A>G,p.Lys121=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.364G>A,p.Glu122Lys,missense,Pathogenic/Likely pathogenic,1,0.06,0.136
+HBB,c.364G>C,p.Glu122Gln,missense,Pathogenic/Likely pathogenic,1,0.06,0.067
+HBB,c.364G>T,p.Glu122Ter,nonsense,Pathogenic,1,0.998,0.999
+HBB,c.372C>A,p.Thr124=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.372C>G,p.Thr124=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.372C>T,p.Thr124=,sinonim,Likely benign,0,0.0,0.002
+HBB,c.378A>T,p.Pro126=,sinonim,Likely benign,0,0.002,0.001
+HBB,c.381G>A,p.Val127=,sinonim,Likely benign,0,0.0,0.0
+HBB,c.382C>T,p.Gln128Ter,nonsense,Pathogenic,1,0.999,1.0
+HBB,c.383A>C,p.Gln128Pro,missense,Pathogenic,1,0.464,0.548
+HBB,c.387T>A,p.Ala129=,sinonim,Likely benign,0,0.003,0.001
+HBB,c.393T>A,p.Tyr131Ter,nonsense,Pathogenic,1,0.996,1.0
+HBB,c.394C>T,p.Gln132Ter,nonsense,Likely pathogenic,1,0.999,1.0
+HBB,c.395A>C,p.Gln132Pro,missense,Likely pathogenic,1,0.401,0.679
+HBB,c.397A>C,p.Lys133Gln,missense,Likely benign,0,0.759,0.631
+HBB,c.402G>A,p.Val134=,sinonim,Likely benign,0,0.005,0.002
+HBB,c.408T>C,p.Ala136=,sinonim,Likely benign,0,0.021,0.019
+HBB,c.420T>A,p.Asn140Lys,missense,Likely benign,0,0.478,0.494
+HBB,c.422C>T,p.Ala141Val,missense,Pathogenic,1,0.846,0.688
+HBB,c.426G>T,p.Leu142=,sinonim,Likely benign,0,0.034,0.04
+HBB,c.430C>T,p.His144Tyr,missense,Likely benign,0,0.988,0.953
+HBB,c.431A>C,p.His144Pro,missense,Pathogenic,1,0.988,0.918
+HBB,c.431A>G,p.His144Arg,missense,Pathogenic/Likely pathogenic,1,0.988,0.889
+HBB,c.432C>T,p.His144=,sinonim,Benign/Likely benign,0,0.061,0.057
+HBB,c.435G>A,p.Lys145=,sinonim,Likely benign,0,0.003,0.003
+HBB,c.435G>C,p.Lys145Asn,missense,Pathogenic,1,0.362,0.288
+HBB,c.436T>A,p.Tyr146Asn,missense,Pathogenic,1,0.91,0.93
+HBB,c.436T>C,p.Tyr146His,missense,Pathogenic,1,0.91,0.847
+HBB,c.437A>G,p.Tyr146Cys,missense,Pathogenic,1,0.91,0.934
+HBB,c.440A>C,p.His147Pro,missense,Pathogenic,1,0.96,0.927
+HBB,c.442T>G,p.Ter148GluextTer?,stop_kaybi,Likely pathogenic,1,0.821,0.897
+BRCA1,c.1A>G,p.Met1?,start_kaybi,Pathogenic/Likely pathogenic,1,0.953,0.891
+BRCA1,c.2T>A,p.Met1?,start_kaybi,Pathogenic,1,0.953,0.896
+BRCA1,c.2T>C,p.Met1?,start_kaybi,Pathogenic,1,0.953,0.868
+BRCA1,c.2T>G,p.Met1?,start_kaybi,Pathogenic,1,0.953,0.894
+BRCA1,c.3G>A,p.Met1?,start_kaybi,Pathogenic/Likely pathogenic,1,0.953,0.881
+BRCA1,c.3G>C,p.Met1?,start_kaybi,Pathogenic,1,0.953,0.881
+BRCA1,c.3G>T,p.Met1?,start_kaybi,Pathogenic,1,0.953,0.881
+BRCA1,c.4G>A,p.Asp2Asn,missense,Likely benign,0,0.252,0.469
+BRCA1,c.6T>C,p.Asp2=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.8T>G,p.Leu3Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.9A>C,p.Leu3Phe,missense,Likely benign,0,0.475,0.313
+BRCA1,c.9A>G,p.Leu3=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.12T>C,p.Ser4=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.15T>C,p.Ala5=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.18T>A,p.Leu6=,sinonim,Likely benign,0,0.0,0.003
+BRCA1,c.20G>T,p.Arg7Leu,missense,Likely benign,0,0.197,0.209
+BRCA1,c.21C>G,p.Arg7=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.21C>T,p.Arg7=,sinonim,Benign,0,0.002,0.001
+BRCA1,c.24T>G,p.Val8=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.25G>T,p.Glu9Ter,nonsense,Likely pathogenic,1,1.0,1.0
+BRCA1,c.27A>G,p.Glu9=,sinonim,Likely benign,0,0.01,0.007
+BRCA1,c.31G>A,p.Val11Ile,missense,Likely benign,0,0.327,0.153
+BRCA1,c.32T>G,p.Val11Gly,missense,Likely pathogenic,1,0.327,0.559
+BRCA1,c.33A>G,p.Val11=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.33A>T,p.Val11=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.34C>T,p.Gln12Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.35A>T,p.Gln12Leu,missense,Likely benign,0,0.676,0.467
+BRCA1,c.36A>G,p.Gln12=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.39T>A,p.Asn13Lys,missense,Likely benign,0,0.44,0.56
+BRCA1,c.40G>A,p.Val14Ile,missense,Likely benign,0,0.715,0.26
+BRCA1,c.42C>A,p.Val14=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.42C>T,p.Val14=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.46A>G,p.Asn16Asp,missense,Likely benign,0,0.439,0.355
+BRCA1,c.48T>C,p.Asn16=,sinonim,Likely benign,0,0.065,0.05
+BRCA1,c.51T>C,p.Ala17=,sinonim,Likely benign,0,0.012,0.006
+BRCA1,c.52A>C,p.Met18Leu,missense,Likely benign,0,0.913,0.493
+BRCA1,c.53T>A,p.Met18Lys,missense,Pathogenic/Likely pathogenic,1,0.913,0.933
+BRCA1,c.53T>C,p.Met18Thr,missense,Pathogenic,1,0.913,0.913
+BRCA1,c.53T>G,p.Met18Arg,missense,Likely pathogenic,1,0.913,0.939
+BRCA1,c.55C>T,p.Gln19Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.56A>C,p.Gln19Pro,missense,Likely pathogenic,1,0.917,0.859
+BRCA1,c.60A>G,p.Lys20=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.61A>C,p.Ile21Leu,missense,Likely benign,0,0.941,0.449
+BRCA1,c.63C>A,p.Ile21=,sinonim,Likely benign,0,0.009,0.008
+BRCA1,c.63C>T,p.Ile21=,sinonim,Likely benign,0,0.009,0.008
+BRCA1,c.64T>C,p.Leu22=,sinonim,Likely benign,0,0.011,0.013
+BRCA1,c.65T>A,p.Leu22Ter,nonsense,Pathogenic,1,0.994,0.998
+BRCA1,c.65T>C,p.Leu22Ser,missense,Pathogenic,1,0.853,0.901
+BRCA1,c.65T>G,p.Leu22Ter,nonsense,Pathogenic,1,0.994,0.998
+BRCA1,c.66A>G,p.Leu22=,sinonim,Likely benign,0,0.011,0.013
+BRCA1,c.67G>T,p.Glu23Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.69G>A,p.Glu23=,sinonim,Likely benign,0,0.248,0.215
+BRCA1,c.70T>A,p.Cys24Ser,missense,Likely pathogenic,1,0.972,0.963
+BRCA1,c.70T>C,p.Cys24Arg,missense,Pathogenic/Likely pathogenic,1,0.972,0.984
+BRCA1,c.70T>G,p.Cys24Gly,missense,Pathogenic/Likely pathogenic,1,0.972,0.989
+BRCA1,c.71G>A,p.Cys24Tyr,missense,Likely pathogenic,1,0.972,0.988
+BRCA1,c.71G>C,p.Cys24Ser,missense,Likely pathogenic,1,0.972,0.963
+BRCA1,c.72T>A,p.Cys24Ter,nonsense,Pathogenic/Likely pathogenic,1,0.998,0.999
+BRCA1,c.72T>C,p.Cys24=,sinonim,Likely benign,0,0.309,0.279
+BRCA1,c.72T>G,p.Cys24Trp,missense,Pathogenic,1,0.972,0.963
+BRCA1,c.74C>T,p.Pro25Leu,missense,Likely pathogenic,1,0.95,0.874
+BRCA1,c.75C>A,p.Pro25=,sinonim,Likely benign,0,0.02,0.021
+BRCA1,c.75C>G,p.Pro25=,sinonim,Likely benign,0,0.02,0.021
+BRCA1,c.75C>T,p.Pro25=,sinonim,Likely benign,0,0.057,0.054
+BRCA1,c.78C>G,p.Ile26Met,missense,Likely benign,0,0.698,0.652
+BRCA1,c.78C>T,p.Ile26=,sinonim,Likely benign,0,0.004,0.006
+BRCA1,c.79T>C,p.Cys27Arg,missense,Likely pathogenic,1,0.973,0.983
+BRCA1,c.79T>G,p.Cys27Gly,missense,Likely pathogenic,1,0.973,0.987
+BRCA1,c.80G>A,p.Cys27Tyr,missense,Likely pathogenic,1,0.973,0.99
+BRCA1,c.80G>C,p.Cys27Ser,missense,Likely pathogenic,1,0.973,0.975
+BRCA1,c.80G>T,p.Cys27Phe,missense,Likely pathogenic,1,0.973,0.982
+BRCA1,c.81T>C,p.Cys27=,sinonim,Likely benign,0,0.038,0.024
+BRCA1,c.81T>G,p.Cys27Trp,missense,Likely pathogenic,1,0.973,0.961
+BRCA1,c.82C>T,p.Leu28=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.84G>A,p.Leu28=,sinonim,Likely benign,0,0.01,0.01
+BRCA1,c.85G>T,p.Glu29Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.87G>A,p.Glu29=,sinonim,Likely benign,0,0.017,0.013
+BRCA1,c.88T>C,p.Leu30=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.89T>A,p.Leu30Ter,nonsense,Pathogenic,1,0.995,0.998
+BRCA1,c.90G>C,p.Leu30Phe,missense,Likely benign,0,0.878,0.476
+BRCA1,c.93C>A,p.Ile31=,sinonim,Likely benign,0,0.011,0.009
+BRCA1,c.93C>T,p.Ile31=,sinonim,Likely benign,0,0.011,0.009
+BRCA1,c.94A>T,p.Lys32Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.96G>A,p.Lys32=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.97G>A,p.Glu33Lys,missense,Likely benign,0,0.948,0.773
+BRCA1,c.97G>T,p.Glu33Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.99A>C,p.Glu33Asp,missense,Likely benign,0,0.642,0.564
+BRCA1,c.100C>T,p.Pro34Ser,missense,Likely pathogenic,1,0.982,0.836
+BRCA1,c.101C>G,p.Pro34Arg,missense,Likely pathogenic,1,0.982,0.924
+BRCA1,c.101C>T,p.Pro34Leu,missense,Likely pathogenic,1,0.982,0.892
+BRCA1,c.102T>G,p.Pro34=,sinonim,Likely benign,0,0.03,0.027
+BRCA1,c.104T>A,p.Val35Asp,missense,Likely pathogenic,1,0.901,0.911
+BRCA1,c.110C>A,p.Thr37Lys,missense,Pathogenic,1,0.888,0.886
+BRCA1,c.110C>G,p.Thr37Arg,missense,Pathogenic/Likely pathogenic,1,0.888,0.911
+BRCA1,c.111A>C,p.Thr37=,sinonim,Likely benign,0,0.251,0.228
+BRCA1,c.111A>G,p.Thr37=,sinonim,Likely benign,0,0.251,0.228
+BRCA1,c.111A>T,p.Thr37=,sinonim,Likely benign,0,0.251,0.228
+BRCA1,c.114G>A,p.Lys38=,sinonim,Benign,0,0.018,0.018
+BRCA1,c.115T>A,p.Cys39Ser,missense,Pathogenic/Likely pathogenic,1,0.992,0.979
+BRCA1,c.115T>C,p.Cys39Arg,missense,Pathogenic,1,0.992,0.991
+BRCA1,c.115T>G,p.Cys39Gly,missense,Pathogenic/Likely pathogenic,1,0.992,0.992
+BRCA1,c.116G>A,p.Cys39Tyr,missense,Pathogenic/Likely pathogenic,1,0.992,0.993
+BRCA1,c.116G>T,p.Cys39Phe,missense,Pathogenic/Likely pathogenic,1,0.992,0.989
+BRCA1,c.117T>A,p.Cys39Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.117T>G,p.Cys39Trp,missense,Pathogenic,1,0.992,0.967
+BRCA1,c.119A>G,p.Asp40Gly,missense,Likely benign,0,0.903,0.884
+BRCA1,c.120C>T,p.Asp40=,sinonim,Likely benign,0,0.113,0.116
+BRCA1,c.121C>A,p.His41Asn,missense,Likely pathogenic,1,0.966,0.855
+BRCA1,c.121C>G,p.His41Asp,missense,Likely pathogenic,1,0.966,0.915
+BRCA1,c.121C>T,p.His41Tyr,missense,Pathogenic/Likely pathogenic,1,0.966,0.798
+BRCA1,c.122A>G,p.His41Arg,missense,Pathogenic,1,0.966,0.812
+BRCA1,c.122A>T,p.His41Leu,missense,Likely pathogenic,1,0.966,0.926
+BRCA1,c.123C>T,p.His41=,sinonim,Likely benign,0,0.077,0.061
+BRCA1,c.130T>A,p.Cys44Ser,missense,Pathogenic,1,0.973,0.975
+BRCA1,c.130T>C,p.Cys44Arg,missense,Pathogenic,1,0.973,0.983
+BRCA1,c.131G>A,p.Cys44Tyr,missense,Pathogenic,1,0.973,0.99
+BRCA1,c.131G>C,p.Cys44Ser,missense,Pathogenic,1,0.973,0.975
+BRCA1,c.131G>T,p.Cys44Phe,missense,Pathogenic,1,0.973,0.982
+BRCA1,c.132C>G,p.Cys44Trp,missense,Likely pathogenic,1,0.973,0.961
+BRCA1,c.132C>T,p.Cys44=,sinonim,Pathogenic,1,0.038,0.024
+BRCA1,c.133A>C,p.Lys45Gln,missense,Benign,0,0.948,0.822
+BRCA1,c.139T>A,p.Cys47Ser,missense,Pathogenic,1,0.973,0.975
+BRCA1,c.139T>C,p.Cys47Arg,missense,Pathogenic/Likely pathogenic,1,0.973,0.983
+BRCA1,c.139T>G,p.Cys47Gly,missense,Likely pathogenic,1,0.973,0.987
+BRCA1,c.140G>A,p.Cys47Tyr,missense,Pathogenic,1,0.973,0.99
+BRCA1,c.140G>T,p.Cys47Phe,missense,Pathogenic/Likely pathogenic,1,0.973,0.982
+BRCA1,c.141C>A,p.Cys47Ter,nonsense,Pathogenic,1,0.976,0.995
+BRCA1,c.141C>T,p.Cys47=,sinonim,Likely benign,0,0.01,0.007
+BRCA1,c.144G>T,p.Met48Ile,missense,Likely benign,0,0.948,0.597
+BRCA1,c.147G>C,p.Leu49=,sinonim,Likely benign,0,0.011,0.009
+BRCA1,c.150A>G,p.Lys50=,sinonim,Likely benign,0,0.188,0.164
+BRCA1,c.153T>G,p.Leu51=,sinonim,Likely benign,0,0.01,0.01
+BRCA1,c.154C>T,p.Leu52Phe,missense,Benign,0,0.922,0.554
+BRCA1,c.156C>T,p.Leu52=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.159C>T,p.Asn53=,sinonim,Likely benign,0,0.113,0.116
+BRCA1,c.160C>T,p.Gln54Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.166A>T,p.Lys56Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.168A>G,p.Lys56=,sinonim,Likely benign,0,0.251,0.228
+BRCA1,c.171G>T,p.Gly57=,sinonim,Likely benign,0,0.08,0.073
+BRCA1,c.175T>G,p.Ser59Ala,missense,Likely benign,0,0.901,0.786
+BRCA1,c.176C>A,p.Ser59Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.177A>C,p.Ser59=,sinonim,Likely benign,0,0.011,0.009
+BRCA1,c.178C>T,p.Gln60Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.180G>A,p.Gln60=,sinonim,Likely benign,0,0.016,0.012
+BRCA1,c.180G>C,p.Gln60His,missense,Likely benign,0,0.687,0.631
+BRCA1,c.181T>A,p.Cys61Ser,missense,Pathogenic,1,0.972,0.963
+BRCA1,c.181T>C,p.Cys61Arg,missense,Pathogenic/Likely pathogenic,1,0.972,0.984
+BRCA1,c.181T>G,p.Cys61Gly,missense,Pathogenic,1,0.972,0.989
+BRCA1,c.182G>A,p.Cys61Tyr,missense,Pathogenic,1,0.972,0.988
+BRCA1,c.183T>C,p.Cys61=,sinonim,Likely benign,0,0.309,0.279
+BRCA1,c.188T>A,p.Leu63Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.189A>G,p.Leu63=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.190T>C,p.Cys64Arg,missense,Pathogenic,1,0.959,0.979
+BRCA1,c.190T>G,p.Cys64Gly,missense,Pathogenic,1,0.959,0.983
+BRCA1,c.191G>A,p.Cys64Tyr,missense,Pathogenic,1,0.959,0.985
+BRCA1,c.191G>C,p.Cys64Ser,missense,Pathogenic/Likely pathogenic,1,0.959,0.96
+BRCA1,c.192T>A,p.Cys64Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.192T>G,p.Cys64Trp,missense,Pathogenic/Likely pathogenic,1,0.959,0.973
+BRCA1,c.197A>G,p.Asn66Ser,missense,Likely benign,0,0.914,0.731
+BRCA1,c.198T>C,p.Asn66=,sinonim,Likely benign,0,0.014,0.01
+BRCA1,c.199G>T,p.Asp67Tyr,missense,Benign,0,0.33,0.381
+BRCA1,c.201T>C,p.Asp67=,sinonim,Benign,0,0.037,0.042
+BRCA1,c.204A>T,p.Ile68=,sinonim,Likely benign,0,0.009,0.008
+BRCA1,c.207C>G,p.Thr69=,sinonim,Likely benign,0,0.163,0.147
+BRCA1,c.211A>G,p.Arg71Gly,missense,Pathogenic,1,0.782,0.885
+BRCA1,c.211A>T,p.Arg71Trp,missense,Likely pathogenic,1,0.782,0.901
+BRCA1,c.212G>A,p.Arg71Lys,missense,Pathogenic,1,0.782,0.781
+BRCA1,c.212G>C,p.Arg71Thr,missense,Pathogenic/Likely pathogenic,1,0.782,0.873
+BRCA1,c.212G>T,p.Arg71Met,missense,Pathogenic/Likely pathogenic,1,0.782,0.904
+BRCA1,c.216C>T,p.Ser72=,sinonim,Likely benign,0,0.042,0.036
+BRCA1,c.217C>T,p.Leu73=,sinonim,Likely benign,0,0.012,0.007
+BRCA1,c.219A>C,p.Leu73=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.219A>G,p.Leu73=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.220C>T,p.Gln74Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.222A>G,p.Gln74=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.223G>A,p.Glu75Lys,missense,Likely benign,0,0.799,0.561
+BRCA1,c.223G>T,p.Glu75Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.228T>C,p.Ser76=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.229A>G,p.Thr77Ala,missense,Likely benign,0,0.91,0.718
+BRCA1,c.231G>A,p.Thr77=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.231G>C,p.Thr77=,sinonim,Likely benign,0,0.02,0.016
+BRCA1,c.231G>T,p.Thr77=,sinonim,Likely benign,0,0.02,0.016
+BRCA1,c.241C>T,p.Gln81Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.243A>G,p.Gln81=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.246T>A,p.Leu82=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.246T>C,p.Leu82=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.249T>C,p.Val83=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.249T>G,p.Val83=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.250G>T,p.Glu84Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.252A>G,p.Glu84=,sinonim,Benign/Likely benign,0,0.043,0.031
+BRCA1,c.255G>A,p.Glu85=,sinonim,Likely benign,0,0.089,0.081
+BRCA1,c.256C>T,p.Leu86=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.258A>G,p.Leu86=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.258A>T,p.Leu86=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.259T>C,p.Leu87=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.260T>A,p.Leu87Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.261G>A,p.Leu87=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.264A>G,p.Lys88=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.267C>A,p.Ile89=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.267C>T,p.Ile89=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.268A>G,p.Ile90Val,missense,Likely benign,0,0.424,0.204
+BRCA1,c.270T>C,p.Ile90=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.273T>A,p.Cys91Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.280C>T,p.Gln94Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.282G>T,p.Gln94His,missense,Benign/Likely benign,0,0.376,0.157
+BRCA1,c.283C>A,p.Leu95Ile,missense,Likely benign,0,0.321,0.287
+BRCA1,c.284T>C,p.Leu95Pro,missense,Likely pathogenic,1,0.321,0.719
+BRCA1,c.285T>A,p.Leu95=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.286G>A,p.Asp96Asn,missense,Likely pathogenic,1,0.246,0.261
+BRCA1,c.286G>C,p.Asp96His,missense,Likely pathogenic,1,0.246,0.351
+BRCA1,c.287A>C,p.Asp96Ala,missense,Likely pathogenic,1,0.246,0.295
+BRCA1,c.287A>G,p.Asp96Gly,missense,Pathogenic/Likely pathogenic,1,0.246,0.39
+BRCA1,c.287A>T,p.Asp96Val,missense,Pathogenic/Likely pathogenic,1,0.246,0.371
+BRCA1,c.288C>T,p.Asp96=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.289A>T,p.Thr97Ser,missense,Likely benign,0,0.383,0.308
+BRCA1,c.291A>C,p.Thr97=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.291A>G,p.Thr97=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.298G>T,p.Glu100Ter,nonsense,Likely pathogenic,1,0.998,1.0
+BRCA1,c.300G>A,p.Glu100=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.303T>A,p.Tyr101Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.303T>C,p.Tyr101=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.303T>G,p.Tyr101Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.305C>G,p.Ala102Gly,missense,Benign,0,0.348,0.388
+BRCA1,c.306A>G,p.Ala102=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.309C>T,p.Asn103=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.312C>T,p.Ser104=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.314A>G,p.Tyr105Cys,missense,Benign,0,0.202,0.341
+BRCA1,c.315T>A,p.Tyr105Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.315T>C,p.Tyr105=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.315T>G,p.Tyr105Ter,nonsense,Likely pathogenic,1,0.996,1.0
+BRCA1,c.322G>T,p.Ala108Ser,missense,Likely benign,0,0.002,0.039
+BRCA1,c.324A>G,p.Ala108=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.327A>G,p.Lys109=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.328A>T,p.Lys110Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.330G>A,p.Lys110=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.331G>T,p.Glu111Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.333A>G,p.Glu111=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.336T>C,p.Asn112=,sinonim,Likely benign,0,0.033,0.03
+BRCA1,c.339C>T,p.Asn113=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.342T>C,p.Ser114=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.346G>T,p.Glu116Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.348A>G,p.Glu116=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.351T>C,p.His117=,sinonim,Likely benign,0,0.008,0.007
+BRCA1,c.354A>G,p.Leu118=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.355A>T,p.Lys119Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.363A>G,p.Glu121=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.366T>G,p.Val122=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.369T>A,p.Ser123=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.370A>G,p.Ile124Val,missense,Benign,0,0.467,0.198
+BRCA1,c.372C>A,p.Ile124=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.372C>T,p.Ile124=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.375C>T,p.Ile125=,sinonim,Likely benign,0,0.004,0.009
+BRCA1,c.376C>T,p.Gln126Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.378A>G,p.Gln126=,sinonim,Likely benign,0,0.015,0.014
+BRCA1,c.381T>C,p.Ser127=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.387C>A,p.Gly129=,sinonim,Likely benign,0,0.024,0.018
+BRCA1,c.387C>T,p.Gly129=,sinonim,Likely benign,0,0.024,0.018
+BRCA1,c.390C>A,p.Tyr130Ter,nonsense,Pathogenic,1,0.988,0.998
+BRCA1,c.390C>G,p.Tyr130Ter,nonsense,Pathogenic,1,0.988,0.998
+BRCA1,c.390C>T,p.Tyr130=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.391A>T,p.Arg131Ter,nonsense,Pathogenic,1,0.97,0.996
+BRCA1,c.396C>A,p.Asn132Lys,missense,Benign,0,0.802,0.765
+BRCA1,c.397C>T,p.Arg133Cys,missense,Benign,0,0.555,0.558
+BRCA1,c.399T>C,p.Arg133=,sinonim,Likely benign,0,0.005,0.007
+BRCA1,c.402C>T,p.Ala134=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.403A>T,p.Lys135Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.405A>G,p.Lys135=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.408A>G,p.Arg136=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.411T>C,p.Leu137=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.412C>T,p.Leu138=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.413T>G,p.Leu138Arg,missense,Likely benign,0,0.064,0.089
+BRCA1,c.414A>C,p.Leu138=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.414A>G,p.Leu138=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.415C>T,p.Gln139Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.420T>C,p.Ser140=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.421G>T,p.Glu141Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.425C>A,p.Pro142His,missense,Benign,0,0.075,0.344
+BRCA1,c.426C>G,p.Pro142=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.426C>T,p.Pro142=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.427G>A,p.Glu143Lys,missense,Benign,0,0.631,0.524
+BRCA1,c.427G>T,p.Glu143Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.432T>C,p.Asn144=,sinonim,Likely benign,0,0.033,0.03
+BRCA1,c.438C>G,p.Ser146=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.438C>T,p.Ser146=,sinonim,Likely benign,0,0.007,0.004
+BRCA1,c.439T>C,p.Leu147=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.441G>C,p.Leu147Phe,missense,Likely benign,0,0.487,0.343
+BRCA1,c.445G>T,p.Glu149Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.450C>A,p.Thr150=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.450C>T,p.Thr150=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.456C>T,p.Leu152=,sinonim,Likely benign,0,0.003,0.0
+BRCA1,c.459T>C,p.Ser153=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.463C>G,p.Gln155Glu,missense,Benign,0,0.197,0.127
+BRCA1,c.463C>T,p.Gln155Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.465A>G,p.Gln155=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.468C>G,p.Leu156=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.468C>T,p.Leu156=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.471T>C,p.Ser157=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.474C>T,p.Asn158=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.477T>C,p.Leu159=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.480A>G,p.Gly160=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.483T>A,p.Thr161=,sinonim,Likely benign,0,0.008,0.008
+BRCA1,c.483T>C,p.Thr161=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.486G>T,p.Val162=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.492T>G,p.Thr164=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.495G>A,p.Leu165=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.495G>C,p.Leu165=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.495G>T,p.Leu165=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.496A>C,p.Arg166=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.498G>A,p.Arg166=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.501A>G,p.Thr167=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.502A>T,p.Lys168Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.504G>A,p.Lys168=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.505C>T,p.Gln169Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.507G>A,p.Gln169=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.507G>C,p.Gln169His,missense,Likely benign,0,0.187,0.134
+BRCA1,c.508C>A,p.Arg170=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.508C>T,p.Arg170Trp,missense,Benign,0,0.202,0.255
+BRCA1,c.510G>A,p.Arg170=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.510G>C,p.Arg170=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.511A>G,p.Ile171Val,missense,Likely benign,0,0.125,0.08
+BRCA1,c.514C>T,p.Gln172Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.516A>G,p.Gln172=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.519T>A,p.Pro173=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.519T>G,p.Pro173=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.520C>T,p.Gln174Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.522A>G,p.Gln174=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.525G>A,p.Lys175=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.528G>A,p.Thr176=,sinonim,Likely benign,0,0.089,0.024
+BRCA1,c.528G>C,p.Thr176=,sinonim,Likely benign,0,0.118,0.034
+BRCA1,c.528G>T,p.Thr176=,sinonim,Likely benign,0,0.118,0.034
+BRCA1,c.534C>A,p.Val178=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.534C>T,p.Val178=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.536A>G,p.Tyr179Cys,missense,Benign,0,0.15,0.573
+BRCA1,c.536A>T,p.Tyr179Phe,missense,Likely benign,0,0.15,0.338
+BRCA1,c.537C>T,p.Tyr179=,sinonim,Likely benign,0,0.006,0.007
+BRCA1,c.540T>C,p.Ile180=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.541G>T,p.Glu181Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.543A>G,p.Glu181=,sinonim,Likely benign,0,0.007,0.005
+BRCA1,c.544T>C,p.Leu182=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.546G>A,p.Leu182=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.549A>C,p.Gly183=,sinonim,Likely benign,0,0.036,0.038
+BRCA1,c.557C>A,p.Ser186Tyr,missense,Benign,0,0.91,0.847
+BRCA1,c.561T>C,p.Ser187=,sinonim,Likely benign,0,0.002,0.004
+BRCA1,c.564A>G,p.Glu188=,sinonim,Likely benign,0,0.049,0.056
+BRCA1,c.567T>C,p.Asp189=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.570C>A,p.Thr190=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.570C>T,p.Thr190=,sinonim,Likely benign,0,0.011,0.009
+BRCA1,c.571G>A,p.Val191Ile,missense,Benign,0,0.398,0.135
+BRCA1,c.576T>C,p.Asn192=,sinonim,Likely benign,0,0.04,0.022
+BRCA1,c.579G>A,p.Lys193=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.588T>C,p.Tyr196=,sinonim,Likely benign,0,0.031,0.034
+BRCA1,c.591C>T,p.Cys197=,sinonim,Benign,0,0.003,0.002
+BRCA1,c.600A>C,p.Gly200=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.600A>G,p.Gly200=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.600A>T,p.Gly200=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.603T>C,p.Asp201=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.606A>G,p.Gln202=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.610T>C,p.Leu204=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.612G>A,p.Leu204=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.615A>G,p.Leu205=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.618A>G,p.Gln206=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.621C>A,p.Ile207=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.621C>T,p.Ile207=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.624C>T,p.Thr208=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.627T>C,p.Pro209=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.630A>G,p.Gln210=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.633A>G,p.Gly211=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.636C>T,p.Thr212=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.637A>C,p.Arg213=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.639G>A,p.Arg213=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.641A>G,p.Asp214Gly,missense,Benign,0,0.102,0.079
+BRCA1,c.642T>C,p.Asp214=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.645A>G,p.Glu215=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.648C>A,p.Ile216=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.648C>T,p.Ile216=,sinonim,Likely benign,0,0.0,0.004
+BRCA1,c.652T>C,p.Leu218=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.652T>G,p.Leu218Val,missense,Benign,0,0.199,0.111
+BRCA1,c.660T>A,p.Ser220=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.661G>A,p.Ala221Thr,missense,Likely benign,0,0.001,0.034
+BRCA1,c.663A>C,p.Ala221=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.663A>G,p.Ala221=,sinonim,Benign/Likely benign,0,0.0,0.001
+BRCA1,c.663A>T,p.Ala221=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.669G>A,p.Lys223=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.675T>G,p.Ala225=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.678T>A,p.Cys226Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.678T>C,p.Cys226=,sinonim,Likely benign,0,0.081,0.084
+BRCA1,c.679G>T,p.Glu227Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.686C>A,p.Ser229Tyr,missense,Likely benign,0,0.361,0.36
+BRCA1,c.688G>T,p.Glu230Ter,nonsense,Pathogenic/Likely pathogenic,1,0.997,1.0
+BRCA1,c.692C>A,p.Thr231Lys,missense,Likely benign,0,0.01,0.045
+BRCA1,c.693G>A,p.Thr231=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.693G>T,p.Thr231=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.696T>C,p.Asp232=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.699A>G,p.Val233=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.699A>T,p.Val233=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.702A>G,p.Thr234=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.703A>T,p.Asn235Tyr,missense,Likely benign,0,0.359,0.446
+BRCA1,c.705T>C,p.Asn235=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.708T>C,p.Thr236=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.709G>T,p.Glu237Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.711A>G,p.Glu237=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.716A>G,p.His239Arg,missense,Benign,0,0.267,0.46
+BRCA1,c.717T>C,p.His239=,sinonim,Likely benign,0,0.007,0.005
+BRCA1,c.718C>T,p.Gln240Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.723C>A,p.Pro241=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.723C>G,p.Pro241=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.723C>T,p.Pro241=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.732T>C,p.Asn244=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.735T>C,p.Asp245=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.736T>C,p.Leu246=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.736T>G,p.Leu246Val,missense,Benign,0,0.26,0.132
+BRCA1,c.737T>A,p.Leu246Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.738G>A,p.Leu246=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.739A>G,p.Asn247Asp,missense,Likely benign,0,0.21,0.119
+BRCA1,c.741C>T,p.Asn247=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.743C>A,p.Thr248Asn,missense,Likely benign,0,0.05,0.113
+BRCA1,c.744C>G,p.Thr248=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.744C>T,p.Thr248=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.747T>G,p.Thr249=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.750G>A,p.Glu250=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.756T>C,p.Arg252=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.759A>C,p.Ala253=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.759A>T,p.Ala253=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.762T>C,p.Ala254=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.763G>T,p.Glu255Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.765G>A,p.Glu255=,sinonim,Benign/Likely benign,0,0.0,0.001
+BRCA1,c.766A>C,p.Arg256=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.768G>A,p.Arg256=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.771T>C,p.His257=,sinonim,Likely benign,0,0.012,0.008
+BRCA1,c.778A>T,p.Lys260Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.783T>G,p.Tyr261Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.784C>T,p.Gln262Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.786G>A,p.Gln262=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.787G>T,p.Gly263Cys,missense,Likely benign,0,0.242,0.233
+BRCA1,c.788G>C,p.Gly263Ala,missense,Likely benign,0,0.205,0.154
+BRCA1,c.789T>C,p.Gly263=,sinonim,Likely benign,0,0.022,0.017
+BRCA1,c.790A>T,p.Ser264Cys,missense,Likely benign,0,0.39,0.239
+BRCA1,c.795T>C,p.Ser265=,sinonim,Benign,0,0.0,0.002
+BRCA1,c.800C>A,p.Ser267Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.800C>G,p.Ser267Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.804C>T,p.Asn268=,sinonim,Benign/Likely benign,0,0.008,0.007
+BRCA1,c.806T>A,p.Leu269Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.807G>A,p.Leu269=,sinonim,Benign,0,0.0,0.001
+BRCA1,c.807G>T,p.Leu269Phe,missense,Likely benign,0,0.056,0.143
+BRCA1,c.810T>C,p.His270=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.811G>A,p.Val271Met,missense,Benign,0,0.855,0.797
+BRCA1,c.813G>A,p.Val271=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.813G>T,p.Val271=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.814G>T,p.Glu272Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.819A>G,p.Pro273=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.819A>T,p.Pro273=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.822T>A,p.Cys274Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.823G>A,p.Gly275Ser,missense,Benign,0,0.705,0.729
+BRCA1,c.824G>A,p.Gly275Asp,missense,Benign,0,0.705,0.953
+BRCA1,c.825C>T,p.Gly275=,sinonim,Likely benign,0,0.074,0.064
+BRCA1,c.827C>G,p.Thr276Arg,missense,Benign,0,0.647,0.883
+BRCA1,c.828A>G,p.Thr276=,sinonim,Likely benign,0,0.116,0.099
+BRCA1,c.831T>C,p.Asn277=,sinonim,Likely benign,0,0.011,0.007
+BRCA1,c.834T>A,p.Thr278=,sinonim,Likely benign,0,0.007,0.006
+BRCA1,c.834T>G,p.Thr278=,sinonim,Likely benign,0,0.007,0.006
+BRCA1,c.837T>C,p.His279=,sinonim,Likely benign,0,0.011,0.005
+BRCA1,c.839C>G,p.Ala280Gly,missense,Benign,0,0.844,0.735
+BRCA1,c.840C>G,p.Ala280=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.843C>T,p.Ser281=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.845C>A,p.Ser282Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.846A>T,p.Ser282=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.848T>A,p.Leu283Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.848T>G,p.Leu283Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.849A>G,p.Leu283=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.850C>T,p.Gln284Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.856G>T,p.Glu286Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.858G>A,p.Glu286=,sinonim,Likely benign,0,0.224,0.209
+BRCA1,c.864C>A,p.Ser288Arg,missense,Likely benign,0,0.904,0.938
+BRCA1,c.864C>T,p.Ser288=,sinonim,Likely benign,0,0.006,0.007
+BRCA1,c.869T>A,p.Leu290Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.869T>G,p.Leu290Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.870A>G,p.Leu290=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.872T>G,p.Leu291Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.876C>T,p.Leu292=,sinonim,Likely benign,0,0.012,0.006
+BRCA1,c.879T>G,p.Thr293=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.885C>T,p.Asp295=,sinonim,Likely benign,0,0.06,0.055
+BRCA1,c.886A>T,p.Arg296Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.891G>A,p.Met297Ile,missense,Benign,0,0.559,0.357
+BRCA1,c.891G>T,p.Met297Ile,missense,Benign,0,0.559,0.357
+BRCA1,c.895G>T,p.Val299Leu,missense,Benign,0,0.7,0.538
+BRCA1,c.898G>T,p.Glu300Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.901A>C,p.Lys301Gln,missense,Likely benign,0,0.938,0.699
+BRCA1,c.912C>T,p.Phe304=,sinonim,Likely benign,0,0.006,0.005
+BRCA1,c.915T>C,p.Cys305=,sinonim,Likely benign,0,0.167,0.153
+BRCA1,c.918T>C,p.Asn306=,sinonim,Likely benign,0,0.04,0.034
+BRCA1,c.924C>A,p.Ser308Arg,missense,Likely benign,0,0.805,0.888
+BRCA1,c.925A>T,p.Lys309Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.927A>G,p.Lys309=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.928C>T,p.Gln310Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.930G>A,p.Gln310=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.933T>C,p.Pro311=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.936C>G,p.Gly312=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.936C>T,p.Gly312=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.937T>C,p.Leu313=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.940G>A,p.Ala314Thr,missense,Likely benign,0,0.333,0.4
+BRCA1,c.945G>A,p.Arg315=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.946A>G,p.Ser316Gly,missense,Benign,0,0.514,0.24
+BRCA1,c.948C>T,p.Ser316=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.949C>T,p.Gln317Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.951A>G,p.Gln317=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.953A>T,p.His318Leu,missense,Likely pathogenic,1,0.044,0.072
+BRCA1,c.954T>G,p.His318Gln,missense,Benign/Likely benign,0,0.001,0.007
+BRCA1,c.957C>T,p.Asn319=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.958A>C,p.Arg320=,sinonim,Benign,0,0.003,0.003
+BRCA1,c.958A>T,p.Arg320Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.962G>A,p.Trp321Ter,nonsense,Pathogenic,1,0.993,0.995
+BRCA1,c.963G>A,p.Trp321Ter,nonsense,Pathogenic,1,0.993,0.995
+BRCA1,c.969A>C,p.Gly323=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.969A>G,p.Gly323=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.969A>T,p.Gly323=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.972T>A,p.Ser324Arg,missense,Likely benign,0,0.365,0.523
+BRCA1,c.975G>A,p.Lys325=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.980C>T,p.Thr327Ile,missense,Likely benign,0,0.349,0.416
+BRCA1,c.981A>C,p.Thr327=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.981A>G,p.Thr327=,sinonim,Benign,0,0.002,0.002
+BRCA1,c.981A>T,p.Thr327=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.983G>C,p.Cys328Ser,missense,Likely benign,0,0.343,0.556
+BRCA1,c.984T>C,p.Cys328=,sinonim,Likely benign,0,0.099,0.097
+BRCA1,c.987T>C,p.Asn329=,sinonim,Likely benign,0,0.037,0.029
+BRCA1,c.989A>G,p.Asp330Gly,missense,Likely benign,0,0.253,0.546
+BRCA1,c.990T>C,p.Asp330=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.993G>A,p.Arg331=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.996G>T,p.Arg332=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.997A>G,p.Thr333Ala,missense,Benign,0,0.005,0.014
+BRCA1,c.999T>A,p.Thr333=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.999T>C,p.Thr333=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1001C>A,p.Pro334His,missense,Likely benign,0,0.299,0.437
+BRCA1,c.1001C>T,p.Pro334Leu,missense,Benign,0,0.299,0.348
+BRCA1,c.1002C>A,p.Pro334=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1002C>T,p.Pro334=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1007C>T,p.Thr336Ile,missense,Likely benign,0,0.157,0.127
+BRCA1,c.1009G>T,p.Glu337Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1012A>T,p.Lys338Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1014A>G,p.Lys338=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1015A>T,p.Lys339Ter,nonsense,Likely pathogenic,1,0.997,1.0
+BRCA1,c.1017G>A,p.Lys339=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.1020A>G,p.Val340=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1026G>A,p.Leu342=,sinonim,Benign/Likely benign,0,0.0,0.0
+BRCA1,c.1026G>C,p.Leu342=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1029T>C,p.Asn343=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1035T>A,p.Asp345Glu,missense,Likely benign,0,0.454,0.286
+BRCA1,c.1035T>C,p.Asp345=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1036C>T,p.Pro346Ser,missense,Benign,0,0.047,0.034
+BRCA1,c.1038C>T,p.Pro346=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1039C>T,p.Leu347=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1041G>A,p.Leu347=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1041G>T,p.Leu347=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1044T>A,p.Cys348Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1045G>T,p.Glu349Ter,nonsense,Pathogenic,1,0.991,0.999
+BRCA1,c.1050A>G,p.Arg350=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1054G>T,p.Glu352Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1056A>G,p.Glu352=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1058G>A,p.Trp353Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1059G>A,p.Trp353Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.1063A>T,p.Lys355Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1064A>G,p.Lys355Arg,missense,Likely benign,0,0.218,0.233
+BRCA1,c.1065G>A,p.Lys355=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1066C>T,p.Gln356Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1067A>G,p.Gln356Arg,missense,Benign,0,0.194,0.298
+BRCA1,c.1068G>A,p.Gln356=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1069A>T,p.Lys357Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1071A>G,p.Lys357=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1072C>T,p.Leu358=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1073T>C,p.Leu358Pro,missense,Likely benign,0,0.005,0.043
+BRCA1,c.1074G>A,p.Leu358=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.1077A>G,p.Pro359=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1080C>A,p.Cys360Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1080C>T,p.Cys360=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1082C>G,p.Ser361Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1083A>C,p.Ser361=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1083A>G,p.Ser361=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1086G>C,p.Glu362Asp,missense,Likely benign,0,0.019,0.023
+BRCA1,c.1088A>G,p.Asn363Ser,missense,Likely benign,0,0.007,0.018
+BRCA1,c.1089T>C,p.Asn363=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1092T>C,p.Pro364=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1093A>T,p.Arg365Ter,nonsense,Pathogenic,1,1.0,0.999
+BRCA1,c.1095A>G,p.Arg365=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1098T>C,p.Asp366=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1100C>G,p.Thr367Ser,missense,Likely benign,0,0.056,0.07
+BRCA1,c.1102G>T,p.Glu368Ter,nonsense,Pathogenic,1,0.993,1.0
+BRCA1,c.1104A>T,p.Glu368Asp,missense,Likely benign,0,0.119,0.054
+BRCA1,c.1105G>A,p.Asp369Asn,missense,Benign,0,0.576,0.41
+BRCA1,c.1107T>C,p.Asp369=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.1111C>T,p.Pro371Ser,missense,Likely benign,0,0.077,0.41
+BRCA1,c.1113T>C,p.Pro371=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.1115G>A,p.Trp372Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.1116G>A,p.Trp372Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.1119A>C,p.Ile373=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.1122A>G,p.Thr374=,sinonim,Likely benign,0,0.016,0.016
+BRCA1,c.1123C>T,p.Leu375=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1125A>G,p.Leu375=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1127A>G,p.Asn376Ser,missense,Likely benign,0,0.919,0.653
+BRCA1,c.1128T>C,p.Asn376=,sinonim,Likely benign,0,0.082,0.087
+BRCA1,c.1130G>A,p.Ser377Asn,missense,Likely benign,0,0.292,0.335
+BRCA1,c.1131C>T,p.Ser377=,sinonim,Likely benign,0,0.007,0.001
+BRCA1,c.1134C>T,p.Ser378=,sinonim,Likely benign,0,0.006,0.004
+BRCA1,c.1137T>G,p.Ile379Met,missense,Benign/Likely benign,0,0.615,0.554
+BRCA1,c.1138C>A,p.Gln380Lys,missense,Likely benign,0,0.715,0.756
+BRCA1,c.1138C>T,p.Gln380Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1141A>T,p.Lys381Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.1143A>G,p.Lys381=,sinonim,Likely benign,0,0.02,0.023
+BRCA1,c.1149T>C,p.Asn383=,sinonim,Likely benign,0,0.151,0.128
+BRCA1,c.1150G>T,p.Glu384Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1154G>A,p.Trp385Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1155G>A,p.Trp385Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1159T>A,p.Ser387Thr,missense,Benign,0,0.395,0.298
+BRCA1,c.1161C>T,p.Ser387=,sinonim,Likely benign,0,0.005,0.001
+BRCA1,c.1162A>T,p.Arg388Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1164A>G,p.Arg388=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.1169A>G,p.Asp390Gly,missense,Likely benign,0,0.071,0.079
+BRCA1,c.1170T>C,p.Asp390=,sinonim,Likely benign,0,0.015,0.011
+BRCA1,c.1171G>C,p.Glu391Gln,missense,Likely benign,0,0.504,0.331
+BRCA1,c.1171G>T,p.Glu391Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.1173A>G,p.Glu391=,sinonim,Likely benign,0,0.012,0.008
+BRCA1,c.1174C>T,p.Leu392=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1176G>A,p.Leu392=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.1177T>C,p.Leu393=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1178T>C,p.Leu393Ser,missense,Likely benign,0,0.32,0.487
+BRCA1,c.1178T>G,p.Leu393Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1182T>A,p.Gly394=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1191C>T,p.Asp397=,sinonim,Likely benign,0,0.01,0.006
+BRCA1,c.1193C>A,p.Ser398Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1193C>G,p.Ser398Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1197T>C,p.His399=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1200T>C,p.Asp400=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1203G>A,p.Gly401=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1204G>T,p.Glu402Ter,nonsense,Pathogenic,1,0.861,0.964
+BRCA1,c.1208C>T,p.Ser403Phe,missense,Likely benign,0,0.025,0.071
+BRCA1,c.1209T>C,p.Ser403=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1212A>G,p.Glu404=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1214C>A,p.Ser405Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1214C>G,p.Ser405Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1215A>G,p.Ser405=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1222A>T,p.Lys408Ter,nonsense,Pathogenic,1,0.999,0.998
+BRCA1,c.1227A>G,p.Val409=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1233T>G,p.Asp411Glu,missense,Benign,0,0.265,0.154
+BRCA1,c.1236A>G,p.Val412=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1237T>C,p.Leu413=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1237T>G,p.Leu413Val,missense,Likely benign,0,0.001,0.003
+BRCA1,c.1239G>A,p.Leu413=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1240G>T,p.Asp414Tyr,missense,Likely benign,0,0.04,0.116
+BRCA1,c.1242C>T,p.Asp414=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.1245T>G,p.Val415=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1246C>T,p.Leu416=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1251T>C,p.Asn417=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1252G>T,p.Glu418Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1254G>A,p.Glu418=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1257A>G,p.Val419=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1257A>T,p.Val419=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1260T>C,p.Asp420=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1261G>A,p.Glu421Lys,missense,Likely benign,0,0.079,0.161
+BRCA1,c.1261G>T,p.Glu421Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.1263A>G,p.Glu421=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1266T>C,p.Tyr422=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1266T>G,p.Tyr422Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1268C>G,p.Ser423Cys,missense,Likely benign,0,0.118,0.104
+BRCA1,c.1269T>C,p.Ser423=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1275T>A,p.Ser425=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.1277C>A,p.Ser426Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.1277C>G,p.Ser426Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.1278A>C,p.Ser426=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1278A>G,p.Ser426=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1279G>T,p.Glu427Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1284A>G,p.Lys428=,sinonim,Likely benign,0,0.008,0.008
+BRCA1,c.1285A>G,p.Ile429Val,missense,Likely benign,0,0.254,0.171
+BRCA1,c.1292T>G,p.Leu431Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1293A>G,p.Leu431=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1294C>T,p.Leu432=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1299C>T,p.Ala433=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1302T>C,p.Ser434=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1305T>C,p.Asp435=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1308T>C,p.Pro436=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1311T>C,p.His437=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1312G>T,p.Glu438Ter,nonsense,Pathogenic/Likely pathogenic,1,0.997,1.0
+BRCA1,c.1314G>A,p.Glu438=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1316C>T,p.Ala439Val,missense,Likely benign,0,0.062,0.079
+BRCA1,c.1317T>C,p.Ala439=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1319T>G,p.Leu440Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.1320A>G,p.Leu440=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1326T>A,p.Cys442Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.1326T>C,p.Cys442=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1327A>T,p.Lys443Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1329A>G,p.Lys443=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1332T>C,p.Ser444=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1333G>T,p.Glu445Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1335A>G,p.Glu445=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1336A>C,p.Arg446=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.1344C>T,p.His448=,sinonim,Likely benign,0,0.027,0.032
+BRCA1,c.1348A>T,p.Lys450Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1352C>A,p.Ser451Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.1352C>G,p.Ser451Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.1353A>G,p.Ser451=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1357G>T,p.Glu453Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.1362T>C,p.Ser454=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1365T>C,p.Asn455=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1368T>C,p.Ile456=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1369G>T,p.Glu457Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.1374C>T,p.Asp458=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1375A>T,p.Lys459Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1380A>C,p.Ile460=,sinonim,Likely benign,0,0.027,0.021
+BRCA1,c.1383T>A,p.Phe461Leu,missense,Benign,0,0.661,0.782
+BRCA1,c.1386G>A,p.Gly462=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.1389A>G,p.Lys463=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.1392C>G,p.Thr464=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.1392C>T,p.Thr464=,sinonim,Benign,0,0.002,0.003
+BRCA1,c.1393T>G,p.Tyr465Asp,missense,Likely benign,0,0.395,0.661
+BRCA1,c.1395T>C,p.Tyr465=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1395T>G,p.Tyr465Ter,nonsense,Pathogenic/Likely pathogenic,1,0.996,0.999
+BRCA1,c.1396C>A,p.Arg466=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.1398G>A,p.Arg466=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.1398G>C,p.Arg466=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.1398G>T,p.Arg466=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.1399A>T,p.Lys467Ter,nonsense,Pathogenic,1,0.949,0.982
+BRCA1,c.1401G>A,p.Lys467=,sinonim,Likely benign,0,0.162,0.064
+BRCA1,c.1404G>A,p.Lys468=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1413C>A,p.Leu471=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1416C>A,p.Pro472=,sinonim,Likely benign,0,0.0,0.003
+BRCA1,c.1416C>T,p.Pro472=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1418A>G,p.Asn473Ser,missense,Benign,0,0.271,0.293
+BRCA1,c.1418A>T,p.Asn473Ile,missense,Benign,0,0.271,0.42
+BRCA1,c.1419C>T,p.Asn473=,sinonim,Likely benign,0,0.034,0.024
+BRCA1,c.1420T>C,p.Leu474=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1421T>C,p.Leu474Ser,missense,Likely benign,0,0.316,0.578
+BRCA1,c.1421T>G,p.Leu474Ter,nonsense,Pathogenic,1,0.989,0.999
+BRCA1,c.1422A>G,p.Leu474=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.1427A>G,p.His476Arg,missense,Benign/Likely benign,0,0.23,0.458
+BRCA1,c.1428T>C,p.His476=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.1434T>C,p.Thr478=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1434T>G,p.Thr478=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1440T>C,p.Asn480=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1441C>T,p.Leu481=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1445T>C,p.Ile482Thr,missense,Likely benign,0,0.282,0.483
+BRCA1,c.1446T>A,p.Ile482=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1446T>C,p.Ile482=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1450G>T,p.Gly484Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1455A>T,p.Ala485=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1456T>C,p.Phe486Leu,missense,Benign,0,0.086,0.074
+BRCA1,c.1458T>A,p.Phe486Leu,missense,Benign/Likely benign,0,0.086,0.074
+BRCA1,c.1458T>C,p.Phe486=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1458T>G,p.Phe486Leu,missense,Likely benign,0,0.086,0.074
+BRCA1,c.1461T>A,p.Val487=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1464T>A,p.Thr488=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1464T>C,p.Thr488=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1465G>T,p.Glu489Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1467G>A,p.Glu489=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1468C>T,p.Pro490Ser,missense,Likely benign,0,0.176,0.459
+BRCA1,c.1470A>G,p.Pro490=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1471C>T,p.Gln491Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1474A>G,p.Ile492Val,missense,Benign/Likely benign,0,0.321,0.161
+BRCA1,c.1480C>T,p.Gln494Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1482A>G,p.Gln494=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.1483G>T,p.Glu495Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1486C>T,p.Arg496Cys,missense,Benign,0,0.507,0.403
+BRCA1,c.1487G>A,p.Arg496His,missense,Benign,0,0.234,0.138
+BRCA1,c.1487G>C,p.Arg496Pro,missense,Likely benign,0,0.327,0.223
+BRCA1,c.1491C>G,p.Pro497=,sinonim,Likely benign,0,0.048,0.063
+BRCA1,c.1491C>T,p.Pro497=,sinonim,Likely benign,0,0.048,0.063
+BRCA1,c.1496C>A,p.Thr499Lys,missense,Likely benign,0,0.555,0.641
+BRCA1,c.1497A>T,p.Thr499=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.1500T>C,p.Asn500=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.1501A>T,p.Lys501Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1503A>G,p.Lys501=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.1505T>G,p.Leu502Ter,nonsense,Pathogenic,1,0.996,0.998
+BRCA1,c.1506A>G,p.Leu502=,sinonim,Likely benign,0,0.016,0.002
+BRCA1,c.1507A>T,p.Lys503Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1509G>A,p.Lys503=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1509G>T,p.Lys503Asn,missense,Likely benign,0,0.358,0.422
+BRCA1,c.1511G>A,p.Arg504His,missense,Benign,0,0.068,0.041
+BRCA1,c.1512T>G,p.Arg504=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1513A>T,p.Lys505Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1515A>G,p.Lys505=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1519A>T,p.Arg507Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1521A>G,p.Arg507=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1524T>C,p.Pro508=,sinonim,Likely benign,0,0.074,0.021
+BRCA1,c.1524T>G,p.Pro508=,sinonim,Likely benign,0,0.091,0.021
+BRCA1,c.1527A>C,p.Thr509=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1527A>G,p.Thr509=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1529C>A,p.Ser510Ter,nonsense,Pathogenic,1,0.999,0.998
+BRCA1,c.1529C>G,p.Ser510Ter,nonsense,Pathogenic,1,0.999,0.998
+BRCA1,c.1530A>T,p.Ser510=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1533C>A,p.Gly511=,sinonim,Likely benign,0,0.006,0.006
+BRCA1,c.1533C>G,p.Gly511=,sinonim,Likely benign,0,0.006,0.006
+BRCA1,c.1534C>T,p.Leu512Phe,missense,Benign,0,0.365,0.249
+BRCA1,c.1536T>C,p.Leu512=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1542T>C,p.Pro514=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1543G>T,p.Glu515Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.1545G>A,p.Glu515=,sinonim,Likely benign,0,0.217,0.183
+BRCA1,c.1549T>C,p.Phe517Leu,missense,Likely benign,0,0.881,0.722
+BRCA1,c.1554C>T,p.Ile518=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.1561G>C,p.Ala521Pro,missense,Likely benign,0,0.139,0.531
+BRCA1,c.1563A>G,p.Ala521=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1564G>A,p.Asp522Asn,missense,Likely benign,0,0.448,0.271
+BRCA1,c.1567T>C,p.Leu523=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.1568T>A,p.Leu523Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.1569G>A,p.Leu523=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1572A>G,p.Ala524=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1575T>C,p.Val525=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1576C>T,p.Gln526Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.1578A>G,p.Gln526=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1581G>A,p.Lys527=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1585C>G,p.Pro529Ala,missense,Likely benign,0,0.176,0.334
+BRCA1,c.1587T>C,p.Pro529=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.1587T>G,p.Pro529=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.1596A>T,p.Ile532=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1599T>C,p.Asn533=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1600C>T,p.Gln534Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1611C>G,p.Asn537Lys,missense,Likely benign,0,0.192,0.241
+BRCA1,c.1611C>T,p.Asn537=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1612C>T,p.Gln538Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1613A>G,p.Gln538Arg,missense,Likely benign,0,0.035,0.128
+BRCA1,c.1614A>G,p.Gln538=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1616C>T,p.Thr539Met,missense,Benign,0,0.001,0.002
+BRCA1,c.1617G>A,p.Thr539=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1617G>T,p.Thr539=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1618G>T,p.Glu540Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1620G>A,p.Glu540=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1621C>T,p.Gln541Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.1626T>C,p.Asn542=,sinonim,Likely benign,0,0.011,0.015
+BRCA1,c.1629T>C,p.Gly543=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1629T>G,p.Gly543=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1630C>T,p.Gln544Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1632A>G,p.Gln544=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1635G>A,p.Val545=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1641T>C,p.Asn547=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1643T>G,p.Ile548Ser,missense,Likely benign,0,0.059,0.24
+BRCA1,c.1644T>C,p.Ile548=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1647T>C,p.Thr549=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1647T>G,p.Thr549=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1648A>C,p.Asn550His,missense,Benign,0,0.067,0.042
+BRCA1,c.1650T>C,p.Asn550=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1653T>C,p.Ser551=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.1655G>T,p.Gly552Val,missense,Likely benign,0,0.1,0.313
+BRCA1,c.1660G>T,p.Glu554Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1666A>C,p.Lys556Gln,missense,Likely benign,0,0.124,0.062
+BRCA1,c.1671A>C,p.Thr557=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1677T>G,p.Gly559=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1686T>C,p.Ile562=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1687C>T,p.Gln563Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1689G>A,p.Gln563=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1689G>T,p.Gln563His,missense,Likely benign,0,0.207,0.211
+BRCA1,c.1693G>T,p.Glu565Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1695G>A,p.Glu565=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1695G>C,p.Glu565Asp,missense,Likely benign,0,0.191,0.227
+BRCA1,c.1703C>T,p.Pro568Leu,missense,Benign,0,0.031,0.151
+BRCA1,c.1704T>C,p.Pro568=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1704T>G,p.Pro568=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1707C>T,p.Asn569=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.1710A>G,p.Pro570=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1714G>T,p.Glu572Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1716A>G,p.Glu572=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1718C>G,p.Ser573Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1722C>A,p.Leu574=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1722C>T,p.Leu574=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1723G>T,p.Glu575Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1725A>G,p.Glu575=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1728A>G,p.Lys576=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1729G>T,p.Glu577Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1731A>G,p.Glu577=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1734T>A,p.Ser578=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1734T>C,p.Ser578=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1734T>G,p.Ser578=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1737T>C,p.Ala579=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1737T>G,p.Ala579=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1740C>T,p.Phe580=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1741A>T,p.Lys581Ter,nonsense,Pathogenic,1,0.996,0.998
+BRCA1,c.1746G>A,p.Thr582=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1747A>T,p.Lys583Ter,nonsense,Pathogenic,1,1.0,0.999
+BRCA1,c.1749A>G,p.Lys583=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1752T>A,p.Ala584=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1752T>C,p.Ala584=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1753G>T,p.Glu585Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1755A>G,p.Glu585=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1758T>A,p.Pro586=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1758T>C,p.Pro586=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1761A>C,p.Ile587=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1764C>T,p.Ser588=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1767C>T,p.Ser589=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1773A>C,p.Ile591=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1773A>T,p.Ile591=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1776C>T,p.Ser592=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.1779T>C,p.Asn593=,sinonim,Likely benign,0,0.008,0.005
+BRCA1,c.1785A>G,p.Glu595=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.1788C>T,p.Leu596=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.1789G>A,p.Glu597Lys,missense,Benign,0,0.323,0.304
+BRCA1,c.1789G>T,p.Glu597Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1791A>G,p.Glu597=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.1792T>C,p.Leu598=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1793T>A,p.Leu598Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.1793T>G,p.Leu598Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.1794A>G,p.Leu598=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1797T>C,p.Asn599=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1800C>A,p.Ile600=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.1800C>G,p.Ile600Met,missense,Likely benign,0,0.756,0.536
+BRCA1,c.1800C>T,p.Ile600=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.1803C>A,p.His601Gln,missense,Likely benign,0,0.775,0.788
+BRCA1,c.1803C>T,p.His601=,sinonim,Likely benign,0,0.01,0.005
+BRCA1,c.1808C>G,p.Ser603Ter,nonsense,Pathogenic,1,0.993,1.0
+BRCA1,c.1809A>C,p.Ser603=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1815A>G,p.Ala605=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1818T>C,p.Pro606=,sinonim,Likely benign,0,0.01,0.012
+BRCA1,c.1818T>G,p.Pro606=,sinonim,Likely benign,0,0.01,0.012
+BRCA1,c.1819A>T,p.Lys607Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1824G>A,p.Lys608=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.1827T>C,p.Asn609=,sinonim,Likely benign,0,0.006,0.008
+BRCA1,c.1828A>C,p.Arg610=,sinonim,Likely benign,0,0.049,0.056
+BRCA1,c.1830G>A,p.Arg610=,sinonim,Likely benign,0,0.049,0.056
+BRCA1,c.1833G>A,p.Leu611=,sinonim,Likely benign,0,0.018,0.017
+BRCA1,c.1834A>G,p.Arg612Gly,missense,Benign,0,0.395,0.451
+BRCA1,c.1836G>A,p.Arg612=,sinonim,Likely benign,0,0.006,0.004
+BRCA1,c.1839G>A,p.Arg613=,sinonim,Likely benign,0,0.016,0.01
+BRCA1,c.1840A>T,p.Lys614Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.1842G>A,p.Lys614=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.1845T>C,p.Ser615=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1848T>C,p.Ser616=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.1850C>A,p.Thr617Asn,missense,Likely benign,0,0.661,0.414
+BRCA1,c.1851C>A,p.Thr617=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1851C>G,p.Thr617=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1854G>A,p.Arg618=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1857T>C,p.His619=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.1860T>A,p.Ile620=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1863T>C,p.His621=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1865C>T,p.Ala622Val,missense,Benign,0,0.162,0.091
+BRCA1,c.1866G>A,p.Ala622=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1866G>T,p.Ala622=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1870G>T,p.Glu624Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.1872A>G,p.Glu624=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.1873C>T,p.Leu625=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1875A>G,p.Leu625=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1881C>T,p.Val627=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1884T>C,p.Ser628=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1885A>T,p.Arg629Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.1893A>C,p.Leu631=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1893A>G,p.Leu631=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1896C>T,p.Ser632=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1897C>A,p.Pro633Thr,missense,Likely benign,0,0.266,0.289
+BRCA1,c.1901C>G,p.Pro634Arg,missense,Likely benign,0,0.485,0.66
+BRCA1,c.1902T>A,p.Pro634=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1902T>C,p.Pro634=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1905T>C,p.Asn635=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1908T>A,p.Cys636Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1908T>C,p.Cys636=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1911T>C,p.Thr637=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1912G>T,p.Glu638Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1914A>G,p.Glu638=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.1916T>A,p.Leu639Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.1917G>A,p.Leu639=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.1918C>T,p.Gln640Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.1920A>G,p.Gln640=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1923T>C,p.Ile641=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1924G>C,p.Asp642His,missense,Benign,0,0.621,0.808
+BRCA1,c.1926T>C,p.Asp642=,sinonim,Likely benign,0,0.016,0.01
+BRCA1,c.1927A>G,p.Ser643Gly,missense,Benign,0,0.886,0.558
+BRCA1,c.1929T>C,p.Ser643=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.1932T>G,p.Cys644Trp,missense,Likely benign,0,0.473,0.798
+BRCA1,c.1941T>C,p.Ser647=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1942G>T,p.Glu648Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1944A>G,p.Glu648=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1945G>T,p.Glu649Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1947G>A,p.Glu649=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1950A>T,p.Ile650=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1953G>A,p.Lys651=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.1954A>T,p.Lys652Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.1959A>G,p.Lys653=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1960A>G,p.Lys654Glu,missense,Likely benign,0,0.125,0.071
+BRCA1,c.1960A>T,p.Lys654Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1962G>A,p.Lys654=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1963T>G,p.Tyr655Asp,missense,Likely benign,0,0.237,0.271
+BRCA1,c.1965C>A,p.Tyr655Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1965C>G,p.Tyr655Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.1965C>T,p.Tyr655=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1968C>T,p.Asn656=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.1969C>T,p.Gln657Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.1971A>G,p.Gln657=,sinonim,Benign,0,0.002,0.002
+BRCA1,c.1974G>A,p.Met658Ile,missense,Benign,0,0.071,0.096
+BRCA1,c.1977A>G,p.Pro659=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1977A>T,p.Pro659=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.1980C>G,p.Val660=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1980C>T,p.Val660=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.1983G>A,p.Arg661=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.1986C>T,p.His662=,sinonim,Likely benign,0,0.004,0.005
+BRCA1,c.1989C>T,p.Ser663=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1998A>G,p.Leu666=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.1999C>T,p.Gln667Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2001A>G,p.Gln667=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2002C>T,p.Leu668Phe,missense,Benign,0,0.228,0.286
+BRCA1,c.2004C>A,p.Leu668=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2004C>G,p.Leu668=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2004C>T,p.Leu668=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2008G>T,p.Glu670Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2010A>G,p.Glu670=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2014A>T,p.Lys672Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2016A>G,p.Lys672=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2017G>T,p.Glu673Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2022T>C,p.Pro674=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2022T>G,p.Pro674=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2025A>C,p.Ala675=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2028T>C,p.Thr676=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2028T>G,p.Thr676=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2029G>T,p.Gly677Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2034C>G,p.Ala678=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2034C>T,p.Ala678=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2035A>T,p.Lys679Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2037G>A,p.Lys679=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2038A>T,p.Lys680Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2040G>A,p.Lys680=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.2043T>C,p.Ser681=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2046C>T,p.Asn682=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2049G>A,p.Lys683=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2052A>C,p.Pro684=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2055T>C,p.Asn685=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2056G>T,p.Glu686Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2059C>T,p.Gln687Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2064A>G,p.Thr688=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2064A>T,p.Thr688=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2068A>T,p.Lys690Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2070A>G,p.Lys690=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2076T>C,p.His692=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2077G>A,p.Asp693Asn,missense,Benign,0,0.169,0.174
+BRCA1,c.2079C>T,p.Asp693=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2082C>G,p.Ser694Arg,missense,Likely benign,0,0.278,0.452
+BRCA1,c.2082C>T,p.Ser694=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.2083G>T,p.Asp695Tyr,missense,Benign,0,0.465,0.588
+BRCA1,c.2088T>C,p.Thr696=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2094A>T,p.Pro698=,sinonim,Likely benign,0,0.006,0.007
+BRCA1,c.2095G>T,p.Glu699Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2097G>A,p.Glu699=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2100G>A,p.Leu700=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.2101A>T,p.Lys701Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2103G>A,p.Lys701=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2104T>C,p.Leu702=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.2105T>G,p.Leu702Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2109A>C,p.Thr703=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2109A>G,p.Thr703=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.2112T>C,p.Asn704=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2115A>C,p.Ala705=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2115A>G,p.Ala705=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2115A>T,p.Ala705=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2118T>C,p.Pro706=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2121T>G,p.Gly707=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2127T>C,p.Phe709=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2130T>A,p.Thr710=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2130T>C,p.Thr710=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2130T>G,p.Thr710=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2131A>T,p.Lys711Ter,nonsense,Pathogenic/Likely pathogenic,1,0.98,0.996
+BRCA1,c.2133G>A,p.Lys711=,sinonim,Likely benign,0,0.136,0.04
+BRCA1,c.2138C>A,p.Ser713Ter,nonsense,Pathogenic,1,0.997,0.994
+BRCA1,c.2138C>G,p.Ser713Ter,nonsense,Pathogenic,1,0.997,0.994
+BRCA1,c.2139A>C,p.Ser713=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2139A>G,p.Ser713=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2142T>C,p.Asn714=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.2145C>G,p.Thr715=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2145C>T,p.Thr715=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2148T>C,p.Ser716=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2149G>T,p.Glu717Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.2154T>G,p.Leu718=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2155A>G,p.Lys719Glu,missense,Benign,0,0.007,0.01
+BRCA1,c.2155A>T,p.Lys719Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.2157A>G,p.Lys719=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2158G>T,p.Glu720Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2160A>G,p.Glu720=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2167A>G,p.Asn723Asp,missense,Benign,0,0.128,0.164
+BRCA1,c.2172T>C,p.Pro724=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2172T>G,p.Pro724=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2175C>T,p.Ser725=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2178T>A,p.Leu726=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2180C>T,p.Pro727Leu,missense,Benign,0,0.06,0.198
+BRCA1,c.2181A>G,p.Pro727=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2182A>T,p.Arg728Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2184A>G,p.Arg728=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2185G>T,p.Glu729Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2187A>G,p.Glu729=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2188G>T,p.Glu730Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2190A>G,p.Glu730=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2194G>T,p.Glu732Ter,nonsense,Pathogenic,1,0.991,1.0
+BRCA1,c.2196A>G,p.Glu732=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2197G>T,p.Glu733Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2199G>A,p.Glu733=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2202A>C,p.Lys734Asn,missense,Likely benign,0,0.017,0.022
+BRCA1,c.2203C>T,p.Leu735=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.2205A>G,p.Leu735=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2206G>T,p.Glu736Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2207A>C,p.Glu736Ala,missense,Benign/Likely benign,0,0.124,0.139
+BRCA1,c.2207A>G,p.Glu736Gly,missense,Likely benign,0,0.003,0.016
+BRCA1,c.2208A>G,p.Glu736=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2211A>C,p.Thr737=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2211A>G,p.Thr737=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2214T>C,p.Val738=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2214T>G,p.Val738=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2215A>T,p.Lys739Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2217A>G,p.Lys739=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2220G>A,p.Val740=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2223T>C,p.Ser741=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2226T>C,p.Asn742=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2230G>A,p.Ala744Thr,missense,Likely benign,0,0.007,0.05
+BRCA1,c.2232T>A,p.Ala744=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2232T>C,p.Ala744=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.2232T>G,p.Ala744=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2233G>T,p.Glu745Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.2238C>T,p.Asp746=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2241C>T,p.Pro747=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2245G>C,p.Asp749His,missense,Likely benign,0,0.842,0.688
+BRCA1,c.2247T>C,p.Asp749=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.2250C>G,p.Leu750=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2250C>T,p.Leu750=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2251A>G,p.Met751Val,missense,Likely benign,0,0.011,0.031
+BRCA1,c.2254T>C,p.Leu752=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2255T>A,p.Leu752Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.2255T>G,p.Leu752Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.2259T>C,p.Ser753=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2260G>T,p.Gly754Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2262A>G,p.Gly754=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2263G>T,p.Glu755Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.2268G>A,p.Arg756=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2271T>G,p.Val757=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.2273T>A,p.Leu758Ter,nonsense,Pathogenic,1,0.961,0.997
+BRCA1,c.2274G>A,p.Leu758=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2275C>T,p.Gln759Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2277A>G,p.Gln759=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2280T>G,p.Thr760=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2281G>T,p.Glu761Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2284A>C,p.Arg762=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2286A>G,p.Arg762=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2286A>T,p.Arg762Ser,missense,Benign,0,0.265,0.503
+BRCA1,c.2289T>C,p.Ser763=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2292A>G,p.Val764=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2293G>T,p.Glu765Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2295G>A,p.Glu765=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2298T>C,p.Ser766=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.2301C>T,p.Ser767=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.2309C>A,p.Ser770Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2309C>G,p.Ser770Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2310A>G,p.Ser770=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2311T>C,p.Leu771=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.2312T>A,p.Leu771Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2313G>A,p.Leu771=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2315T>C,p.Val772Ala,missense,Benign,0,0.617,0.504
+BRCA1,c.2316A>C,p.Val772=,sinonim,Likely benign,0,0.01,0.011
+BRCA1,c.2316A>G,p.Val772=,sinonim,Likely benign,0,0.01,0.011
+BRCA1,c.2316A>T,p.Val772=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2319T>C,p.Pro773=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2322T>A,p.Gly774=,sinonim,Likely benign,0,0.006,0.003
+BRCA1,c.2331T>A,p.Tyr777Ter,nonsense,Pathogenic,1,0.985,1.0
+BRCA1,c.2331T>G,p.Tyr777Ter,nonsense,Pathogenic,1,0.985,1.0
+BRCA1,c.2334C>T,p.Gly778=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2337T>C,p.Thr779=,sinonim,Likely benign,0,0.012,0.008
+BRCA1,c.2338C>T,p.Gln780Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2340G>A,p.Gln780=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.2341G>T,p.Glu781Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2346T>C,p.Ser782=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2347A>G,p.Ile783Val,missense,Benign/Likely benign,0,0.034,0.023
+BRCA1,c.2351C>A,p.Ser784Ter,nonsense,Pathogenic/Likely pathogenic,1,0.998,0.998
+BRCA1,c.2351C>T,p.Ser784Leu,missense,Benign,0,0.341,0.259
+BRCA1,c.2352G>A,p.Ser784=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2352G>C,p.Ser784=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2352G>T,p.Ser784=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2354T>A,p.Leu785Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.2355A>G,p.Leu785=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2356C>T,p.Leu786=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.2358G>T,p.Leu786=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2364T>A,p.Val788=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2369C>T,p.Thr790Ile,missense,Likely benign,0,0.265,0.383
+BRCA1,c.2371C>T,p.Leu791=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2373A>C,p.Leu791=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2373A>G,p.Leu791=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2376G>A,p.Gly792=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2382A>G,p.Ala794=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2385A>T,p.Lys795Asn,missense,Likely benign,0,0.13,0.173
+BRCA1,c.2388A>G,p.Thr796=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2389G>T,p.Glu797Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.2391A>C,p.Glu797Asp,missense,Likely benign,0,0.215,0.139
+BRCA1,c.2394A>G,p.Pro798=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2403T>A,p.Cys801Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2403T>C,p.Cys801=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.2406G>A,p.Val802=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2409T>C,p.Ser803=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2410C>T,p.Gln804Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2411A>T,p.Gln804Leu,missense,Likely benign,0,0.001,0.03
+BRCA1,c.2412G>A,p.Gln804=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2412G>C,p.Gln804His,missense,Benign,0,0.082,0.043
+BRCA1,c.2413T>C,p.Cys805Arg,missense,Likely benign,0,0.147,0.487
+BRCA1,c.2415T>A,p.Cys805Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.2421A>G,p.Ala807=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2424T>C,p.Phe808=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2428A>T,p.Asn810Tyr,missense,Benign,0,0.627,0.46
+BRCA1,c.2430C>T,p.Asn810=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2433C>G,p.Pro811=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2433C>T,p.Pro811=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2434A>T,p.Lys812Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2436G>A,p.Lys812=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2437G>T,p.Gly813Ter,nonsense,Pathogenic,1,0.99,1.0
+BRCA1,c.2440C>T,p.Leu814=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2451T>C,p.Gly817=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2454T>C,p.Cys818=,sinonim,Likely benign,0,0.026,0.028
+BRCA1,c.2457C>G,p.Ser819=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2458A>G,p.Lys820Glu,missense,Benign,0,0.106,0.195
+BRCA1,c.2460A>G,p.Lys820=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2466T>C,p.Asn822=,sinonim,Likely benign,0,0.055,0.013
+BRCA1,c.2467A>G,p.Arg823Gly,missense,Likely benign,0,0.002,0.014
+BRCA1,c.2472T>C,p.Asn824=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2474A>T,p.Asp825Val,missense,Likely benign,0,0.165,0.256
+BRCA1,c.2475C>T,p.Asp825=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2477C>A,p.Thr826Lys,missense,Benign,0,0.207,0.426
+BRCA1,c.2485T>C,p.Phe829Leu,missense,Likely benign,0,0.015,0.046
+BRCA1,c.2487T>C,p.Phe829=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.2488A>T,p.Lys830Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2493T>C,p.Tyr831=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2495C>T,p.Pro832Leu,missense,Likely benign,0,0.036,0.063
+BRCA1,c.2496A>G,p.Pro832=,sinonim,Likely benign,0,0.006,0.004
+BRCA1,c.2496A>T,p.Pro832=,sinonim,Likely benign,0,0.006,0.004
+BRCA1,c.2497T>C,p.Leu833=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2498T>A,p.Leu833Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2499G>A,p.Leu833=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2500G>A,p.Gly834Arg,missense,Likely benign,0,0.004,0.016
+BRCA1,c.2500G>T,p.Gly834Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.2502A>T,p.Gly834=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2515C>T,p.His839Tyr,missense,Benign,0,0.023,0.029
+BRCA1,c.2517C>T,p.His839=,sinonim,Likely benign,0,0.037,0.041
+BRCA1,c.2520T>C,p.Ser840=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2521C>T,p.Arg841Trp,missense,Benign,0,0.062,0.113
+BRCA1,c.2522G>A,p.Arg841Gln,missense,Benign/Likely benign,0,0.001,0.002
+BRCA1,c.2523G>A,p.Arg841=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2523G>C,p.Arg841=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2524G>T,p.Glu842Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2525A>G,p.Glu842Gly,missense,Benign,0,0.16,0.238
+BRCA1,c.2529A>G,p.Thr843=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2535A>C,p.Ile845=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2536G>T,p.Glu846Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2544A>G,p.Glu848=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2545G>T,p.Glu849Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2548A>G,p.Ser850Gly,missense,Likely benign,0,0.531,0.226
+BRCA1,c.2550T>C,p.Ser850=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.2551G>T,p.Glu851Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2553A>G,p.Glu851=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.2556T>C,p.Leu852=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2559T>C,p.Asp853=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.2562T>C,p.Ala854=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2563C>T,p.Gln855Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2565G>A,p.Gln855=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.2566T>C,p.Tyr856His,missense,Benign,0,0.642,0.723
+BRCA1,c.2568T>C,p.Tyr856=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.2568T>G,p.Tyr856Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.2569T>C,p.Leu857=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2570T>A,p.Leu857Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2571G>A,p.Leu857=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2572C>G,p.Gln858Glu,missense,Likely benign,0,0.218,0.291
+BRCA1,c.2572C>T,p.Gln858Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2574G>A,p.Gln858=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.2577T>C,p.Asn859=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2580A>C,p.Thr860=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.2580A>G,p.Thr860=,sinonim,Likely benign,0,0.006,0.002
+BRCA1,c.2583C>T,p.Phe861=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2584A>G,p.Lys862Glu,missense,Benign,0,0.511,0.258
+BRCA1,c.2586G>A,p.Lys862=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2589T>C,p.Val863=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2589T>G,p.Val863=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2591C>G,p.Ser864Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2592A>C,p.Ser864=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.2592A>G,p.Ser864=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.2593A>T,p.Lys865Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.2595G>A,p.Lys865=,sinonim,Likely benign,0,0.203,0.177
+BRCA1,c.2596C>T,p.Arg866Cys,missense,Benign,0,0.218,0.572
+BRCA1,c.2597G>A,p.Arg866His,missense,Benign,0,0.218,0.439
+BRCA1,c.2597G>T,p.Arg866Leu,missense,Likely benign,0,0.218,0.607
+BRCA1,c.2598C>T,p.Arg866=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2599C>T,p.Gln867Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2601G>A,p.Gln867=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.2603C>A,p.Ser868Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2603C>G,p.Ser868Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2604A>C,p.Ser868=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.2604A>G,p.Ser868=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.2604A>T,p.Ser868=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.2610T>C,p.Ala870=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.2612C>T,p.Pro871Leu,missense,Benign,0,0.064,0.056
+BRCA1,c.2613G>A,p.Pro871=,sinonim,Likely benign,0,0.104,0.039
+BRCA1,c.2622T>C,p.Asn874=,sinonim,Likely benign,0,0.047,0.047
+BRCA1,c.2625A>G,p.Pro875=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2625A>T,p.Pro875=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2626G>T,p.Gly876Ter,nonsense,Likely pathogenic,1,0.999,0.999
+BRCA1,c.2628A>G,p.Gly876=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2631T>C,p.Asn877=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2634A>G,p.Ala878=,sinonim,Likely benign,0,0.057,0.007
+BRCA1,c.2635G>T,p.Glu879Ter,nonsense,Pathogenic,1,0.993,1.0
+BRCA1,c.2638G>A,p.Glu880Lys,missense,Likely benign,0,0.001,0.017
+BRCA1,c.2638G>T,p.Glu880Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.2640G>A,p.Glu880=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2640G>C,p.Glu880Asp,missense,Likely benign,0,0.045,0.046
+BRCA1,c.2641G>C,p.Glu881Gln,missense,Benign,0,0.136,0.198
+BRCA1,c.2641G>T,p.Glu881Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.2643A>G,p.Glu881=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2645G>C,p.Cys882Ser,missense,Likely benign,0,0.271,0.391
+BRCA1,c.2646T>A,p.Cys882Ter,nonsense,Pathogenic,1,0.992,0.998
+BRCA1,c.2649A>C,p.Ala883=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2649A>G,p.Ala883=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2652A>G,p.Thr884=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2655C>T,p.Phe885=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2656T>C,p.Ser886Pro,missense,Likely benign,0,0.064,0.08
+BRCA1,c.2658T>C,p.Ser886=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2658T>G,p.Ser886=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2661C>A,p.Ala887=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2661C>G,p.Ala887=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2661C>T,p.Ala887=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2664C>T,p.His888=,sinonim,Likely benign,0,0.011,0.006
+BRCA1,c.2667T>C,p.Ser889=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2669G>T,p.Gly890Val,missense,Benign,0,0.021,0.037
+BRCA1,c.2670G>A,p.Gly890=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2670G>T,p.Gly890=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2673C>G,p.Ser891=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2673C>T,p.Ser891=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2674T>C,p.Leu892=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2675T>C,p.Leu892Ser,missense,Likely benign,0,0.035,0.078
+BRCA1,c.2675T>G,p.Leu892Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.2676A>G,p.Leu892=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2677A>T,p.Lys893Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.2679G>A,p.Lys893=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2680A>T,p.Lys894Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2682A>G,p.Lys894=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2683C>T,p.Gln895Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2685A>G,p.Gln895=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2688T>C,p.Ser896=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.2689C>G,p.Pro897Ala,missense,Likely benign,0,0.355,0.4
+BRCA1,c.2691A>G,p.Pro897=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.2697C>A,p.Val899=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2697C>G,p.Val899=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2697C>T,p.Val899=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2700T>G,p.Thr900=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2703T>G,p.Phe901Leu,missense,Likely benign,0,0.045,0.035
+BRCA1,c.2704G>T,p.Glu902Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.2706A>G,p.Glu902=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2709T>A,p.Cys903Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2709T>C,p.Cys903=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2710G>T,p.Glu904Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2712A>G,p.Glu904=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2713C>T,p.Gln905Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2715A>G,p.Gln905=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.2718G>A,p.Lys906=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2719G>T,p.Glu907Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2721A>G,p.Glu907=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2722G>T,p.Glu908Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2725A>G,p.Asn909Asp,missense,Likely benign,0,0.018,0.036
+BRCA1,c.2727T>C,p.Asn909=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2728C>T,p.Gln910Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2730A>G,p.Gln910=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2733A>G,p.Gly911=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.2735A>G,p.Lys912Arg,missense,Likely benign,0,0.074,0.107
+BRCA1,c.2736G>A,p.Lys912=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2739T>C,p.Asn913=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2740G>T,p.Glu914Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2742G>A,p.Glu914=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2745T>C,p.Ser915=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2745T>G,p.Ser915=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2746A>T,p.Asn916Tyr,missense,Likely benign,0,0.03,0.044
+BRCA1,c.2748T>C,p.Asn916=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2754G>A,p.Lys918=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2755C>A,p.Pro919Thr,missense,Likely benign,0,0.156,0.114
+BRCA1,c.2757T>C,p.Pro919=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2758G>A,p.Val920Ile,missense,Benign,0,0.121,0.062
+BRCA1,c.2760A>G,p.Val920=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2761C>T,p.Gln921Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2763G>A,p.Gln921=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2773A>C,p.Ile925Leu,missense,Benign,0,0.185,0.135
+BRCA1,c.2775C>T,p.Ile925=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2781A>G,p.Ala927=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.2784C>G,p.Gly928=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2784C>T,p.Gly928=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2790T>C,p.Pro930=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2793G>A,p.Val931=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.2793G>T,p.Val931=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.2798G>C,p.Gly933Ala,missense,Benign,0,0.127,0.074
+BRCA1,c.2799T>C,p.Gly933=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2800C>T,p.Gln934Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2809A>T,p.Lys937Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2811G>A,p.Lys937=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2814A>C,p.Pro938=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.2814A>G,p.Pro938=,sinonim,Benign,0,0.0,0.001
+BRCA1,c.2817T>A,p.Val939=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2820T>C,p.Asp940=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2823T>C,p.Asn941=,sinonim,Likely benign,0,0.052,0.006
+BRCA1,c.2829A>G,p.Lys943=,sinonim,Likely benign,0,0.018,0.013
+BRCA1,c.2832T>A,p.Cys944Ter,nonsense,Pathogenic,1,0.995,0.996
+BRCA1,c.2834G>C,p.Ser945Thr,missense,Likely benign,0,0.112,0.067
+BRCA1,c.2835T>C,p.Ser945=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2839A>T,p.Lys947Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2841A>G,p.Lys947=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2844A>G,p.Gly948=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2844A>T,p.Gly948=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2847C>T,p.Gly949=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.2850T>A,p.Ser950=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2850T>C,p.Ser950=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2851A>C,p.Arg951=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2854T>C,p.Phe952Leu,missense,Likely benign,0,0.001,0.017
+BRCA1,c.2856T>C,p.Phe952=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2859T>C,p.Cys953=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2860C>T,p.Leu954=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2861T>A,p.Leu954Gln,missense,Likely benign,0,0.009,0.047
+BRCA1,c.2862A>C,p.Leu954=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2862A>G,p.Leu954=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2864C>A,p.Ser955Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2864C>G,p.Ser955Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2865A>G,p.Ser955=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2865A>T,p.Ser955=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2869C>T,p.Gln957Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.2871G>A,p.Gln957=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2874C>T,p.Phe958=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2875A>T,p.Arg959Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2877A>G,p.Arg959=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.2879G>A,p.Gly960Asp,missense,Likely benign,0,0.263,0.472
+BRCA1,c.2880C>G,p.Gly960=,sinonim,Likely benign,0,0.01,0.006
+BRCA1,c.2883C>T,p.Asn961=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2884G>A,p.Glu962Lys,missense,Benign,0,0.019,0.069
+BRCA1,c.2886A>G,p.Glu962=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.2889T>C,p.Thr963=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2890G>T,p.Gly964Ter,nonsense,Pathogenic,1,0.999,0.998
+BRCA1,c.2892A>G,p.Gly964=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2892A>T,p.Gly964=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2895C>A,p.Leu965=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2895C>G,p.Leu965=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2895C>T,p.Leu965=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2898T>A,p.Ile966=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2898T>C,p.Ile966=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2899A>T,p.Thr967Ser,missense,Likely benign,0,0.07,0.072
+BRCA1,c.2901T>G,p.Thr967=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2902C>G,p.Pro968Ala,missense,Likely benign,0,0.001,0.023
+BRCA1,c.2907T>C,p.Asn969=,sinonim,Likely benign,0,0.009,0.008
+BRCA1,c.2910A>G,p.Lys970=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.2911C>A,p.His971Asn,missense,Likely benign,0,0.129,0.153
+BRCA1,c.2912A>G,p.His971Arg,missense,Benign,0,0.177,0.211
+BRCA1,c.2913T>C,p.His971=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2914G>T,p.Gly972Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2916A>G,p.Gly972=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2916A>T,p.Gly972=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2919T>C,p.Leu973=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.2920T>C,p.Leu974=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2921T>A,p.Leu974Ter,nonsense,Pathogenic,1,0.99,0.994
+BRCA1,c.2921T>G,p.Leu974Ter,nonsense,Likely pathogenic,1,0.99,0.994
+BRCA1,c.2923C>T,p.Gln975Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.2928C>T,p.Asn976=,sinonim,Likely benign,0,0.04,0.033
+BRCA1,c.2931A>C,p.Pro977=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2931A>G,p.Pro977=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2934T>A,p.Tyr978Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.2934T>G,p.Tyr978Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.2935C>T,p.Arg979Cys,missense,Likely benign,0,0.053,0.178
+BRCA1,c.2937T>C,p.Arg979=,sinonim,Likely benign,0,0.078,0.024
+BRCA1,c.2943A>G,p.Pro981=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2943A>T,p.Pro981=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2946A>C,p.Pro982=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.2947C>G,p.Leu983Val,missense,Likely benign,0,0.008,0.009
+BRCA1,c.2949T>C,p.Leu983=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2952T>C,p.Phe984=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.2955C>T,p.Pro985=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2958C>A,p.Ile986=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.2958C>T,p.Ile986=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.2959A>T,p.Lys987Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.2960A>T,p.Lys987Met,missense,Likely benign,0,0.058,0.047
+BRCA1,c.2961G>A,p.Lys987=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2963C>A,p.Ser988Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2963C>G,p.Ser988Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.2964A>C,p.Ser988=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2964A>T,p.Ser988=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2970T>C,p.Val990=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2971A>T,p.Lys991Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.2977A>T,p.Lys993Ter,nonsense,Pathogenic,1,0.993,0.999
+BRCA1,c.2979A>G,p.Lys993=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.2982T>A,p.Cys994Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.2982T>C,p.Cys994=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.2983A>T,p.Lys995Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.2985G>A,p.Lys995=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.2991T>G,p.Asn997Lys,missense,Likely benign,0,0.081,0.19
+BRCA1,c.2995C>T,p.Leu999=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.2997A>G,p.Leu999=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3000G>A,p.Glu1000=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3000G>T,p.Glu1000Asp,missense,Likely benign,0,0.157,0.11
+BRCA1,c.3001G>T,p.Glu1001Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3003A>G,p.Glu1001=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3006C>T,p.Asn1002=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3009T>C,p.Phe1003=,sinonim,Likely benign,0,0.002,0.004
+BRCA1,c.3010G>T,p.Glu1004Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.3012G>A,p.Glu1004=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3013G>A,p.Glu1005Lys,missense,Likely benign,0,0.183,0.264
+BRCA1,c.3013G>T,p.Glu1005Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3015A>G,p.Glu1005=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3018T>C,p.His1006=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3019T>C,p.Ser1007Pro,missense,Likely benign,0,0.051,0.079
+BRCA1,c.3020C>A,p.Ser1007Ter,nonsense,Pathogenic,1,0.857,0.976
+BRCA1,c.3020C>G,p.Ser1007Ter,nonsense,Pathogenic,1,1.0,0.998
+BRCA1,c.3021A>G,p.Ser1007=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3022A>G,p.Met1008Val,missense,Benign,0,0.176,0.075
+BRCA1,c.3024G>A,p.Met1008Ile,missense,Benign,0,0.094,0.067
+BRCA1,c.3026C>A,p.Ser1009Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3030T>G,p.Pro1010=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3031G>T,p.Glu1011Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3033A>G,p.Glu1011=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3036A>G,p.Arg1012=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3037G>A,p.Glu1013Lys,missense,Likely benign,0,0.193,0.214
+BRCA1,c.3037G>T,p.Glu1013Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.3043G>T,p.Gly1015Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.3045A>C,p.Gly1015=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3048T>C,p.Asn1016=,sinonim,Likely benign,0,0.0,0.003
+BRCA1,c.3049G>T,p.Glu1017Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3051G>A,p.Glu1017=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.3054C>T,p.Asn1018=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3058C>T,p.Pro1020Ser,missense,Likely benign,0,0.191,0.196
+BRCA1,c.3060A>G,p.Pro1020=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3063T>C,p.Ser1021=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3065C>G,p.Thr1022Arg,missense,Likely benign,0,0.372,0.462
+BRCA1,c.3066A>G,p.Thr1022=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3066A>T,p.Thr1022=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3069G>A,p.Val1023=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3072C>G,p.Ser1024Arg,missense,Likely benign,0,0.234,0.358
+BRCA1,c.3072C>T,p.Ser1024=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3075A>C,p.Thr1025=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.3075A>G,p.Thr1025=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.3081C>T,p.Ser1027=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3082C>T,p.Arg1028Cys,missense,Benign,0,0.253,0.279
+BRCA1,c.3083G>A,p.Arg1028His,missense,Benign,0,0.146,0.064
+BRCA1,c.3084T>C,p.Arg1028=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3090C>T,p.Asn1030=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3093T>A,p.Ile1031=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3093T>C,p.Ile1031=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3097G>T,p.Glu1033Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3102T>C,p.Asn1034=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3105T>G,p.Val1035=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3110A>T,p.Lys1037Ile,missense,Likely benign,0,0.153,0.182
+BRCA1,c.3112G>T,p.Glu1038Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3113A>G,p.Glu1038Gly,missense,Benign,0,0.163,0.386
+BRCA1,c.3116C>G,p.Ala1039Gly,missense,Likely benign,0,0.011,0.063
+BRCA1,c.3117C>T,p.Ala1039=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3119G>A,p.Ser1040Asn,missense,Benign,0,0.159,0.28
+BRCA1,c.3122C>G,p.Ser1041Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.3126C>T,p.Ser1042=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3128A>G,p.Asn1043Ser,missense,Likely benign,0,0.003,0.004
+BRCA1,c.3130A>G,p.Ile1044Val,missense,Benign,0,0.001,0.003
+BRCA1,c.3136G>T,p.Glu1046Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3138A>G,p.Glu1046=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.3140T>C,p.Val1047Ala,missense,Likely benign,0,0.133,0.242
+BRCA1,c.3141A>G,p.Val1047=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.3141A>T,p.Val1047=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.3143G>T,p.Gly1048Val,missense,Benign,0,0.135,0.18
+BRCA1,c.3144T>C,p.Gly1048=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3147C>T,p.Ser1049=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3153T>A,p.Thr1051=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3153T>C,p.Thr1051=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3153T>G,p.Thr1051=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3156T>C,p.Asn1052=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3157G>T,p.Glu1053Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.3159A>G,p.Glu1053=,sinonim,Likely benign,0,0.012,0.014
+BRCA1,c.3165C>G,p.Gly1055=,sinonim,Likely benign,0,0.062,0.046
+BRCA1,c.3165C>T,p.Gly1055=,sinonim,Likely benign,0,0.19,0.162
+BRCA1,c.3168C>T,p.Ser1056=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3171T>C,p.Ser1057=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3173T>C,p.Ile1058Thr,missense,Likely benign,0,0.772,0.757
+BRCA1,c.3177T>C,p.Asn1059=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3178G>T,p.Glu1060Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3189C>T,p.Ser1063=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3191G>A,p.Ser1064Asn,missense,Likely benign,0,0.303,0.335
+BRCA1,c.3192T>C,p.Ser1064=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3196G>T,p.Glu1066Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3198A>G,p.Glu1066=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3201C>T,p.Asn1067=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3202A>T,p.Ile1068Phe,missense,Likely benign,0,0.001,0.058
+BRCA1,c.3205C>T,p.Gln1069Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.3210A>G,p.Ala1070=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3210A>T,p.Ala1070=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3211G>T,p.Glu1071Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3213A>G,p.Glu1071=,sinonim,Likely benign,0,0.016,0.012
+BRCA1,c.3214C>T,p.Leu1072=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3220A>T,p.Arg1074Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.3225C>T,p.Asn1075=,sinonim,Likely benign,0,0.05,0.063
+BRCA1,c.3226A>T,p.Arg1076Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.3228A>T,p.Arg1076Ser,missense,Likely benign,0,0.795,0.933
+BRCA1,c.3231G>A,p.Gly1077=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3233C>T,p.Pro1078Leu,missense,Likely benign,0,0.642,0.667
+BRCA1,c.3234A>G,p.Pro1078=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3235A>T,p.Lys1079Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3237A>G,p.Lys1079=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3238T>C,p.Leu1080=,sinonim,Likely benign,0,0.026,0.03
+BRCA1,c.3239T>A,p.Leu1080Ter,nonsense,Pathogenic,1,0.996,0.998
+BRCA1,c.3243T>C,p.Asn1081=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3246T>A,p.Ala1082=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3246T>C,p.Ala1082=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3252T>G,p.Leu1084=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3253A>T,p.Arg1085Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3256T>C,p.Leu1086=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3257T>A,p.Leu1086Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3257T>G,p.Leu1086Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3261G>A,p.Gly1087=,sinonim,Likely benign,0,0.047,0.055
+BRCA1,c.3261G>T,p.Gly1087=,sinonim,Likely benign,0,0.023,0.029
+BRCA1,c.3266T>A,p.Leu1089Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.3267G>A,p.Leu1089=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3268C>T,p.Gln1090Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3270A>G,p.Gln1090=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3273T>A,p.Pro1091=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.3273T>C,p.Pro1091=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3274G>T,p.Glu1092Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.3276G>A,p.Glu1092=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3279C>A,p.Val1093=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3279C>G,p.Val1093=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3279C>T,p.Val1093=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3282T>A,p.Tyr1094Ter,nonsense,Pathogenic,1,0.987,0.999
+BRCA1,c.3282T>C,p.Tyr1094=,sinonim,Likely benign,0,0.007,0.005
+BRCA1,c.3282T>G,p.Tyr1094Ter,nonsense,Pathogenic,1,0.987,0.999
+BRCA1,c.3285A>G,p.Lys1095=,sinonim,Likely benign,0,0.006,0.001
+BRCA1,c.3286C>T,p.Gln1096Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3288A>G,p.Gln1096=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.3291T>C,p.Ser1097=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3292C>G,p.Leu1098Val,missense,Likely benign,0,0.234,0.123
+BRCA1,c.3294T>G,p.Leu1098=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3296C>T,p.Pro1099Leu,missense,Benign,0,0.526,0.584
+BRCA1,c.3297T>C,p.Pro1099=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.3300A>C,p.Gly1100=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3302G>A,p.Ser1101Asn,missense,Benign,0,0.321,0.512
+BRCA1,c.3306T>C,p.Asn1102=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3309T>A,p.Cys1103Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.3312G>A,p.Lys1104=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3315T>C,p.His1105=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3316C>A,p.Pro1106Thr,missense,Likely benign,0,0.083,0.078
+BRCA1,c.3319G>T,p.Glu1107Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3321A>G,p.Glu1107=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3324A>T,p.Ile1108=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.3327A>C,p.Lys1109Asn,missense,Benign,0,0.296,0.424
+BRCA1,c.3327A>G,p.Lys1109=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3331C>T,p.Gln1111Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3337T>C,p.Tyr1113His,missense,Likely benign,0,0.049,0.112
+BRCA1,c.3339T>G,p.Tyr1113Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3340G>T,p.Glu1114Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3343G>T,p.Glu1115Ter,nonsense,Likely pathogenic,1,0.994,0.997
+BRCA1,c.3348A>C,p.Val1116=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3348A>G,p.Val1116=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3348A>T,p.Val1116=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3352C>T,p.Gln1118Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3354G>A,p.Gln1118=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3357T>A,p.Thr1119=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3357T>C,p.Thr1119=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3357T>G,p.Thr1119=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3366A>G,p.Thr1122=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3366A>T,p.Thr1122=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3369T>C,p.Asp1123=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3372C>G,p.Phe1124Leu,missense,Likely benign,0,0.368,0.324
+BRCA1,c.3372C>T,p.Phe1124=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3374C>A,p.Ser1125Tyr,missense,Likely benign,0,0.633,0.545
+BRCA1,c.3378A>C,p.Pro1126=,sinonim,Likely benign,0,0.037,0.037
+BRCA1,c.3378A>G,p.Pro1126=,sinonim,Likely benign,0,0.005,0.01
+BRCA1,c.3381T>A,p.Tyr1127Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3381T>C,p.Tyr1127=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3381T>G,p.Tyr1127Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3382C>T,p.Leu1128=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.3384G>C,p.Leu1128=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3387T>A,p.Ile1129=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.3389C>G,p.Ser1130Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.3390A>G,p.Ser1130=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.3393T>C,p.Asp1131=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3396C>T,p.Asn1132=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3398T>A,p.Leu1133Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.3398T>G,p.Leu1133Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.3399A>G,p.Leu1133=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.3400G>T,p.Glu1134Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.3402A>G,p.Glu1134=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3403C>T,p.Gln1135Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3405G>A,p.Gln1135=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3408T>G,p.Pro1136=,sinonim,Likely benign,0,0.004,0.005
+BRCA1,c.3412G>T,p.Gly1138Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.3416G>T,p.Ser1139Ile,missense,Benign,0,0.52,0.295
+BRCA1,c.3417T>C,p.Ser1139=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3418A>G,p.Ser1140Gly,missense,Benign,0,0.18,0.144
+BRCA1,c.3420T>C,p.Ser1140=,sinonim,Likely benign,0,0.013,0.01
+BRCA1,c.3423T>C,p.His1141=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3426A>G,p.Ala1142=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.3429T>G,p.Ser1143=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3430C>T,p.Gln1144Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3432G>A,p.Gln1144=,sinonim,Benign,0,0.002,0.003
+BRCA1,c.3432G>T,p.Gln1144His,missense,Likely benign,0,0.401,0.27
+BRCA1,c.3435T>C,p.Val1145=,sinonim,Benign/Likely benign,0,0.003,0.002
+BRCA1,c.3438T>C,p.Cys1146=,sinonim,Likely benign,0,0.047,0.048
+BRCA1,c.3441T>C,p.Ser1147=,sinonim,Likely benign,0,0.015,0.014
+BRCA1,c.3442G>T,p.Glu1148Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.3444G>A,p.Glu1148=,sinonim,Likely benign,0,0.049,0.056
+BRCA1,c.3447A>G,p.Thr1149=,sinonim,Likely benign,0,0.208,0.184
+BRCA1,c.3448C>T,p.Pro1150Ser,missense,Benign,0,0.813,0.832
+BRCA1,c.3454G>T,p.Asp1152Tyr,missense,Likely benign,0,0.301,0.296
+BRCA1,c.3456C>T,p.Asp1152=,sinonim,Likely benign,0,0.009,0.005
+BRCA1,c.3459G>A,p.Leu1153=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.3460T>C,p.Leu1154=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3461T>A,p.Leu1154Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3461T>G,p.Leu1154Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3462A>G,p.Leu1154=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3463G>C,p.Asp1155His,missense,Benign,0,0.125,0.178
+BRCA1,c.3465T>C,p.Asp1155=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3467A>C,p.Asp1156Ala,missense,Likely benign,0,0.649,0.596
+BRCA1,c.3468T>C,p.Asp1156=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3471T>G,p.Gly1157=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3472G>T,p.Glu1158Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3474A>G,p.Glu1158=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3477A>C,p.Ile1159=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3477A>T,p.Ile1159=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3480G>A,p.Lys1160=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3481G>T,p.Glu1161Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3483A>G,p.Glu1161=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3484G>A,p.Asp1162Asn,missense,Likely benign,0,0.001,0.012
+BRCA1,c.3486T>C,p.Asp1162=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3495T>C,p.Phe1165=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.3498T>C,p.Ala1166=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3498T>G,p.Ala1166=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3501A>G,p.Glu1167=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.3504T>C,p.Asn1168=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3507C>T,p.Asp1169=,sinonim,Likely benign,0,0.05,0.05
+BRCA1,c.3510T>C,p.Ile1170=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3511A>T,p.Lys1171Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.3513G>A,p.Lys1171=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3514G>T,p.Glu1172Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3516A>G,p.Glu1172=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3519T>C,p.Ser1173=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3521C>A,p.Ser1174Tyr,missense,Likely benign,0,0.567,0.581
+BRCA1,c.3525T>G,p.Ala1175=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3527T>A,p.Val1176Asp,missense,Likely benign,0,0.654,0.803
+BRCA1,c.3531T>C,p.Phe1177=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3535A>T,p.Lys1179Ter,nonsense,Pathogenic,1,0.993,0.999
+BRCA1,c.3537A>G,p.Lys1179=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3540C>T,p.Ser1180=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3541G>A,p.Val1181Ile,missense,Benign,0,0.0,0.002
+BRCA1,c.3542T>C,p.Val1181Ala,missense,Likely benign,0,0.0,0.047
+BRCA1,c.3544C>T,p.Gln1182Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3547A>T,p.Lys1183Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.3548A>G,p.Lys1183Arg,missense,Benign,0,0.001,0.009
+BRCA1,c.3550G>A,p.Gly1184Arg,missense,Likely benign,0,0.052,0.129
+BRCA1,c.3550G>T,p.Gly1184Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3552A>C,p.Gly1184=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.3553G>T,p.Glu1185Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3555G>A,p.Glu1185=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3561C>T,p.Ser1187=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.3563G>T,p.Arg1188Met,missense,Likely benign,0,0.192,0.175
+BRCA1,c.3564G>A,p.Arg1188=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3570T>C,p.Pro1190=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3573C>T,p.Ser1191=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3576T>C,p.Pro1192=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.3579C>T,p.Phe1193=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3582C>T,p.Thr1194=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3585T>C,p.His1195=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3588A>C,p.Thr1196=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3588A>G,p.Thr1196=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3589C>T,p.His1197Tyr,missense,Likely benign,0,0.068,0.049
+BRCA1,c.3592T>C,p.Leu1198=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3593T>A,p.Leu1198Ter,nonsense,Pathogenic,1,0.977,0.993
+BRCA1,c.3594G>A,p.Leu1198=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3597T>A,p.Ala1199=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3598C>T,p.Gln1200Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3600G>A,p.Gln1200=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.3600G>C,p.Gln1200His,missense,Benign/Likely benign,0,0.171,0.271
+BRCA1,c.3600G>T,p.Gln1200His,missense,Benign,0,0.171,0.271
+BRCA1,c.3601G>A,p.Gly1201Ser,missense,Benign/Likely benign,0,0.022,0.066
+BRCA1,c.3603T>G,p.Gly1201=,sinonim,Likely benign,0,0.01,0.006
+BRCA1,c.3604T>C,p.Tyr1202His,missense,Likely benign,0,0.001,0.024
+BRCA1,c.3606C>T,p.Tyr1202=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3607C>T,p.Arg1203Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3608G>A,p.Arg1203Gln,missense,Benign,0,0.004,0.005
+BRCA1,c.3609A>C,p.Arg1203=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3612A>G,p.Arg1204=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.3613G>C,p.Gly1205Arg,missense,Likely benign,0,0.004,0.025
+BRCA1,c.3615G>A,p.Gly1205=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3618C>T,p.Ala1206=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3619A>T,p.Lys1207Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.3621G>A,p.Lys1207=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3624A>G,p.Lys1208=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3626T>G,p.Leu1209Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3627A>G,p.Leu1209=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.3630G>A,p.Glu1210=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3633C>A,p.Ser1211=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3633C>G,p.Ser1211=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3635C>A,p.Ser1212Ter,nonsense,Pathogenic,1,1.0,0.999
+BRCA1,c.3635C>G,p.Ser1212Ter,nonsense,Pathogenic,1,1.0,0.999
+BRCA1,c.3636A>C,p.Ser1212=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3636A>G,p.Ser1212=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3636A>T,p.Ser1212=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3637G>T,p.Glu1213Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3640G>A,p.Glu1214Lys,missense,Benign,0,0.27,0.295
+BRCA1,c.3640G>T,p.Glu1214Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3642G>A,p.Glu1214=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.3645C>T,p.Asn1215=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3647T>A,p.Leu1216Ter,nonsense,Pathogenic,1,0.868,0.974
+BRCA1,c.3647T>G,p.Leu1216Ter,nonsense,Pathogenic,1,0.868,0.974
+BRCA1,c.3648A>G,p.Leu1216=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3652A>T,p.Ser1218Cys,missense,Likely benign,0,0.592,0.301
+BRCA1,c.3654T>C,p.Ser1218=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3657G>A,p.Glu1219=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.3657G>C,p.Glu1219Asp,missense,Benign,0,0.27,0.342
+BRCA1,c.3657G>T,p.Glu1219Asp,missense,Benign,0,0.27,0.342
+BRCA1,c.3660T>C,p.Asp1220=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.3661G>T,p.Glu1221Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.3664G>T,p.Glu1222Ter,nonsense,Pathogenic,1,0.993,0.998
+BRCA1,c.3665A>C,p.Glu1222Ala,missense,Likely benign,0,0.478,0.492
+BRCA1,c.3666G>A,p.Glu1222=,sinonim,Likely benign,0,0.015,0.011
+BRCA1,c.3667C>T,p.Leu1223Phe,missense,Likely benign,0,0.913,0.581
+BRCA1,c.3672C>G,p.Pro1224=,sinonim,Likely benign,0,0.01,0.013
+BRCA1,c.3672C>T,p.Pro1224=,sinonim,Likely benign,0,0.004,0.006
+BRCA1,c.3675C>A,p.Cys1225Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3675C>T,p.Cys1225=,sinonim,Likely benign,0,0.029,0.016
+BRCA1,c.3679C>T,p.Gln1227Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3681A>G,p.Gln1227=,sinonim,Likely benign,0,0.116,0.099
+BRCA1,c.3684C>T,p.His1228=,sinonim,Benign,0,0.054,0.059
+BRCA1,c.3685T>C,p.Leu1229=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.3686T>A,p.Leu1229Ter,nonsense,Pathogenic,1,0.996,0.998
+BRCA1,c.3687G>A,p.Leu1229=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3688T>C,p.Leu1230=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3689T>A,p.Leu1230Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3689T>G,p.Leu1230Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3690A>G,p.Leu1230=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3697A>T,p.Lys1233Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.3698A>G,p.Lys1233Arg,missense,Likely benign,0,0.208,0.261
+BRCA1,c.3699A>G,p.Lys1233=,sinonim,Likely benign,0,0.021,0.018
+BRCA1,c.3702A>G,p.Val1234=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3705C>T,p.Asn1235=,sinonim,Likely benign,0,0.132,0.044
+BRCA1,c.3708T>C,p.Asn1236=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3708T>G,p.Asn1236Lys,missense,Benign,0,0.142,0.171
+BRCA1,c.3713C>T,p.Pro1238Leu,missense,Benign,0,0.007,0.043
+BRCA1,c.3714T>C,p.Pro1238=,sinonim,Likely benign,0,0.011,0.013
+BRCA1,c.3714T>G,p.Pro1238=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3717T>A,p.Ser1239=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3717T>C,p.Ser1239=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3718C>T,p.Gln1240Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.3720G>A,p.Gln1240=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3722C>G,p.Ser1241Cys,missense,Likely benign,0,0.135,0.095
+BRCA1,c.3723T>C,p.Ser1241=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3724A>G,p.Thr1242Ala,missense,Benign,0,0.18,0.333
+BRCA1,c.3726T>C,p.Thr1242=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3728G>C,p.Arg1243Thr,missense,Likely benign,0,0.047,0.055
+BRCA1,c.3729G>A,p.Arg1243=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3732T>C,p.His1244=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3732T>G,p.His1244Gln,missense,Likely benign,0,0.138,0.15
+BRCA1,c.3735C>T,p.Ser1245=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3736A>T,p.Thr1246Ser,missense,Likely benign,0,0.036,0.031
+BRCA1,c.3738C>G,p.Thr1246=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3738C>T,p.Thr1246=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3739G>A,p.Val1247Ile,missense,Benign,0,0.046,0.021
+BRCA1,c.3744T>A,p.Ala1248=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3746C>T,p.Thr1249Ile,missense,Likely benign,0,0.088,0.096
+BRCA1,c.3747C>A,p.Thr1249=,sinonim,Benign/Likely benign,0,0.0,0.0
+BRCA1,c.3747C>G,p.Thr1249=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3747C>T,p.Thr1249=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3748G>A,p.Glu1250Lys,missense,Benign,0,0.183,0.285
+BRCA1,c.3748G>T,p.Glu1250Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3750G>A,p.Glu1250=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3753T>A,p.Cys1251Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3753T>C,p.Cys1251=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3754C>T,p.Leu1252=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3756G>A,p.Leu1252=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3756G>C,p.Leu1252=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3758C>A,p.Ser1253Tyr,missense,Likely benign,0,0.045,0.128
+BRCA1,c.3759T>A,p.Ser1253=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3759T>G,p.Ser1253=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3760A>T,p.Lys1254Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.3767C>A,p.Thr1256Lys,missense,Likely benign,0,0.1,0.143
+BRCA1,c.3768A>G,p.Thr1256=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.3771G>A,p.Glu1257=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3772G>T,p.Glu1258Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.3774G>A,p.Glu1258=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3779T>G,p.Leu1260Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.3780A>G,p.Leu1260=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3782T>A,p.Leu1261Ter,nonsense,Pathogenic,1,0.862,0.977
+BRCA1,c.3782T>G,p.Leu1261Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.3783A>G,p.Leu1261=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3783A>T,p.Leu1261Phe,missense,Likely benign,0,0.174,0.127
+BRCA1,c.3785C>A,p.Ser1262Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3787T>C,p.Leu1263=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3789G>A,p.Leu1263=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3791A>C,p.Lys1264Thr,missense,Likely benign,0,0.168,0.207
+BRCA1,c.3792G>A,p.Lys1264=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3797G>C,p.Ser1266Thr,missense,Benign,0,0.432,0.168
+BRCA1,c.3798C>G,p.Ser1266Arg,missense,Likely benign,0,0.432,0.453
+BRCA1,c.3798C>T,p.Ser1266=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3799T>C,p.Leu1267=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3800T>A,p.Leu1267Ter,nonsense,Pathogenic,1,0.99,0.998
+BRCA1,c.3800T>G,p.Leu1267Ter,nonsense,Pathogenic,1,0.963,0.997
+BRCA1,c.3804T>C,p.Asn1268=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3807C>T,p.Asp1269=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3810C>A,p.Cys1270Ter,nonsense,Pathogenic,1,0.998,0.997
+BRCA1,c.3810C>G,p.Cys1270Trp,missense,Likely benign,0,0.338,0.715
+BRCA1,c.3810C>T,p.Cys1270=,sinonim,Likely benign,0,0.099,0.097
+BRCA1,c.3816C>T,p.Asn1272=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3817C>T,p.Gln1273Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.3818A>G,p.Gln1273Arg,missense,Likely benign,0,0.13,0.194
+BRCA1,c.3822A>C,p.Val1274=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3822A>G,p.Val1274=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3823A>G,p.Ile1275Val,missense,Benign,0,0.087,0.059
+BRCA1,c.3826T>C,p.Leu1276=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3826T>G,p.Leu1276Val,missense,Likely benign,0,0.064,0.046
+BRCA1,c.3827T>C,p.Leu1276Ser,missense,Likely benign,0,0.002,0.028
+BRCA1,c.3829G>C,p.Ala1277Pro,missense,Likely benign,0,0.348,0.508
+BRCA1,c.3834G>A,p.Lys1278=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3837A>C,p.Ala1279=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3841C>T,p.Gln1281Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3844G>T,p.Glu1282Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3846A>G,p.Glu1282=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3848A>G,p.His1283Arg,missense,Likely benign,0,0.452,0.452
+BRCA1,c.3849T>C,p.His1283=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.3851A>G,p.His1284Arg,missense,Likely benign,0,0.304,0.396
+BRCA1,c.3852C>T,p.His1284=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3855T>A,p.Leu1285=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3858T>C,p.Ser1286=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3862G>T,p.Glu1288Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.3866C>A,p.Thr1289Lys,missense,Likely benign,0,0.045,0.106
+BRCA1,c.3867A>G,p.Thr1289=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3867A>T,p.Thr1289=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3868A>T,p.Lys1290Ter,nonsense,Pathogenic,1,0.996,0.998
+BRCA1,c.3873T>A,p.Cys1291Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.3876T>A,p.Ser1292=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3876T>C,p.Ser1292=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3879T>C,p.Ala1293=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3882C>T,p.Ser1294=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3883T>C,p.Leu1295=,sinonim,Likely benign,0,0.006,0.009
+BRCA1,c.3885G>A,p.Leu1295=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3888T>G,p.Phe1296Leu,missense,Likely benign,0,0.649,0.502
+BRCA1,c.3891T>C,p.Ser1297=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3891T>G,p.Ser1297=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3893C>A,p.Ser1298Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3893C>G,p.Ser1298Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.3895C>T,p.Gln1299Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3897G>A,p.Gln1299=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.3900C>A,p.Cys1300Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3900C>T,p.Cys1300=,sinonim,Likely benign,0,0.004,0.005
+BRCA1,c.3903T>C,p.Ser1301=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3904G>T,p.Glu1302Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.3906A>G,p.Glu1302=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.3907T>C,p.Leu1303=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3909G>A,p.Leu1303=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3910G>T,p.Glu1304Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.3918G>A,p.Leu1306=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3918G>T,p.Leu1306Phe,missense,Likely benign,0,0.157,0.179
+BRCA1,c.3921T>C,p.Thr1307=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3924A>G,p.Ala1308=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3930A>C,p.Thr1310=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3930A>G,p.Thr1310=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3933C>T,p.Asn1311=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3935C>G,p.Thr1312Ser,missense,Likely benign,0,0.019,0.029
+BRCA1,c.3936C>G,p.Thr1312=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3936C>T,p.Thr1312=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.3937C>T,p.Gln1313Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3939G>A,p.Gln1313=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3942T>C,p.Asp1314=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.3945T>C,p.Pro1315=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3948C>T,p.Phe1316=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3949T>C,p.Leu1317=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3951G>A,p.Leu1317=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3954T>A,p.Ile1318=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3954T>G,p.Ile1318Met,missense,Likely benign,0,0.002,0.039
+BRCA1,c.3960T>C,p.Ser1320=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.3960T>G,p.Ser1320=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3963C>T,p.Ser1321=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.3964A>T,p.Lys1322Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.3966A>G,p.Lys1322=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.3967C>T,p.Gln1323Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.3975G>A,p.Arg1325=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.3978T>C,p.His1326=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3979C>T,p.Gln1327Ter,nonsense,Pathogenic,1,0.973,0.996
+BRCA1,c.3981G>A,p.Gln1327=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.3989G>A,p.Ser1330Asn,missense,Likely benign,0,0.012,0.032
+BRCA1,c.3990C>T,p.Ser1330=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3991C>T,p.Gln1331Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.3993G>A,p.Gln1331=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.3994G>T,p.Gly1332Ter,nonsense,Pathogenic,1,0.99,1.0
+BRCA1,c.3995G>A,p.Gly1332Glu,missense,Likely benign,0,0.011,0.026
+BRCA1,c.3996A>C,p.Gly1332=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4002T>C,p.Gly1334=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4003C>T,p.Leu1335=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4005G>A,p.Leu1335=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4005G>C,p.Leu1335=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4005G>T,p.Leu1335=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4008T>C,p.Ser1336=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.4011C>G,p.Asp1337Glu,missense,Likely benign,0,0.357,0.327
+BRCA1,c.4011C>T,p.Asp1337=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4012A>T,p.Lys1338Ter,nonsense,Pathogenic/Likely pathogenic,1,0.998,1.0
+BRCA1,c.4014G>A,p.Lys1338=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4015G>T,p.Glu1339Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4017A>G,p.Glu1339=,sinonim,Benign/Likely benign,0,0.002,0.003
+BRCA1,c.4018T>C,p.Leu1340=,sinonim,Likely benign,0,0.012,0.006
+BRCA1,c.4019T>A,p.Leu1340Ter,nonsense,Pathogenic/Likely pathogenic,1,0.994,1.0
+BRCA1,c.4020G>A,p.Leu1340=,sinonim,Likely benign,0,0.012,0.006
+BRCA1,c.4026A>C,p.Ser1342=,sinonim,Likely benign,0,0.007,0.006
+BRCA1,c.4026A>G,p.Ser1342=,sinonim,Likely benign,0,0.007,0.006
+BRCA1,c.4033G>T,p.Glu1345Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.4035A>G,p.Glu1345=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4036G>A,p.Glu1346Lys,missense,Benign/Likely benign,0,0.662,0.343
+BRCA1,c.4036G>T,p.Glu1346Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4038A>G,p.Glu1346=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4039A>G,p.Arg1347Gly,missense,Benign,0,0.531,0.285
+BRCA1,c.4039A>T,p.Arg1347Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.4041A>G,p.Arg1347=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4042G>T,p.Gly1348Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.4046C>T,p.Thr1349Met,missense,Benign,0,0.685,0.261
+BRCA1,c.4047G>A,p.Thr1349=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4047G>T,p.Thr1349=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4050C>G,p.Gly1350=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4050C>T,p.Gly1350=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4051T>C,p.Leu1351=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4052T>A,p.Leu1351Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4052T>C,p.Leu1351Ser,missense,Likely benign,0,0.38,0.524
+BRCA1,c.4053G>A,p.Leu1351=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4054G>T,p.Glu1352Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4056A>G,p.Glu1352=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4057G>T,p.Glu1353Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4066C>T,p.Gln1356Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4068A>G,p.Gln1356=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4069G>T,p.Glu1357Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4071A>G,p.Glu1357=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4072G>T,p.Glu1358Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4074G>A,p.Glu1358=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4075C>T,p.Gln1359Ter,nonsense,Pathogenic,1,1.0,0.999
+BRCA1,c.4077A>G,p.Gln1359=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4080C>T,p.Ser1360=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4081A>C,p.Met1361Leu,missense,Benign,0,0.067,0.079
+BRCA1,c.4081A>T,p.Met1361Leu,missense,Benign,0,0.067,0.079
+BRCA1,c.4088C>A,p.Ser1363Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.4088C>G,p.Ser1363Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.4089A>C,p.Ser1363=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4092C>T,p.Asn1364=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4093T>C,p.Leu1365=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4094T>G,p.Leu1365Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.4098T>C,p.Gly1366=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4099G>T,p.Glu1367Ter,nonsense,Pathogenic,1,0.974,0.996
+BRCA1,c.4101A>G,p.Glu1367=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4104A>G,p.Ala1368=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4106C>T,p.Ala1369Val,missense,Likely benign,0,0.078,0.038
+BRCA1,c.4107A>G,p.Ala1369=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4110T>C,p.Ser1370=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4113G>A,p.Gly1371=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4113G>C,p.Gly1371=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4113G>T,p.Gly1371=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4116T>A,p.Cys1372Ter,nonsense,Pathogenic,1,0.993,0.999
+BRCA1,c.4117G>T,p.Glu1373Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4119G>A,p.Glu1373=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4119G>T,p.Glu1373Asp,missense,Likely benign,0,0.053,0.046
+BRCA1,c.4122T>C,p.Ser1374=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4123G>T,p.Glu1375Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4128A>C,p.Thr1376=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4128A>G,p.Thr1376=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4131C>T,p.Ser1377=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4132G>A,p.Val1378Ile,missense,Benign,0,0.241,0.082
+BRCA1,c.4134C>T,p.Val1378=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4137T>C,p.Ser1379=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4143C>T,p.Asp1381=,sinonim,Likely benign,0,0.003,0.008
+BRCA1,c.4146C>A,p.Cys1382Ter,nonsense,Pathogenic,1,0.993,0.996
+BRCA1,c.4146C>T,p.Cys1382=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4148C>G,p.Ser1383Ter,nonsense,Pathogenic,1,0.992,0.998
+BRCA1,c.4152G>T,p.Gly1384=,sinonim,Likely benign,0,0.022,0.025
+BRCA1,c.4153C>T,p.Leu1385=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.4155A>G,p.Leu1385=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4155A>T,p.Leu1385=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.4158C>T,p.Ser1386=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.4159T>C,p.Ser1387Pro,missense,Likely benign,0,0.56,0.565
+BRCA1,c.4162C>T,p.Gln1388Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.4164G>A,p.Gln1388=,sinonim,Likely benign,0,0.217,0.187
+BRCA1,c.4168G>T,p.Asp1390Tyr,missense,Likely benign,0,0.389,0.471
+BRCA1,c.4170C>T,p.Asp1390=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4179C>G,p.Thr1393=,sinonim,Likely benign,0,0.246,0.229
+BRCA1,c.4179C>T,p.Thr1393=,sinonim,Likely benign,0,0.246,0.229
+BRCA1,c.4182T>C,p.Thr1394=,sinonim,Likely benign,0,0.012,0.012
+BRCA1,c.4183C>T,p.Gln1395Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.4185G>A,p.Gln1395=,sinonim,Pathogenic,1,0.012,0.012
+BRCA1,c.4185G>C,p.Gln1395His,missense,Likely pathogenic,1,0.903,0.676
+BRCA1,c.4186C>T,p.Gln1396Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4191G>A,p.Arg1397=,sinonim,Likely benign,0,0.007,0.005
+BRCA1,c.4197C>G,p.Thr1399=,sinonim,Likely benign,0,0.011,0.008
+BRCA1,c.4201C>T,p.Gln1401Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.4203A>G,p.Gln1401=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.4204C>T,p.His1402Tyr,missense,Benign,0,0.049,0.059
+BRCA1,c.4209C>T,p.Asn1403=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.4210C>T,p.Leu1404=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4212G>A,p.Leu1404=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.4212G>C,p.Leu1404=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4212G>T,p.Leu1404=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4213A>G,p.Ile1405Val,missense,Likely benign,0,0.288,0.134
+BRCA1,c.4215A>T,p.Ile1405=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4216A>T,p.Lys1406Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4218G>A,p.Lys1406=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4222C>T,p.Gln1408Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4224G>A,p.Gln1408=,sinonim,Likely benign,0,0.116,0.099
+BRCA1,c.4224G>C,p.Gln1408His,missense,Likely pathogenic,1,0.647,0.653
+BRCA1,c.4225C>T,p.Gln1409Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4227G>A,p.Gln1409=,sinonim,Likely benign,0,0.139,0.131
+BRCA1,c.4228G>T,p.Glu1410Ter,nonsense,Pathogenic,1,0.993,0.999
+BRCA1,c.4230A>G,p.Glu1410=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4232T>C,p.Met1411Thr,missense,Likely pathogenic,1,0.782,0.939
+BRCA1,c.4236T>C,p.Ala1412=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.4237G>T,p.Glu1413Ter,nonsense,Pathogenic,1,0.99,0.999
+BRCA1,c.4239A>G,p.Glu1413=,sinonim,Likely benign,0,0.001,0.004
+BRCA1,c.4242A>G,p.Leu1414=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4243G>T,p.Glu1415Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4245A>G,p.Glu1415=,sinonim,Likely benign,0,0.045,0.042
+BRCA1,c.4248T>C,p.Ala1416=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.4251G>A,p.Val1417=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4253T>G,p.Leu1418Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4254A>G,p.Leu1418=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.4255G>C,p.Glu1419Gln,missense,Benign,0,0.715,0.861
+BRCA1,c.4255G>T,p.Glu1419Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.4257A>G,p.Glu1419=,sinonim,Likely benign,0,0.002,0.004
+BRCA1,c.4258C>T,p.Gln1420Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.4260G>A,p.Gln1420=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.4263T>C,p.His1421=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4266G>A,p.Gly1422=,sinonim,Likely benign,0,0.087,0.077
+BRCA1,c.4266G>T,p.Gly1422=,sinonim,Likely benign,0,0.087,0.077
+BRCA1,c.4269C>T,p.Ser1423=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.4270C>T,p.Gln1424Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4272G>A,p.Gln1424=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.4281C>T,p.Asn1427=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4287C>A,p.Tyr1429Ter,nonsense,Pathogenic,1,0.993,0.999
+BRCA1,c.4287C>T,p.Tyr1429=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4290T>C,p.Pro1430=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4290T>G,p.Pro1430=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4294A>C,p.Ile1432Leu,missense,Likely benign,0,0.006,0.017
+BRCA1,c.4305C>T,p.Asp1435=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4308T>A,p.Ser1436=,sinonim,Benign/Likely benign,0,0.0,0.001
+BRCA1,c.4308T>C,p.Ser1436=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.4308T>G,p.Ser1436=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4311T>C,p.Ser1437=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4311T>G,p.Ser1437=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4314C>A,p.Ala1438=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4314C>G,p.Ala1438=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4317T>C,p.Leu1439=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4321G>A,p.Asp1441Asn,missense,Likely pathogenic,1,0.084,0.091
+BRCA1,c.4323C>T,p.Asp1441=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4326G>A,p.Leu1442=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4326G>C,p.Leu1442=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4326G>T,p.Leu1442=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4327C>G,p.Arg1443Gly,missense,Benign,0,0.181,0.169
+BRCA1,c.4327C>T,p.Arg1443Ter,nonsense,Pathogenic,1,0.897,0.964
+BRCA1,c.4332T>C,p.Asn1444=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4333C>G,p.Pro1445Ala,missense,Likely benign,0,0.094,0.135
+BRCA1,c.4335A>C,p.Pro1445=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4335A>G,p.Pro1445=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4336G>T,p.Glu1446Ter,nonsense,Pathogenic/Likely pathogenic,1,0.999,1.0
+BRCA1,c.4338A>G,p.Glu1446=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4339C>T,p.Gln1447Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4347A>G,p.Thr1449=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4349C>G,p.Ser1450Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4350A>C,p.Ser1450=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.4353A>G,p.Glu1451=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4354A>T,p.Lys1452Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4356A>G,p.Lys1452=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4359A>T,p.Ala1453=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4362A>G,p.Val1454=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4364T>G,p.Leu1455Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.4368T>C,p.Thr1456=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4368T>G,p.Thr1456=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4370C>A,p.Ser1457Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4370C>G,p.Ser1457Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4371A>T,p.Ser1457=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4372C>T,p.Gln1458Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4374G>A,p.Gln1458=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4375A>T,p.Lys1459Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.4380T>C,p.Ser1460=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4389C>A,p.Tyr1463Ter,nonsense,Pathogenic,1,0.987,0.998
+BRCA1,c.4389C>G,p.Tyr1463Ter,nonsense,Pathogenic,1,0.987,0.998
+BRCA1,c.4389C>T,p.Tyr1463=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4392T>A,p.Pro1464=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4392T>G,p.Pro1464=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4395A>T,p.Ile1465=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4399C>T,p.Gln1467Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4401G>A,p.Gln1467=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4402A>C,p.Asn1468His,missense,Benign,0,0.448,0.472
+BRCA1,c.4408G>T,p.Glu1470Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.4410A>G,p.Glu1470=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4413C>T,p.Gly1471=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4416T>C,p.Leu1472=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.4416T>G,p.Leu1472=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.4419T>A,p.Ser1473=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4419T>C,p.Ser1473=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4422T>A,p.Ala1474=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4422T>C,p.Ala1474=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4422T>G,p.Ala1474=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4425C>T,p.Asp1475=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4428G>A,p.Lys1476=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4431T>C,p.Phe1477=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4432G>T,p.Glu1478Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4434G>A,p.Glu1478=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4437G>A,p.Val1479=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4437G>T,p.Val1479=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4440T>A,p.Ser1480=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4440T>G,p.Ser1480=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4442C>G,p.Ala1481Gly,missense,Likely benign,0,0.115,0.266
+BRCA1,c.4446T>C,p.Asp1482=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.4452T>A,p.Ser1484=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4452T>G,p.Ser1484=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4455C>T,p.Thr1485=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4459A>T,p.Lys1487Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4468G>T,p.Glu1490Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4470A>G,p.Glu1490=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4474G>T,p.Gly1492Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4476A>G,p.Gly1492=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4479G>C,p.Val1493=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4480G>T,p.Glu1494Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4482A>G,p.Glu1494=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4484G>A,p.Arg1495Lys,missense,Pathogenic,1,0.349,0.303
+BRCA1,c.4484G>C,p.Arg1495Thr,missense,Pathogenic,1,0.349,0.577
+BRCA1,c.4484G>T,p.Arg1495Met,missense,Pathogenic,1,0.349,0.46
+BRCA1,c.4487C>A,p.Ser1496Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4487C>G,p.Ser1496Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4488A>T,p.Ser1496=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4491C>A,p.Ser1497=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.4491C>T,p.Ser1497=,sinonim,Likely benign,0,0.003,0.001
+BRCA1,c.4503C>A,p.Cys1501Ter,nonsense,Pathogenic,1,0.991,0.999
+BRCA1,c.4503C>T,p.Cys1501=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4506A>C,p.Pro1502=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4506A>G,p.Pro1502=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4506A>T,p.Pro1502=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4508C>A,p.Ser1503Ter,nonsense,Pathogenic,1,0.987,0.994
+BRCA1,c.4508C>G,p.Ser1503Ter,nonsense,Pathogenic,1,0.987,0.994
+BRCA1,c.4509A>C,p.Ser1503=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4509A>G,p.Ser1503=,sinonim,Likely benign,0,0.003,0.0
+BRCA1,c.4509A>T,p.Ser1503=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4511T>G,p.Leu1504Ter,nonsense,Likely pathogenic,1,0.986,1.0
+BRCA1,c.4512A>G,p.Leu1504=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.4515T>C,p.Asp1505=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.4518T>C,p.Asp1506=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4520G>C,p.Arg1507Thr,missense,Benign,0,0.18,0.454
+BRCA1,c.4521G>A,p.Arg1507=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4523G>A,p.Trp1508Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.4524G>A,p.Trp1508Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.4527C>A,p.Tyr1509Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.4527C>G,p.Tyr1509Ter,nonsense,Pathogenic,1,0.996,0.999
+BRCA1,c.4527C>T,p.Tyr1509=,sinonim,Benign/Likely benign,0,0.0,0.0
+BRCA1,c.4533C>T,p.His1511=,sinonim,Likely benign,0,0.008,0.002
+BRCA1,c.4535G>T,p.Ser1512Ile,missense,Benign,0,0.471,0.276
+BRCA1,c.4539C>A,p.Cys1513Ter,nonsense,Pathogenic/Likely pathogenic,1,0.999,1.0
+BRCA1,c.4543G>A,p.Gly1515Arg,missense,Likely benign,0,0.034,0.051
+BRCA1,c.4544G>A,p.Gly1515Glu,missense,Likely benign,0,0.297,0.407
+BRCA1,c.4545G>A,p.Gly1515=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4545G>T,p.Gly1515=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4552C>T,p.Gln1518Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4554G>A,p.Gln1518=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4556A>G,p.Asn1519Ser,missense,Likely benign,0,0.5,0.237
+BRCA1,c.4557T>C,p.Asn1519=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4560A>G,p.Arg1520=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4563C>T,p.Asn1521=,sinonim,Likely benign,0,0.004,0.009
+BRCA1,c.4566C>A,p.Tyr1522Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.4566C>G,p.Tyr1522Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.4566C>T,p.Tyr1522=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4569A>G,p.Pro1523=,sinonim,Likely benign,0,0.038,0.031
+BRCA1,c.4573C>T,p.Gln1525Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4576G>T,p.Glu1526Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4581G>A,p.Glu1527=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4584C>G,p.Leu1528=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4584C>T,p.Leu1528=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4588A>T,p.Lys1530Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.4590G>A,p.Lys1530=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4596T>C,p.Val1532=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4599T>C,p.Asp1533=,sinonim,Likely benign,0,0.023,0.029
+BRCA1,c.4600G>A,p.Val1534Met,missense,Benign,0,0.004,0.024
+BRCA1,c.4602G>A,p.Val1534=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4603G>T,p.Glu1535Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4605G>A,p.Glu1535=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4606G>T,p.Glu1536Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.4608G>A,p.Glu1536=,sinonim,Likely benign,0,0.011,0.013
+BRCA1,c.4609C>T,p.Gln1537Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4611A>G,p.Gln1537=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4612C>T,p.Gln1538Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4614G>A,p.Gln1538=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4617G>A,p.Leu1539=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4618G>T,p.Glu1540Ter,nonsense,Pathogenic,1,0.995,1.0
+BRCA1,c.4620A>G,p.Glu1540=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4621G>T,p.Glu1541Ter,nonsense,Pathogenic,1,0.876,0.975
+BRCA1,c.4623G>A,p.Glu1541=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4626T>C,p.Ser1542=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4628G>A,p.Gly1543Glu,missense,Likely benign,0,0.012,0.026
+BRCA1,c.4629G>A,p.Gly1543=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4635C>T,p.His1545=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4636G>A,p.Asp1546Asn,missense,Benign,0,0.011,0.065
+BRCA1,c.4636G>T,p.Asp1546Tyr,missense,Benign,0,0.17,0.168
+BRCA1,c.4644G>A,p.Thr1548=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4650A>G,p.Thr1550=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4650A>T,p.Thr1550=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4653T>C,p.Ser1551=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4656C>A,p.Tyr1552Ter,nonsense,Pathogenic,1,0.992,1.0
+BRCA1,c.4656C>G,p.Tyr1552Ter,nonsense,Pathogenic,1,0.992,1.0
+BRCA1,c.4656C>T,p.Tyr1552=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4657T>C,p.Leu1553=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4662A>G,p.Pro1554=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4662A>T,p.Pro1554=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4665G>A,p.Arg1555=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4666C>T,p.Gln1556Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4668A>G,p.Gln1556=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.4671T>C,p.Asp1557=,sinonim,Likely benign,0,0.013,0.009
+BRCA1,c.4672C>T,p.Leu1558=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.4675G>A,p.Glu1559Lys,missense,Pathogenic,1,0.647,0.468
+BRCA1,c.4675G>C,p.Glu1559Gln,missense,Pathogenic/Likely pathogenic,1,0.647,0.626
+BRCA1,c.4675G>T,p.Glu1559Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4677G>A,p.Glu1559=,sinonim,Likely benign,0,0.012,0.008
+BRCA1,c.4678G>T,p.Gly1560Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4680A>T,p.Gly1560=,sinonim,Likely benign,0,0.006,0.004
+BRCA1,c.4682C>T,p.Thr1561Ile,missense,Benign/Likely benign,0,0.829,0.85
+BRCA1,c.4683C>A,p.Thr1561=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.4683C>T,p.Thr1561=,sinonim,Likely benign,0,0.005,0.005
+BRCA1,c.4686T>C,p.Pro1562=,sinonim,Likely benign,0,0.015,0.01
+BRCA1,c.4689C>G,p.Tyr1563Ter,nonsense,Pathogenic,1,0.996,0.998
+BRCA1,c.4689C>T,p.Tyr1563=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4690C>T,p.Leu1564=,sinonim,Likely benign,0,0.015,0.014
+BRCA1,c.4691T>C,p.Leu1564Pro,missense,Benign,0,0.872,0.979
+BRCA1,c.4695A>G,p.Glu1565=,sinonim,Likely benign,0,0.013,0.001
+BRCA1,c.4698T>C,p.Ser1566=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.4707C>T,p.Ser1569=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4710C>G,p.Leu1570=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4710C>T,p.Leu1570=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4713C>T,p.Phe1571=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.4716T>G,p.Ser1572=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4719T>C,p.Asp1573=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.4722C>T,p.Asp1574=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4725T>C,p.Pro1575=,sinonim,Likely benign,0,0.004,0.005
+BRCA1,c.4725T>G,p.Pro1575=,sinonim,Likely benign,0,0.026,0.034
+BRCA1,c.4728A>G,p.Glu1576=,sinonim,Likely benign,0,0.02,0.02
+BRCA1,c.4729T>C,p.Ser1577Pro,missense,Benign/Likely benign,0,0.395,0.317
+BRCA1,c.4731T>A,p.Ser1577=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4731T>C,p.Ser1577=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4734T>C,p.Asp1578=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4737T>A,p.Pro1579=,sinonim,Likely benign,0,0.0,0.003
+BRCA1,c.4737T>C,p.Pro1579=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4740T>C,p.Ser1580=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4741G>T,p.Glu1581Ter,nonsense,Pathogenic,1,0.968,0.996
+BRCA1,c.4743A>G,p.Glu1581=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4746C>T,p.Asp1582=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4749A>G,p.Arg1583=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4750G>T,p.Ala1584Ser,missense,Likely benign,0,0.17,0.252
+BRCA1,c.4752C>T,p.Ala1584=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4756G>T,p.Glu1586Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4758G>A,p.Glu1586=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4760C>G,p.Ser1587Ter,nonsense,Pathogenic,1,0.999,0.998
+BRCA1,c.4761A>G,p.Ser1587=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4764T>A,p.Ala1588=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4764T>C,p.Ala1588=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.4766G>A,p.Arg1589His,missense,Benign/Likely benign,0,0.005,0.004
+BRCA1,c.4767T>A,p.Arg1589=,sinonim,Likely benign,0,0.141,0.038
+BRCA1,c.4767T>G,p.Arg1589=,sinonim,Likely benign,0,0.141,0.038
+BRCA1,c.4770T>C,p.Val1590=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4773C>G,p.Gly1591=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4776C>T,p.Asn1592=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4779A>G,p.Ile1593Met,missense,Likely benign,0,0.002,0.055
+BRCA1,c.4782A>G,p.Pro1594=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4787C>A,p.Ser1596Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.4788A>C,p.Ser1596=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4791C>A,p.Thr1597=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4791C>G,p.Thr1597=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4791C>T,p.Thr1597=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4794T>A,p.Ser1598=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4797A>C,p.Ala1599=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4797A>G,p.Ala1599=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4798T>C,p.Leu1600=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4800G>A,p.Leu1600=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4801A>T,p.Lys1601Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4803A>G,p.Lys1601=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.4804G>C,p.Val1602Leu,missense,Likely benign,0,0.021,0.024
+BRCA1,c.4809C>A,p.Pro1603=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4809C>T,p.Pro1603=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4810C>T,p.Gln1604Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4812A>G,p.Gln1604=,sinonim,Benign,0,0.001,0.003
+BRCA1,c.4813T>C,p.Leu1605=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4815G>A,p.Leu1605=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4815G>C,p.Leu1605Phe,missense,Likely benign,0,0.028,0.038
+BRCA1,c.4816A>G,p.Lys1606Glu,missense,Benign,0,0.049,0.036
+BRCA1,c.4818A>G,p.Lys1606=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4818A>T,p.Lys1606Asn,missense,Likely benign,0,0.039,0.073
+BRCA1,c.4821T>C,p.Val1607=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4824A>G,p.Ala1608=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.4825G>T,p.Glu1609Ter,nonsense,Pathogenic,1,0.99,0.997
+BRCA1,c.4830T>G,p.Ser1610=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.4831G>A,p.Ala1611Thr,missense,Likely benign,0,0.002,0.069
+BRCA1,c.4833C>T,p.Ala1611=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4834C>T,p.Gln1612Ter,nonsense,Pathogenic,1,0.991,1.0
+BRCA1,c.4836G>A,p.Gln1612=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4837A>G,p.Ser1613Gly,missense,Benign,0,0.053,0.017
+BRCA1,c.4837A>T,p.Ser1613Cys,missense,Benign/Likely benign,0,0.036,0.041
+BRCA1,c.4839T>C,p.Ser1613=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4840C>T,p.Pro1614Ser,missense,Benign,0,0.199,0.125
+BRCA1,c.4842A>G,p.Pro1614=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.4845T>C,p.Ala1615=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4848T>C,p.Ala1616=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4851T>A,p.Ala1617=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4851T>C,p.Ala1617=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4854T>C,p.His1618=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4860T>C,p.Thr1620=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4863T>C,p.Asp1621=,sinonim,Likely benign,0,0.134,0.037
+BRCA1,c.4866T>C,p.Thr1622=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4868C>G,p.Ala1623Gly,missense,Pathogenic/Likely pathogenic,1,0.028,0.068
+BRCA1,c.4869T>C,p.Ala1623=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4872G>A,p.Gly1624=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4872G>T,p.Gly1624=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4875T>A,p.Tyr1625Ter,nonsense,Pathogenic,1,0.979,0.998
+BRCA1,c.4875T>G,p.Tyr1625Ter,nonsense,Pathogenic,1,0.979,0.998
+BRCA1,c.4878T>C,p.Asn1626=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4881A>G,p.Ala1627=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.4883T>C,p.Met1628Thr,missense,Benign,0,0.024,0.122
+BRCA1,c.4888G>T,p.Glu1630Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4890A>G,p.Glu1630=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4891A>C,p.Ser1631Arg,missense,Likely benign,0,0.13,0.287
+BRCA1,c.4892G>T,p.Ser1631Ile,missense,Likely benign,0,0.04,0.039
+BRCA1,c.4893T>C,p.Ser1631=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4896G>A,p.Val1632=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4897A>G,p.Ser1633Gly,missense,Likely benign,0,0.341,0.237
+BRCA1,c.4899C>T,p.Ser1633=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4902G>A,p.Arg1634=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4902G>T,p.Arg1634Ser,missense,Benign,0,0.348,0.179
+BRCA1,c.4903G>T,p.Glu1635Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.4908G>A,p.Lys1636=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.4908G>T,p.Lys1636Asn,missense,Likely benign,0,0.541,0.49
+BRCA1,c.4910C>T,p.Pro1637Leu,missense,Benign,0,0.22,0.338
+BRCA1,c.4911A>G,p.Pro1637=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4912G>T,p.Glu1638Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4913A>T,p.Glu1638Val,missense,Benign,0,0.429,0.454
+BRCA1,c.4914A>G,p.Glu1638=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4915T>C,p.Leu1639=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4917G>A,p.Leu1639=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4917G>C,p.Leu1639Phe,missense,Likely benign,0,0.041,0.078
+BRCA1,c.4918A>G,p.Thr1640Ala,missense,Likely benign,0,0.053,0.045
+BRCA1,c.4920A>T,p.Thr1640=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4921G>A,p.Ala1641Thr,missense,Likely benign,0,0.047,0.126
+BRCA1,c.4921G>T,p.Ala1641Ser,missense,Likely benign,0,0.001,0.034
+BRCA1,c.4923T>C,p.Ala1641=,sinonim,Benign,0,0.0,0.002
+BRCA1,c.4923T>G,p.Ala1641=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4925C>A,p.Ser1642Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.4925C>T,p.Ser1642Leu,missense,Likely benign,0,0.296,0.326
+BRCA1,c.4926A>T,p.Ser1642=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4927A>T,p.Thr1643Ser,missense,Likely benign,0,0.229,0.161
+BRCA1,c.4929A>C,p.Thr1643=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4930G>C,p.Glu1644Gln,missense,Likely benign,0,0.082,0.07
+BRCA1,c.4930G>T,p.Glu1644Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.4935G>A,p.Arg1645=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.4936G>A,p.Val1646Ile,missense,Likely benign,0,0.045,0.011
+BRCA1,c.4936G>T,p.Val1646Phe,missense,Likely benign,0,0.023,0.15
+BRCA1,c.4937T>A,p.Val1646Asp,missense,Likely benign,0,0.051,0.147
+BRCA1,c.4939A>G,p.Asn1647Asp,missense,Benign,0,0.02,0.034
+BRCA1,c.4941C>G,p.Asn1647Lys,missense,Benign,0,0.01,0.039
+BRCA1,c.4941C>T,p.Asn1647=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4942A>T,p.Lys1648Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.4943A>C,p.Lys1648Thr,missense,Likely benign,0,0.23,0.094
+BRCA1,c.4943A>G,p.Lys1648Arg,missense,Likely benign,0,0.02,0.053
+BRCA1,c.4945A>C,p.Arg1649=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4945A>T,p.Arg1649Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.4947A>G,p.Arg1649=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4953C>T,p.Ser1651=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4955T>C,p.Met1652Thr,missense,Benign,0,0.183,0.359
+BRCA1,c.4956G>A,p.Met1652Ile,missense,Benign,0,0.073,0.075
+BRCA1,c.4958T>A,p.Val1653Glu,missense,Likely pathogenic,1,0.741,0.71
+BRCA1,c.4958T>C,p.Val1653Ala,missense,Likely benign,0,0.741,0.535
+BRCA1,c.4959G>A,p.Val1653=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4961T>C,p.Val1654Ala,missense,Likely benign,0,0.017,0.079
+BRCA1,c.4962G>A,p.Val1654=,sinonim,Likely benign,0,0.002,0.0
+BRCA1,c.4962G>T,p.Val1654=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4963T>C,p.Ser1655Pro,missense,Likely pathogenic,1,0.582,0.501
+BRCA1,c.4964C>T,p.Ser1655Phe,missense,Pathogenic/Likely pathogenic,1,0.582,0.412
+BRCA1,c.4965T>A,p.Ser1655=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4968C>A,p.Gly1656=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.4968C>T,p.Gly1656=,sinonim,Likely benign,0,0.005,0.003
+BRCA1,c.4971G>A,p.Leu1657=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4971G>C,p.Leu1657=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4974C>T,p.Thr1658=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4977A>C,p.Pro1659=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4977A>G,p.Pro1659=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.4980A>G,p.Glu1660=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.4981G>T,p.Glu1661Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.4983A>G,p.Glu1661=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.4985T>C,p.Phe1662Ser,missense,Benign,0,0.187,0.313
+BRCA1,c.4988T>G,p.Met1663Arg,missense,Likely pathogenic,1,0.591,0.556
+BRCA1,c.4991T>C,p.Leu1664Pro,missense,Benign,0,0.199,0.336
+BRCA1,c.4992C>A,p.Leu1664=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.4992C>G,p.Leu1664=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4992C>T,p.Leu1664=,sinonim,Benign,0,0.0,0.0
+BRCA1,c.4994T>G,p.Val1665Gly,missense,Likely benign,0,0.348,0.57
+BRCA1,c.4995G>A,p.Val1665=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.4995G>T,p.Val1665=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.4996T>A,p.Tyr1666Asn,missense,Likely benign,0,0.241,0.313
+BRCA1,c.4998C>A,p.Tyr1666Ter,nonsense,Pathogenic,1,0.868,0.973
+BRCA1,c.4998C>G,p.Tyr1666Ter,nonsense,Pathogenic,1,0.868,0.973
+BRCA1,c.4998C>T,p.Tyr1666=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.4999A>T,p.Lys1667Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.5000A>C,p.Lys1667Thr,missense,Likely benign,0,0.541,0.691
+BRCA1,c.5001G>A,p.Lys1667=,sinonim,Likely benign,0,0.004,0.008
+BRCA1,c.5007C>T,p.Ala1669=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5008A>C,p.Arg1670=,sinonim,Likely benign,0,0.006,0.005
+BRCA1,c.5010A>G,p.Arg1670=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5016C>T,p.His1672=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5017C>G,p.His1673Asp,missense,Likely benign,0,0.278,0.359
+BRCA1,c.5017C>T,p.His1673Tyr,missense,Likely benign,0,0.121,0.121
+BRCA1,c.5019C>T,p.His1673=,sinonim,Likely benign,0,0.007,0.005
+BRCA1,c.5020A>G,p.Ile1674Val,missense,Likely benign,0,0.153,0.083
+BRCA1,c.5022C>T,p.Ile1674=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.5024C>T,p.Thr1675Ile,missense,Benign,0,0.103,0.447
+BRCA1,c.5025T>C,p.Thr1675=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.5025T>G,p.Thr1675=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.5026T>C,p.Leu1676=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.5027T>A,p.Leu1676Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.5027T>G,p.Leu1676Ter,nonsense,Pathogenic,1,0.998,0.998
+BRCA1,c.5028A>G,p.Leu1676=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.5030C>A,p.Thr1677Asn,missense,Likely benign,0,0.662,0.535
+BRCA1,c.5030C>G,p.Thr1677Ser,missense,Likely benign,0,0.662,0.339
+BRCA1,c.5031T>A,p.Thr1677=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.5031T>G,p.Thr1677=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.5034T>C,p.Asn1678=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5035C>T,p.Leu1679=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.5037A>G,p.Leu1679=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.5040T>A,p.Ile1680=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.5041A>G,p.Thr1681Ala,missense,Likely benign,0,0.782,0.78
+BRCA1,c.5043T>C,p.Thr1681=,sinonim,Likely benign,0,0.02,0.023
+BRCA1,c.5044G>A,p.Glu1682Lys,missense,Benign,0,0.771,0.693
+BRCA1,c.5045A>G,p.Glu1682Gly,missense,Likely benign,0,0.771,0.846
+BRCA1,c.5045A>T,p.Glu1682Val,missense,Likely pathogenic,1,0.771,0.851
+BRCA1,c.5047G>T,p.Glu1683Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.5049G>A,p.Glu1683=,sinonim,Likely benign,0,0.011,0.008
+BRCA1,c.5050A>G,p.Thr1684Ala,missense,Likely benign,0,0.815,0.479
+BRCA1,c.5052T>A,p.Thr1684=,sinonim,Likely benign,0,0.011,0.008
+BRCA1,c.5052T>C,p.Thr1684=,sinonim,Likely benign,0,0.011,0.008
+BRCA1,c.5052T>G,p.Thr1684=,sinonim,Likely benign,0,0.011,0.008
+BRCA1,c.5053A>G,p.Thr1685Ala,missense,Pathogenic,1,0.917,0.561
+BRCA1,c.5054C>T,p.Thr1685Ile,missense,Pathogenic,1,0.917,0.838
+BRCA1,c.5055T>C,p.Thr1685=,sinonim,Likely benign,0,0.041,0.034
+BRCA1,c.5055T>G,p.Thr1685=,sinonim,Likely benign,0,0.041,0.034
+BRCA1,c.5056C>G,p.His1686Asp,missense,Likely pathogenic,1,0.92,0.846
+BRCA1,c.5056C>T,p.His1686Tyr,missense,Likely pathogenic,1,0.92,0.826
+BRCA1,c.5057A>G,p.His1686Arg,missense,Pathogenic/Likely pathogenic,1,0.92,0.792
+BRCA1,c.5058T>A,p.His1686Gln,missense,Pathogenic/Likely pathogenic,1,0.92,0.852
+BRCA1,c.5058T>C,p.His1686=,sinonim,Likely benign,0,0.011,0.006
+BRCA1,c.5059G>A,p.Val1687Ile,missense,Likely benign,0,0.846,0.379
+BRCA1,c.5060T>C,p.Val1687Ala,missense,Likely benign,0,0.846,0.813
+BRCA1,c.5060T>G,p.Val1687Gly,missense,Likely pathogenic,1,0.846,0.968
+BRCA1,c.5061T>A,p.Val1687=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5061T>C,p.Val1687=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5062G>T,p.Val1688Phe,missense,Likely pathogenic,1,0.43,0.483
+BRCA1,c.5064T>C,p.Val1688=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5066T>A,p.Met1689Lys,missense,Likely pathogenic,1,0.338,0.66
+BRCA1,c.5066T>G,p.Met1689Arg,missense,Pathogenic/Likely pathogenic,1,0.338,0.658
+BRCA1,c.5068A>T,p.Lys1690Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5072C>A,p.Thr1691Lys,missense,Pathogenic/Likely pathogenic,1,0.884,0.846
+BRCA1,c.5072C>G,p.Thr1691Arg,missense,Likely pathogenic,1,0.884,0.798
+BRCA1,c.5072C>T,p.Thr1691Ile,missense,Pathogenic/Likely pathogenic,1,0.884,0.89
+BRCA1,c.5073A>T,p.Thr1691=,sinonim,Pathogenic,1,0.005,0.005
+BRCA1,c.5074G>A,p.Asp1692Asn,missense,Pathogenic,1,0.881,0.611
+BRCA1,c.5074G>C,p.Asp1692His,missense,Pathogenic,1,0.881,0.766
+BRCA1,c.5074G>T,p.Asp1692Tyr,missense,Pathogenic,1,0.881,0.82
+BRCA1,c.5075A>T,p.Asp1692Val,missense,Likely pathogenic,1,0.881,0.879
+BRCA1,c.5079T>C,p.Ala1693=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.5079T>G,p.Ala1693=,sinonim,Likely benign,0,0.009,0.001
+BRCA1,c.5080G>T,p.Glu1694Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5088G>A,p.Val1696=,sinonim,Likely benign,0,0.01,0.01
+BRCA1,c.5088G>T,p.Val1696=,sinonim,Likely benign,0,0.01,0.01
+BRCA1,c.5089T>C,p.Cys1697Arg,missense,Pathogenic,1,0.971,0.987
+BRCA1,c.5090G>A,p.Cys1697Tyr,missense,Likely pathogenic,1,0.971,0.987
+BRCA1,c.5090G>T,p.Cys1697Phe,missense,Likely pathogenic,1,0.971,0.987
+BRCA1,c.5092G>T,p.Glu1698Ter,nonsense,Likely pathogenic,1,0.995,0.999
+BRCA1,c.5094A>G,p.Glu1698=,sinonim,Likely benign,0,0.006,0.006
+BRCA1,c.5095C>A,p.Arg1699=,sinonim,Likely benign,0,0.248,0.215
+BRCA1,c.5095C>T,p.Arg1699Trp,missense,Pathogenic,1,0.859,0.929
+BRCA1,c.5096G>A,p.Arg1699Gln,missense,Pathogenic,1,0.859,0.649
+BRCA1,c.5096G>T,p.Arg1699Leu,missense,Likely pathogenic,1,0.859,0.892
+BRCA1,c.5097G>A,p.Arg1699=,sinonim,Likely benign,0,0.248,0.215
+BRCA1,c.5097G>T,p.Arg1699=,sinonim,Likely benign,0,0.248,0.215
+BRCA1,c.5098A>G,p.Thr1700Ala,missense,Likely pathogenic,1,0.859,0.551
+BRCA1,c.5100A>G,p.Thr1700=,sinonim,Likely benign,0,0.248,0.215
+BRCA1,c.5103G>A,p.Leu1701=,sinonim,Likely benign,0,0.01,0.01
+BRCA1,c.5104A>C,p.Lys1702Gln,missense,Likely pathogenic,1,0.88,0.665
+BRCA1,c.5104A>G,p.Lys1702Glu,missense,Likely pathogenic,1,0.88,0.714
+BRCA1,c.5106A>T,p.Lys1702Asn,missense,Likely pathogenic,1,0.88,0.763
+BRCA1,c.5107T>G,p.Tyr1703Asp,missense,Likely pathogenic,1,0.957,0.904
+BRCA1,c.5108A>G,p.Tyr1703Cys,missense,Likely pathogenic,1,0.957,0.922
+BRCA1,c.5109T>C,p.Tyr1703=,sinonim,Likely benign,0,0.034,0.023
+BRCA1,c.5109T>G,p.Tyr1703Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5112T>C,p.Phe1704=,sinonim,Likely benign,0,0.005,0.006
+BRCA1,c.5113C>T,p.Leu1705=,sinonim,Likely benign,0,0.011,0.013
+BRCA1,c.5114T>C,p.Leu1705Pro,missense,Pathogenic/Likely pathogenic,1,0.853,0.946
+BRCA1,c.5115A>C,p.Leu1705=,sinonim,Likely benign,0,0.006,0.006
+BRCA1,c.5115A>G,p.Leu1705=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.5116G>A,p.Gly1706Arg,missense,Pathogenic/Likely pathogenic,1,0.867,0.948
+BRCA1,c.5116G>C,p.Gly1706Arg,missense,Pathogenic/Likely pathogenic,1,0.867,0.948
+BRCA1,c.5116G>T,p.Gly1706Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.5117G>A,p.Gly1706Glu,missense,Pathogenic,1,0.867,0.951
+BRCA1,c.5117G>C,p.Gly1706Ala,missense,Benign,0,0.867,0.83
+BRCA1,c.5117G>T,p.Gly1706Val,missense,Likely pathogenic,1,0.867,0.944
+BRCA1,c.5118A>G,p.Gly1706=,sinonim,Likely benign,0,0.047,0.047
+BRCA1,c.5118A>T,p.Gly1706=,sinonim,Benign,0,0.047,0.047
+BRCA1,c.5121T>C,p.Ile1707=,sinonim,Likely benign,0,0.015,0.014
+BRCA1,c.5123C>A,p.Ala1708Glu,missense,Pathogenic,1,0.842,0.966
+BRCA1,c.5124G>A,p.Ala1708=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5124G>C,p.Ala1708=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.5124G>T,p.Ala1708=,sinonim,Likely benign,0,0.005,0.004
+BRCA1,c.5127A>G,p.Gly1709=,sinonim,Likely benign,0,0.014,0.01
+BRCA1,c.5128G>T,p.Gly1710Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.5130A>C,p.Gly1710=,sinonim,Likely benign,0,0.014,0.01
+BRCA1,c.5130A>G,p.Gly1710=,sinonim,Likely benign,0,0.014,0.01
+BRCA1,c.5130A>T,p.Gly1710=,sinonim,Likely benign,0,0.014,0.01
+BRCA1,c.5131A>G,p.Lys1711Glu,missense,Likely pathogenic,1,0.849,0.787
+BRCA1,c.5131A>T,p.Lys1711Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.5133A>C,p.Lys1711Asn,missense,Likely benign,0,0.604,0.634
+BRCA1,c.5134T>G,p.Trp1712Gly,missense,Likely pathogenic,1,0.991,0.98
+BRCA1,c.5135G>A,p.Trp1712Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5136G>A,p.Trp1712Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5137G>T,p.Val1713Leu,missense,Likely pathogenic,1,0.565,0.404
+BRCA1,c.5138T>C,p.Val1713Ala,missense,Likely pathogenic,1,0.545,0.455
+BRCA1,c.5138T>G,p.Val1713Gly,missense,Pathogenic,1,0.545,0.76
+BRCA1,c.5139A>G,p.Val1713=,sinonim,Likely benign,0,0.024,0.018
+BRCA1,c.5140G>T,p.Val1714Phe,missense,Likely pathogenic,1,0.864,0.844
+BRCA1,c.5141T>G,p.Val1714Gly,missense,Pathogenic/Likely pathogenic,1,0.864,0.963
+BRCA1,c.5142T>G,p.Val1714=,sinonim,Likely benign,0,0.035,0.038
+BRCA1,c.5143A>C,p.Ser1715Arg,missense,Pathogenic,1,0.811,0.756
+BRCA1,c.5143A>T,p.Ser1715Cys,missense,Likely pathogenic,1,0.811,0.777
+BRCA1,c.5144G>A,p.Ser1715Asn,missense,Pathogenic,1,0.811,0.815
+BRCA1,c.5145C>A,p.Ser1715Arg,missense,Likely pathogenic,1,0.811,0.756
+BRCA1,c.5145C>G,p.Ser1715Arg,missense,Pathogenic/Likely pathogenic,1,0.811,0.756
+BRCA1,c.5148T>A,p.Tyr1716Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.5148T>G,p.Tyr1716Ter,nonsense,Pathogenic,1,0.994,0.999
+BRCA1,c.5152T>G,p.Trp1718Gly,missense,Likely pathogenic,1,0.898,0.92
+BRCA1,c.5153G>A,p.Trp1718Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.5154G>A,p.Trp1718Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.5154G>C,p.Trp1718Cys,missense,Pathogenic,1,0.898,0.908
+BRCA1,c.5154G>T,p.Trp1718Cys,missense,Pathogenic/Likely pathogenic,1,0.898,0.908
+BRCA1,c.5156T>G,p.Val1719Gly,missense,Likely pathogenic,1,0.805,0.95
+BRCA1,c.5157G>A,p.Val1719=,sinonim,Likely benign,0,0.012,0.006
+BRCA1,c.5157G>T,p.Val1719=,sinonim,Likely benign,0,0.012,0.006
+BRCA1,c.5158A>G,p.Thr1720Ala,missense,Benign,0,0.332,0.291
+BRCA1,c.5160C>G,p.Thr1720=,sinonim,Likely benign,0,0.007,0.008
+BRCA1,c.5160C>T,p.Thr1720=,sinonim,Likely benign,0,0.007,0.008
+BRCA1,c.5161C>T,p.Gln1721Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5163G>A,p.Gln1721=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5163G>T,p.Gln1721His,missense,Likely benign,0,0.592,0.25
+BRCA1,c.5164T>C,p.Ser1722Pro,missense,Likely pathogenic,1,0.515,0.669
+BRCA1,c.5168T>C,p.Ile1723Thr,missense,Likely benign,0,0.381,0.7
+BRCA1,c.5173G>T,p.Glu1725Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.5175A>G,p.Glu1725=,sinonim,Likely benign,0,0.012,0.008
+BRCA1,c.5176A>T,p.Arg1726Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.5179A>T,p.Lys1727Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.5185C>T,p.Leu1729=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5187G>C,p.Leu1729=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5187G>T,p.Leu1729=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5190T>G,p.Asn1730Lys,missense,Likely benign,0,0.273,0.245
+BRCA1,c.5191G>T,p.Glu1731Ter,nonsense,Pathogenic/Likely pathogenic,1,0.998,0.999
+BRCA1,c.5193G>A,p.Glu1731=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.5194C>G,p.His1732Asp,missense,Likely benign,0,0.19,0.529
+BRCA1,c.5196T>C,p.His1732=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.5198A>G,p.Asp1733Gly,missense,Benign,0,0.2,0.302
+BRCA1,c.5200T>A,p.Phe1734Ile,missense,Likely pathogenic,1,0.883,0.473
+BRCA1,c.5201T>C,p.Phe1734Ser,missense,Pathogenic,1,0.883,0.949
+BRCA1,c.5202T>C,p.Phe1734=,sinonim,Likely benign,0,0.087,0.077
+BRCA1,c.5202T>G,p.Phe1734Leu,missense,Likely pathogenic,1,0.883,0.435
+BRCA1,c.5206G>T,p.Val1736Phe,missense,Likely pathogenic,1,0.856,0.879
+BRCA1,c.5207T>C,p.Val1736Ala,missense,Pathogenic,1,0.856,0.723
+BRCA1,c.5207T>G,p.Val1736Gly,missense,Pathogenic/Likely pathogenic,1,0.856,0.974
+BRCA1,c.5209A>G,p.Arg1737Gly,missense,Likely benign,0,0.342,0.471
+BRCA1,c.5209A>T,p.Arg1737Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5211A>G,p.Arg1737=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.5212G>A,p.Gly1738Arg,missense,Pathogenic,1,0.87,0.966
+BRCA1,c.5212G>C,p.Gly1738Arg,missense,Pathogenic,1,0.87,0.966
+BRCA1,c.5212G>T,p.Gly1738Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5213G>A,p.Gly1738Glu,missense,Pathogenic/Likely pathogenic,1,0.87,0.957
+BRCA1,c.5213G>T,p.Gly1738Val,missense,Pathogenic,1,0.87,0.944
+BRCA1,c.5215G>A,p.Asp1739Asn,missense,Likely benign,0,0.908,0.816
+BRCA1,c.5215G>C,p.Asp1739His,missense,Likely pathogenic,1,0.908,0.854
+BRCA1,c.5215G>T,p.Asp1739Tyr,missense,Pathogenic/Likely pathogenic,1,0.908,0.849
+BRCA1,c.5216A>G,p.Asp1739Gly,missense,Pathogenic/Likely pathogenic,1,0.908,0.747
+BRCA1,c.5216A>T,p.Asp1739Val,missense,Pathogenic/Likely pathogenic,1,0.908,0.904
+BRCA1,c.5217T>G,p.Asp1739Glu,missense,Likely pathogenic,1,0.908,0.814
+BRCA1,c.5220G>A,p.Val1740=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5220G>T,p.Val1740=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5223C>T,p.Val1741=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5227G>T,p.Gly1743Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5228G>A,p.Gly1743Glu,missense,Likely pathogenic,1,0.903,0.965
+BRCA1,c.5229A>G,p.Gly1743=,sinonim,Likely benign,0,0.151,0.128
+BRCA1,c.5229A>T,p.Gly1743=,sinonim,Likely benign,0,0.151,0.128
+BRCA1,c.5233A>T,p.Asn1745Tyr,missense,Likely benign,0,0.931,0.92
+BRCA1,c.5236C>G,p.His1746Asp,missense,Likely pathogenic,1,0.897,0.905
+BRCA1,c.5238C>T,p.His1746=,sinonim,Likely benign,0,0.004,0.007
+BRCA1,c.5239C>T,p.Gln1747Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.5241A>G,p.Gln1747=,sinonim,Likely benign,0,0.008,0.009
+BRCA1,c.5242G>C,p.Gly1748Arg,missense,Likely pathogenic,1,0.877,0.964
+BRCA1,c.5242G>T,p.Gly1748Cys,missense,Likely pathogenic,1,0.877,0.894
+BRCA1,c.5243G>A,p.Gly1748Asp,missense,Pathogenic/Likely pathogenic,1,0.877,0.877
+BRCA1,c.5245C>A,p.Pro1749Thr,missense,Likely benign,0,0.908,0.807
+BRCA1,c.5246C>G,p.Pro1749Arg,missense,Pathogenic,1,0.908,0.902
+BRCA1,c.5248A>T,p.Lys1750Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5250G>A,p.Lys1750=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.5251C>A,p.Arg1751=,sinonim,Likely benign,0,0.062,0.051
+BRCA1,c.5251C>T,p.Arg1751Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5252G>A,p.Arg1751Gln,missense,Benign,0,0.591,0.644
+BRCA1,c.5252G>C,p.Arg1751Pro,missense,Likely pathogenic,1,0.591,0.79
+BRCA1,c.5254G>C,p.Ala1752Pro,missense,Pathogenic/Likely pathogenic,1,0.745,0.777
+BRCA1,c.5255C>A,p.Ala1752Glu,missense,Pathogenic,1,0.737,0.859
+BRCA1,c.5256A>C,p.Ala1752=,sinonim,Likely benign,0,0.007,0.001
+BRCA1,c.5257A>G,p.Arg1753Gly,missense,Likely pathogenic,1,0.392,0.517
+BRCA1,c.5258G>C,p.Arg1753Thr,missense,Likely pathogenic,1,0.392,0.661
+BRCA1,c.5258G>T,p.Arg1753Ile,missense,Likely pathogenic,1,0.392,0.478
+BRCA1,c.5259A>C,p.Arg1753Ser,missense,Pathogenic,1,0.392,0.489
+BRCA1,c.5259A>G,p.Arg1753=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5259A>T,p.Arg1753Ser,missense,Likely pathogenic,1,0.392,0.489
+BRCA1,c.5260G>T,p.Glu1754Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.5262A>G,p.Glu1754=,sinonim,Likely benign,0,0.007,0.005
+BRCA1,c.5266C>T,p.Gln1756Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.5268G>A,p.Gln1756=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.5269G>T,p.Asp1757Tyr,missense,Likely benign,0,0.3,0.243
+BRCA1,c.5271C>G,p.Asp1757Glu,missense,Likely benign,0,0.13,0.098
+BRCA1,c.5271C>T,p.Asp1757=,sinonim,Likely benign,0,0.046,0.057
+BRCA1,c.5274A>G,p.Arg1758=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5274A>T,p.Arg1758Ser,missense,Likely benign,0,0.253,0.183
+BRCA1,c.5280C>A,p.Ile1760=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5282T>C,p.Phe1761Ser,missense,Pathogenic,1,0.448,0.612
+BRCA1,c.5282T>G,p.Phe1761Cys,missense,Likely pathogenic,1,0.448,0.642
+BRCA1,c.5286G>A,p.Arg1762=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.5289G>C,p.Gly1763=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5289G>T,p.Gly1763=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.5290C>T,p.Leu1764=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5291T>C,p.Leu1764Pro,missense,Pathogenic,1,0.487,0.815
+BRCA1,c.5292A>C,p.Leu1764=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5293G>T,p.Glu1765Ter,nonsense,Pathogenic,1,1.0,1.0
+BRCA1,c.5297T>A,p.Ile1766Asn,missense,Pathogenic/Likely pathogenic,1,0.29,0.577
+BRCA1,c.5297T>C,p.Ile1766Thr,missense,Likely pathogenic,1,0.29,0.541
+BRCA1,c.5297T>G,p.Ile1766Ser,missense,Pathogenic,1,0.29,0.589
+BRCA1,c.5301T>A,p.Cys1767Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5304C>T,p.Cys1768=,sinonim,Likely benign,0,0.032,0.034
+BRCA1,c.5307T>A,p.Tyr1769Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.5307T>G,p.Tyr1769Ter,nonsense,Pathogenic,1,0.997,0.998
+BRCA1,c.5309G>T,p.Gly1770Val,missense,Pathogenic,1,0.292,0.297
+BRCA1,c.5310G>A,p.Gly1770=,sinonim,Likely benign,0,0.004,0.001
+BRCA1,c.5310G>C,p.Gly1770=,sinonim,Likely benign,0,0.009,0.008
+BRCA1,c.5313C>A,p.Pro1771=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.5313C>T,p.Pro1771=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.5316C>T,p.Phe1772=,sinonim,Likely benign,0,0.003,0.003
+BRCA1,c.5319C>A,p.Thr1773=,sinonim,Likely benign,0,0.081,0.069
+BRCA1,c.5319C>G,p.Thr1773=,sinonim,Likely benign,0,0.081,0.069
+BRCA1,c.5319C>T,p.Thr1773=,sinonim,Likely benign,0,0.081,0.069
+BRCA1,c.5322C>T,p.Asn1774=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.5323A>G,p.Met1775Val,missense,Likely pathogenic,1,0.715,0.66
+BRCA1,c.5324T>A,p.Met1775Lys,missense,Pathogenic,1,0.715,0.922
+BRCA1,c.5324T>G,p.Met1775Arg,missense,Pathogenic,1,0.715,0.927
+BRCA1,c.5328C>G,p.Pro1776=,sinonim,Likely benign,0,0.058,0.052
+BRCA1,c.5328C>T,p.Pro1776=,sinonim,Likely benign,0,0.058,0.052
+BRCA1,c.5331A>T,p.Thr1777=,sinonim,Benign/Likely benign,0,0.001,0.003
+BRCA1,c.5332G>A,p.Asp1778Asn,missense,Pathogenic,1,0.897,0.798
+BRCA1,c.5332G>T,p.Asp1778Tyr,missense,Likely pathogenic,1,0.897,0.831
+BRCA1,c.5334T>C,p.Asp1778=,sinonim,Benign/Likely benign,0,0.13,0.11
+BRCA1,c.5335C>T,p.Gln1779Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5337A>C,p.Gln1779His,missense,Likely benign,0,0.469,0.336
+BRCA1,c.5337A>G,p.Gln1779=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5339T>A,p.Leu1780Gln,missense,Likely pathogenic,1,0.817,0.961
+BRCA1,c.5339T>C,p.Leu1780Pro,missense,Pathogenic/Likely pathogenic,1,0.817,0.937
+BRCA1,c.5339T>G,p.Leu1780Arg,missense,Likely pathogenic,1,0.817,0.902
+BRCA1,c.5340G>A,p.Leu1780=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5340G>T,p.Leu1780=,sinonim,Likely benign,0,0.002,0.003
+BRCA1,c.5341G>T,p.Glu1781Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.5345G>A,p.Trp1782Ter,nonsense,Pathogenic,1,0.99,0.999
+BRCA1,c.5346G>A,p.Trp1782Ter,nonsense,Pathogenic,1,0.99,0.999
+BRCA1,c.5347A>T,p.Met1783Leu,missense,Benign,0,0.74,0.568
+BRCA1,c.5351T>A,p.Val1784Glu,missense,Likely pathogenic,1,0.622,0.835
+BRCA1,c.5352A>G,p.Val1784=,sinonim,Likely benign,0,0.005,0.001
+BRCA1,c.5352A>T,p.Val1784=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.5353C>T,p.Gln1785Ter,nonsense,Pathogenic,1,0.992,0.998
+BRCA1,c.5356C>T,p.Leu1786=,sinonim,Likely benign,0,0.027,0.021
+BRCA1,c.5357T>C,p.Leu1786Pro,missense,Pathogenic,1,0.805,0.917
+BRCA1,c.5358G>A,p.Leu1786=,sinonim,Likely benign,0,0.013,0.006
+BRCA1,c.5358G>C,p.Leu1786=,sinonim,Likely benign,0,0.004,0.003
+BRCA1,c.5360G>A,p.Cys1787Tyr,missense,Likely pathogenic,1,0.925,0.966
+BRCA1,c.5362G>A,p.Gly1788Ser,missense,Likely pathogenic,1,0.877,0.542
+BRCA1,c.5362G>T,p.Gly1788Cys,missense,Likely pathogenic,1,0.877,0.894
+BRCA1,c.5363G>C,p.Gly1788Ala,missense,Likely pathogenic,1,0.877,0.635
+BRCA1,c.5363G>T,p.Gly1788Val,missense,Pathogenic,1,0.877,0.917
+BRCA1,c.5364T>A,p.Gly1788=,sinonim,Likely benign,0,0.019,0.012
+BRCA1,c.5365G>A,p.Ala1789Thr,missense,Likely pathogenic,1,0.805,0.68
+BRCA1,c.5366C>A,p.Ala1789Asp,missense,Likely pathogenic,1,0.805,0.954
+BRCA1,c.5366C>T,p.Ala1789Val,missense,Likely pathogenic,1,0.805,0.62
+BRCA1,c.5367T>C,p.Ala1789=,sinonim,Likely benign,0,0.027,0.021
+BRCA1,c.5370T>C,p.Ser1790=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.5373G>A,p.Val1791=,sinonim,Likely benign,0,0.002,0.004
+BRCA1,c.5376G>A,p.Val1792=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.5376G>C,p.Val1792=,sinonim,Likely benign,0,0.005,0.002
+BRCA1,c.5377A>T,p.Lys1793Ter,nonsense,Pathogenic,1,0.997,0.999
+BRCA1,c.5379G>A,p.Lys1793=,sinonim,Likely benign,0,0.217,0.187
+BRCA1,c.5379G>C,p.Lys1793Asn,missense,Likely benign,0,0.917,0.835
+BRCA1,c.5380G>T,p.Glu1794Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.5384T>G,p.Leu1795Arg,missense,Likely benign,0,0.239,0.395
+BRCA1,c.5385T>C,p.Leu1795=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.5387C>A,p.Ser1796Ter,nonsense,Pathogenic,1,0.986,0.999
+BRCA1,c.5387C>G,p.Ser1796Ter,nonsense,Pathogenic,1,0.986,0.999
+BRCA1,c.5388A>G,p.Ser1796=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.5388A>T,p.Ser1796=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.5390C>A,p.Ser1797Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5390C>G,p.Ser1797Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5391A>C,p.Ser1797=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5392T>A,p.Phe1798Ile,missense,Likely benign,0,0.221,0.193
+BRCA1,c.5394C>T,p.Phe1798=,sinonim,Likely benign,0,0.002,0.004
+BRCA1,c.5397C>A,p.Thr1799=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5397C>T,p.Thr1799=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5398C>A,p.Leu1800Ile,missense,Likely benign,0,0.135,0.066
+BRCA1,c.5406A>C,p.Thr1802=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5408G>C,p.Gly1803Ala,missense,Pathogenic/Likely pathogenic,1,0.354,0.285
+BRCA1,c.5409T>C,p.Gly1803=,sinonim,Benign/Likely benign,0,0.003,0.004
+BRCA1,c.5411T>A,p.Val1804Asp,missense,Benign,0,0.042,0.219
+BRCA1,c.5412C>T,p.Val1804=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5413C>T,p.His1805Tyr,missense,Likely benign,0,0.152,0.219
+BRCA1,c.5415C>T,p.His1805=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5418A>C,p.Pro1806=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5424G>C,p.Val1808=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5425G>T,p.Val1809Phe,missense,Likely pathogenic,1,0.636,0.498
+BRCA1,c.5426T>A,p.Val1809Asp,missense,Likely pathogenic,1,0.48,0.594
+BRCA1,c.5427T>A,p.Val1809=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5428G>T,p.Val1810Leu,missense,Likely benign,0,0.485,0.319
+BRCA1,c.5430G>A,p.Val1810=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5430G>C,p.Val1810=,sinonim,Likely benign,0,0.003,0.004
+BRCA1,c.5431C>T,p.Gln1811Ter,nonsense,Pathogenic,1,0.998,1.0
+BRCA1,c.5432A>C,p.Gln1811Pro,missense,Likely pathogenic,1,0.484,0.713
+BRCA1,c.5434C>G,p.Pro1812Ala,missense,Pathogenic/Likely pathogenic,1,0.233,0.496
+BRCA1,c.5436A>G,p.Pro1812=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5439T>A,p.Asp1813Glu,missense,Likely benign,0,0.436,0.369
+BRCA1,c.5439T>C,p.Asp1813=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5440G>A,p.Ala1814Thr,missense,Likely benign,0,0.467,0.57
+BRCA1,c.5444G>A,p.Trp1815Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.5445G>A,p.Trp1815Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.5446A>G,p.Thr1816Ala,missense,Likely benign,0,0.633,0.293
+BRCA1,c.5447C>G,p.Thr1816Arg,missense,Likely benign,0,0.68,0.554
+BRCA1,c.5448A>G,p.Thr1816=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5449G>T,p.Glu1817Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5451G>A,p.Glu1817=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5452G>A,p.Asp1818Asn,missense,Likely benign,0,0.253,0.45
+BRCA1,c.5453A>G,p.Asp1818Gly,missense,Pathogenic/Likely pathogenic,1,0.253,0.546
+BRCA1,c.5456A>G,p.Asn1819Ser,missense,Benign/Likely benign,0,0.041,0.032
+BRCA1,c.5457T>C,p.Asn1819=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.5460C>G,p.Gly1820=,sinonim,Likely benign,0,0.013,0.011
+BRCA1,c.5460C>T,p.Gly1820=,sinonim,Likely benign,0,0.013,0.011
+BRCA1,c.5463C>T,p.Phe1821=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5466T>C,p.His1822=,sinonim,Likely benign,0,0.01,0.013
+BRCA1,c.5467G>A,p.Ala1823Thr,missense,Pathogenic/Likely pathogenic,1,0.083,0.132
+BRCA1,c.5467G>C,p.Ala1823Pro,missense,Likely pathogenic,1,0.134,0.203
+BRCA1,c.5467G>T,p.Ala1823Ser,missense,Pathogenic,1,0.134,0.179
+BRCA1,c.5469A>C,p.Ala1823=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5469A>G,p.Ala1823=,sinonim,Likely benign,0,0.001,0.0
+BRCA1,c.5471T>A,p.Ile1824Asn,missense,Likely benign,0,0.361,0.781
+BRCA1,c.5472T>A,p.Ile1824=,sinonim,Likely benign,0,0.0,0.001
+BRCA1,c.5472T>C,p.Ile1824=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5473G>C,p.Gly1825Arg,missense,Likely benign,0,0.25,0.564
+BRCA1,c.5475G>A,p.Gly1825=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.5475G>T,p.Gly1825=,sinonim,Likely benign,0,0.003,0.002
+BRCA1,c.5476C>G,p.Gln1826Glu,missense,Likely benign,0,0.27,0.355
+BRCA1,c.5476C>T,p.Gln1826Ter,nonsense,Pathogenic,1,0.998,0.999
+BRCA1,c.5478G>A,p.Gln1826=,sinonim,Likely benign,0,0.003,0.005
+BRCA1,c.5478G>C,p.Gln1826His,missense,Benign,0,0.27,0.329
+BRCA1,c.5479A>T,p.Met1827Leu,missense,Benign,0,0.124,0.109
+BRCA1,c.5484T>A,p.Cys1828Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.5484T>C,p.Cys1828=,sinonim,Likely benign,0,0.031,0.03
+BRCA1,c.5486A>G,p.Glu1829Gly,missense,Likely benign,0,0.612,0.475
+BRCA1,c.5487G>A,p.Glu1829=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5488G>T,p.Ala1830Ser,missense,Likely pathogenic,1,0.927,0.748
+BRCA1,c.5491C>T,p.Pro1831Ser,missense,Likely benign,0,0.331,0.373
+BRCA1,c.5492C>T,p.Pro1831Leu,missense,Likely benign,0,0.321,0.501
+BRCA1,c.5493T>C,p.Pro1831=,sinonim,Likely benign,0,0.006,0.005
+BRCA1,c.5496G>A,p.Val1832=,sinonim,Likely benign,0,0.008,0.004
+BRCA1,c.5497G>A,p.Val1833Met,missense,Pathogenic/Likely pathogenic,1,0.817,0.627
+BRCA1,c.5498T>G,p.Val1833Gly,missense,Likely pathogenic,1,0.817,0.962
+BRCA1,c.5502C>T,p.Thr1834=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5503C>A,p.Arg1835=,sinonim,Likely benign,0,0.004,0.004
+BRCA1,c.5503C>T,p.Arg1835Ter,nonsense,Pathogenic,1,0.97,0.993
+BRCA1,c.5506G>T,p.Glu1836Ter,nonsense,Pathogenic,1,0.996,1.0
+BRCA1,c.5508G>A,p.Glu1836=,sinonim,Likely benign,0,0.009,0.006
+BRCA1,c.5509T>A,p.Trp1837Arg,missense,Pathogenic/Likely pathogenic,1,0.893,0.926
+BRCA1,c.5509T>C,p.Trp1837Arg,missense,Pathogenic,1,0.893,0.926
+BRCA1,c.5509T>G,p.Trp1837Gly,missense,Pathogenic,1,0.893,0.915
+BRCA1,c.5510G>A,p.Trp1837Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.5511G>A,p.Trp1837Ter,nonsense,Pathogenic,1,0.999,0.999
+BRCA1,c.5511G>C,p.Trp1837Cys,missense,Pathogenic/Likely pathogenic,1,0.893,0.902
+BRCA1,c.5511G>T,p.Trp1837Cys,missense,Pathogenic/Likely pathogenic,1,0.893,0.902
+BRCA1,c.5513T>A,p.Val1838Glu,missense,Pathogenic,1,0.846,0.933
+BRCA1,c.5513T>G,p.Val1838Gly,missense,Likely pathogenic,1,0.846,0.968
+BRCA1,c.5514G>T,p.Val1838=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5515T>C,p.Leu1839=,sinonim,Likely benign,0,0.001,0.003
+BRCA1,c.5516T>C,p.Leu1839Ser,missense,Pathogenic,1,0.931,0.924
+BRCA1,c.5520C>T,p.Asp1840=,sinonim,Likely benign,0,0.088,0.072
+BRCA1,c.5521A>C,p.Ser1841Arg,missense,Likely pathogenic,1,0.718,0.757
+BRCA1,c.5522G>A,p.Ser1841Asn,missense,Likely pathogenic,1,0.718,0.593
+BRCA1,c.5522G>T,p.Ser1841Ile,missense,Likely pathogenic,1,0.718,0.779
+BRCA1,c.5523T>C,p.Ser1841=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5523T>G,p.Ser1841Arg,missense,Pathogenic,1,0.624,0.713
+BRCA1,c.5524G>C,p.Val1842Leu,missense,Likely benign,0,0.281,0.3
+BRCA1,c.5526A>G,p.Val1842=,sinonim,Likely benign,0,0.009,0.001
+BRCA1,c.5527G>C,p.Ala1843Pro,missense,Likely pathogenic,1,0.682,0.786
+BRCA1,c.5528C>A,p.Ala1843Glu,missense,Likely pathogenic,1,0.696,0.881
+BRCA1,c.5529A>C,p.Ala1843=,sinonim,Likely benign,0,0.002,0.001
+BRCA1,c.5529A>G,p.Ala1843=,sinonim,Likely benign,0,0.002,0.002
+BRCA1,c.5531T>G,p.Leu1844Arg,missense,Benign,0,0.417,0.421
+BRCA1,c.5532C>A,p.Leu1844=,sinonim,Likely benign,0,0.007,0.002
+BRCA1,c.5532C>T,p.Leu1844=,sinonim,Likely benign,0,0.007,0.002
+BRCA1,c.5535C>A,p.Tyr1845Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5535C>G,p.Tyr1845Ter,nonsense,Pathogenic,1,0.995,0.999
+BRCA1,c.5535C>T,p.Tyr1845=,sinonim,Likely benign,0,0.05,0.044
+BRCA1,c.5536C>T,p.Gln1846Ter,nonsense,Pathogenic,1,0.997,1.0
+BRCA1,c.5537A>G,p.Gln1846Arg,missense,Likely benign,0,0.199,0.208
+BRCA1,c.5538G>A,p.Gln1846=,sinonim,Likely benign,0,0.004,0.002
+BRCA1,c.5538G>T,p.Gln1846His,missense,Likely benign,0,0.338,0.293
+BRCA1,c.5540G>C,p.Cys1847Ser,missense,Likely benign,0,0.805,0.83
+BRCA1,c.5541C>A,p.Cys1847Ter,nonsense,Pathogenic,1,0.994,1.0
+BRCA1,c.5541C>T,p.Cys1847=,sinonim,Likely benign,0,0.008,0.003
+BRCA1,c.5542C>T,p.Gln1848Ter,nonsense,Pathogenic,1,0.999,1.0
+BRCA1,c.5543A>G,p.Gln1848Arg,missense,Likely benign,0,0.218,0.159
+BRCA1,c.5544G>A,p.Gln1848=,sinonim,Benign/Likely benign,0,0.002,0.002
+BRCA1,c.5545G>A,p.Glu1849Lys,missense,Likely benign,0,0.343,0.41
+BRCA1,c.5545G>T,p.Glu1849Ter,nonsense,Likely pathogenic,1,0.996,1.0
+BRCA1,c.5547G>A,p.Glu1849=,sinonim,Likely benign,0,0.009,0.007
+BRCA1,c.5548C>T,p.Leu1850=,sinonim,Likely benign,0,0.004,0.009
+BRCA1,c.5550G>A,p.Leu1850=,sinonim,Likely benign,0,0.004,0.009
+BRCA1,c.5550G>C,p.Leu1850=,sinonim,Likely benign,0,0.004,0.009
+BRCA1,c.5553C>T,p.Asp1851=,sinonim,Likely benign,0,0.001,0.001
+BRCA1,c.5556C>G,p.Thr1852=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5556C>T,p.Thr1852=,sinonim,Likely benign,0,0.001,0.002
+BRCA1,c.5557T>A,p.Tyr1853Asn,missense,Likely pathogenic,1,0.15,0.422
+BRCA1,c.5557T>C,p.Tyr1853His,missense,Likely pathogenic,1,0.15,0.401
+BRCA1,c.5558A>C,p.Tyr1853Ser,missense,Likely pathogenic,1,0.15,0.334
+BRCA1,c.5558A>G,p.Tyr1853Cys,missense,Pathogenic/Likely pathogenic,1,0.15,0.573
+BRCA1,c.5559C>A,p.Tyr1853Ter,nonsense,Pathogenic,1,0.985,1.0
+BRCA1,c.5559C>G,p.Tyr1853Ter,nonsense,Pathogenic,1,0.985,1.0
+BRCA1,c.5561T>C,p.Leu1854Pro,missense,Likely pathogenic,1,0.582,0.816
+BRCA1,c.5562G>A,p.Leu1854=,sinonim,Likely benign,0,0.0,0.002
+BRCA1,c.5562G>C,p.Leu1854=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5565A>C,p.Ile1855=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5566C>T,p.Pro1856Ser,missense,Likely benign,0,0.063,0.123
+BRCA1,c.5568C>A,p.Pro1856=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5568C>G,p.Pro1856=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5572A>C,p.Ile1858Leu,missense,Benign,0,0.144,0.112
+BRCA1,c.5574C>T,p.Ile1858=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5576C>G,p.Pro1859Arg,missense,Benign,0,0.044,0.187
+BRCA1,c.5577C>T,p.Pro1859=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5585A>T,p.His1862Leu,missense,Benign/Likely benign,0,0.136,0.222
+BRCA1,c.5586C>T,p.His1862=,sinonim,Likely benign,0,0.0,0.0
+BRCA1,c.5591G>A,p.Ter1864=,sinonim,Likely benign,0,0.001,0.002
