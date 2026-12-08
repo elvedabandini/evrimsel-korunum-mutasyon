@@ -1,0 +1,167 @@
+/*
+  ADIM 5 (web sürümü) — stil.css
+  Sayfanın görünümü: beyaz arka plan, mavi vurgu rengi, sade akademik tema.
+  Renkler Streamlit sürümündeki .streamlit/config.toml ile aynı.
+*/
+
+:root {
+  --ana-renk: #257de0;          /* düğmeler, grafik çizgisi */
+  --ana-renk-koyu: #1c6bc4;
+  --yazi: #191919;
+  --soluk-yazi: #5b6472;        /* etiketler, açıklamalar */
+  --ikinci-arka-plan: #f5f7fa;  /* yazı kutuları, tablo başlıkları */
+  --cizgi: #e3e7ed;
+  --vurgu-arka-plan: #e3eefb;   /* tür tablosunda mutasyonun sütunu */
+  --yazi-tipi: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sabit-yazi-tipi: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--yazi);
+  font-family: var(--yazi-tipi);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sayfa { max-width: 760px; margin: 0 auto; padding: 48px 20px 56px; }
+
+h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.01em; }
+h2 { font-size: 1.45rem; line-height: 1.3; margin: 0 0 4px; }
+p { margin: 0 0 12px; }
+a { color: var(--ana-renk); }
+
+/* --- Seçim düğmeleri (gen, giriş türü) --- */
+.secenekler { border: 0; padding: 0; margin: 20px 0 0; min-width: 0; }
+.secenekler legend { font-size: 0.875rem; color: var(--soluk-yazi); padding: 0; margin-bottom: 6px; }
+.secenekler label { display: inline-flex; align-items: center; gap: 7px; margin: 0 22px 6px 0; cursor: pointer; }
+input[type="radio"] { accent-color: var(--ana-renk); width: 16px; height: 16px; margin: 0; }
+
+/* --- Yazı kutuları ve düğmeler --- */
+.form { margin-top: 20px; }
+.etiket { display: block; font-size: 0.875rem; color: var(--soluk-yazi); margin: 14px 0 6px; }
+.yan-yana { display: flex; gap: 8px; }
+.yan-yana.ortala { align-items: center; flex-wrap: wrap; gap: 6px 12px; }
+.ipucu { font-size: 0.825rem; color: var(--soluk-yazi); margin: 6px 0 0; }
+.yan-yana .ipucu { margin: 0; }
+
+input[type="text"], textarea, select {
+  font: inherit;
+  color: inherit;
+  background: var(--ikinci-arka-plan);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+input[type="text"] { flex: 1; min-width: 0; font-family: var(--sabit-yazi-tipi); }
+textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  font-family: var(--sabit-yazi-tipi);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+select { min-width: 220px; max-width: 100%; }
+input[type="text"]:focus, textarea:focus, select:focus { outline: none; border-color: var(--ana-renk); background: #ffffff; }
+
+button {
+  font: inherit;
+  border-radius: 8px;
+  padding: 8px 16px;
+  border: 1px solid #cfd5dd;
+  background: #ffffff;
+  color: var(--yazi);
+  cursor: pointer;
+}
+button:hover { border-color: var(--ana-renk); color: var(--ana-renk); }
+.ana-dugme { background: var(--ana-renk); border-color: var(--ana-renk); color: #ffffff; }
+.ana-dugme:hover { background: var(--ana-renk-koyu); border-color: var(--ana-renk-koyu); color: #ffffff; }
+.alt-dugme { margin-top: 10px; }
+
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible {
+  outline: 2px solid var(--ana-renk);
+  outline-offset: 2px;
+}
+
+/* --- Mesaj kutuları --- */
+.mesaj { margin-top: 20px; padding: 12px 16px; border-radius: 8px; }
+.mesaj.hata { background: #fdeceb; color: #8a1c13; }
+.mesaj.bilgi { background: #e8f1fc; color: #12467f; }
+.mesaj.basari { background: #e7f5ec; color: #1d5b32; }
+.mesaj.uyari { background: #fff5dc; color: #6a4b00; }
+.yukleniyor { color: var(--soluk-yazi); margin-top: 20px; }
+
+hr { border: 0; border-top: 1px solid var(--cizgi); margin: 28px 0; }
+
+/* --- Mutasyon ayrıntısı --- */
+.alt-baslik { color: var(--soluk-yazi); font-size: 0.9rem; margin: 0 0 18px; }
+.olcumler { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
+.olcum-ad { font-size: 0.875rem; color: var(--soluk-yazi); }
+.olcum-deger { font-size: 2rem; line-height: 1.25; }
+.olcum-not { font-size: 0.78rem; color: var(--soluk-yazi); }
+.cumleler { padding-left: 20px; margin: 0 0 20px; }
+.cumleler li { margin-bottom: 4px; }
+.kutu-baslik { margin: 22px 0 8px; }
+.kaydirma { overflow-x: auto; }
+
+/* 6 türün amino asit tablosu */
+.tur-tablosu { border-collapse: collapse; }
+.tur-tablosu th, .tur-tablosu td { padding: 3px 7px; text-align: center; }
+.tur-tablosu thead th { font-size: 11px; font-weight: 400; color: var(--soluk-yazi); }
+.tur-tablosu tbody th { text-align: left; font-weight: 400; padding-right: 12px; white-space: nowrap; }
+.tur-tablosu td { font-family: var(--sabit-yazi-tipi); font-size: 15px; }
+.tur-tablosu .vurgu { background: var(--vurgu-arka-plan); font-weight: 700; }
+
+/* Birden fazla mutasyon bulunduğunda özet tablo */
+.ozet-baslik { margin-top: 28px; }
+.ozet-tablosu { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-bottom: 4px; }
+.ozet-tablosu th, .ozet-tablosu td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--cizgi); white-space: nowrap; }
+.ozet-tablosu th { background: var(--ikinci-arka-plan); font-weight: 600; }
+.ozet-tablosu .sayi { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* --- Korunum grafiği --- */
+.grafik { position: relative; margin: 0; }
+.grafik svg { display: block; }
+.izgara { stroke: #ebeef2; stroke-width: 1; }
+.eksen-cizgi { stroke: #b9c0c9; stroke-width: 1; }
+.eksen-yazi { fill: var(--soluk-yazi); font-size: 11px; font-family: var(--yazi-tipi); }
+.eksen-baslik { fill: var(--soluk-yazi); font-size: 12px; font-family: var(--yazi-tipi); }
+.korunum-cizgisi { fill: none; stroke: var(--ana-renk); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.mutasyon-isareti { stroke: var(--yazi); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.gezinme-cizgisi { stroke: #9aa3ae; stroke-width: 1; }
+.gezinme-noktasi { fill: var(--ana-renk); stroke: #ffffff; stroke-width: 2; }
+.gezinme-alani { fill: transparent; cursor: crosshair; touch-action: pan-y; }
+.grafik-ipucu {
+  position: absolute;
+  pointer-events: none;
+  background: #ffffff;
+  border: 1px solid #d5dae1;
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(25, 25, 25, 0.08);
+}
+
+/* --- Açıklama ve alt bilgi --- */
+.aciklama { margin-top: 32px; border: 1px solid var(--cizgi); border-radius: 8px; padding: 10px 16px; }
+.aciklama summary { cursor: pointer; }
+.aciklama ul { margin: 10px 0 4px; padding-left: 20px; }
+.aciklama li { margin-bottom: 4px; }
+.alt-bilgi { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--cizgi); font-size: 0.8rem; color: var(--soluk-yazi); }
+.alt-bilgi p { margin-bottom: 6px; }
+
+/* --- Telefon ekranı --- */
+@media (max-width: 560px) {
+  .sayfa { padding: 28px 16px 40px; }
+  h1 { font-size: 1.6rem; }
+  .olcumler { grid-template-columns: 1fr; gap: 8px; }
+  .olcum-deger { font-size: 1.6rem; }
+}
