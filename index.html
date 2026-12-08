@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <!--
   ADIM 5 (web sürümü) — index.html
-  Web sitesinin sayfası: başlık, seçim düğmeleri, yazı kutuları ve sonuçların
-  gösterileceği boş alan. Sayfanın görünümü web/stil.css'te, çalışma mantığı
-  web/uygulama.js'te.
+  Web sitesinin sayfası: başlık, bilgi girilen kart ve sonuçların gösterileceği
+  boş alan. Görünüm web/stil.css'te, çalışma mantığı web/uygulama.js'te.
 -->
 <html lang="tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
   <title>Evrimsel Korunum ile Mutasyon Risk Analizi</title>
   <meta name="description" content="HBB ve BRCA1 genlerindeki tek nükleotid değişimlerinin zararlı olma olasılığını evrimsel korunuma dayalı bir Random Forest modeliyle tahmin eden TÜBİTAK araştırma projesi.">
   <link rel="icon" href="data:,">
@@ -17,52 +17,64 @@
 </head>
 <body>
   <main class="sayfa">
-    <h1>Evrimsel Korunum ile Mutasyon Risk Analizi</h1>
-    <p>HBB ve BRCA1 genlerindeki tek nükleotid değişimlerinin zararlı olma olasılığını
-      tahmin eder. Tahmin, 6 memeli türündeki evrimsel korunuma dayanan bir Random Forest
-      modeliyle (Model A) yapılır.</p>
+    <header class="giris">
+      <h1>Evrimsel Korunum ile Mutasyon Risk Analizi</h1>
+      <p>HBB ve BRCA1 genlerindeki tek nükleotid değişimlerinin zararlı olma olasılığını
+        tahmin eder. Tahmin, 6 memeli türündeki evrimsel korunuma dayanan bir Random Forest
+        modeliyle (Model A) yapılır.</p>
+    </header>
 
-    <!-- 1) Gen seçimi -->
-    <fieldset class="secenekler">
-      <legend>Gen</legend>
-      <label><input type="radio" name="gen" value="HBB" checked> HBB — hemoglobin beta (NM_000518.5, 147 amino asit)</label>
-      <label><input type="radio" name="gen" value="BRCA1"> BRCA1 (NM_007294.4, 1863 amino asit)</label>
-    </fieldset>
+    <!-- Bilgi girilen kart -->
+    <section class="kart giris-karti" aria-label="Mutasyon bilgisi">
+      <div class="secimler">
+        <!-- 1) Gen seçimi -->
+        <fieldset class="secim">
+          <legend>Gen</legend>
+          <div class="segmentler">
+            <label class="segment"><input type="radio" name="gen" value="HBB" checked><span>HBB</span></label>
+            <label class="segment"><input type="radio" name="gen" value="BRCA1"><span>BRCA1</span></label>
+          </div>
+          <p id="gen-notu" class="not">Hemoglobin beta geni (NM_000518.5), 147 amino asit</p>
+        </fieldset>
 
-    <!-- 2) Giriş türü seçimi -->
-    <fieldset class="secenekler">
-      <legend>Giriş türü</legend>
-      <label><input type="radio" name="giris" value="ad" checked> Mutasyon adı</label>
-      <label><input type="radio" name="giris" value="dizi"> DNA dizisi</label>
-    </fieldset>
-
-    <!-- 3a) Mutasyon adı girişi -->
-    <form id="ad-formu" class="form" autocomplete="off">
-      <label class="etiket" for="mutasyon-adi">Mutasyon (c. gösterimi)</label>
-      <div class="yan-yana">
-        <input id="mutasyon-adi" type="text" spellcheck="false" aria-describedby="ad-ipucu">
-        <button type="submit" class="ana-dugme">Göster</button>
+        <!-- 2) Giriş türü seçimi -->
+        <fieldset class="secim">
+          <legend>Giriş türü</legend>
+          <div class="segmentler">
+            <label class="segment"><input type="radio" name="giris" value="ad" checked><span>Mutasyon adı</span></label>
+            <label class="segment"><input type="radio" name="giris" value="dizi"><span>DNA dizisi</span></label>
+          </div>
+        </fieldset>
       </div>
-      <p id="ad-ipucu" class="ipucu">Örnek: c.181T&gt;G, kodlayan dizinin 181. harfinin T'den G'ye değişmesi.</p>
-    </form>
 
-    <!-- 3b) DNA dizisi girişi -->
-    <form id="dizi-formu" class="form" autocomplete="off" hidden>
-      <div class="yan-yana ortala">
-        <button type="button" id="ornek-dizi">Örnek dizi yükle</button>
-        <span class="ipucu">İnsan dizisine biri zararlı, biri zararsız iki mutasyon ekler.</span>
-      </div>
-      <label class="etiket" for="dizi">Kodlayan DNA dizisi (CDS)</label>
-      <textarea id="dizi" rows="7" spellcheck="false"
-        placeholder="ATG ile başlayıp stop kodonuyla biten dizi. FASTA başlığı (>...) olabilir."></textarea>
-      <button type="submit" class="ana-dugme alt-dugme">Analiz et</button>
-    </form>
+      <!-- 3a) Mutasyon adı girişi -->
+      <form id="ad-formu" class="form" autocomplete="off">
+        <label class="etiket" for="mutasyon-adi">Mutasyon (c. gösterimi)</label>
+        <div class="satir">
+          <input id="mutasyon-adi" type="text" spellcheck="false" autocapitalize="off" aria-describedby="ad-ipucu">
+          <button type="submit" class="dugme ana-dugme">Analiz et</button>
+        </div>
+        <p id="ad-ipucu" class="not">Örnek: c.181T&gt;G, kodlayan dizinin 181. harfinin T'den G'ye değişmesi.</p>
+      </form>
+
+      <!-- 3b) DNA dizisi girişi -->
+      <form id="dizi-formu" class="form" autocomplete="off" hidden>
+        <label class="etiket" for="dizi">Kodlayan DNA dizisi (CDS)</label>
+        <textarea id="dizi" rows="6" spellcheck="false" autocapitalize="off" aria-describedby="dizi-ipucu"
+          placeholder="ATG ile başlayıp stop kodonuyla biten dizi. FASTA başlığı (>...) olabilir."></textarea>
+        <div class="satir dugmeler">
+          <button type="button" id="ornek-dizi" class="dugme ikinci-dugme">Örnek dizi yükle</button>
+          <button type="submit" class="dugme ana-dugme">Analiz et</button>
+        </div>
+        <p id="dizi-ipucu" class="not">Örnek dizi, insan dizisine biri zararlı, biri zararsız iki mutasyon ekler.</p>
+      </form>
+    </section>
 
     <!-- 4) Mesajlar ve sonuçlar (uygulama.js doldurur) -->
     <div id="mesaj" class="mesaj" role="status" hidden></div>
-    <section id="sonuc" aria-live="polite"></section>
+    <div id="sonuc" aria-live="polite"></div>
 
-    <details class="aciklama">
+    <details class="kart aciklama">
       <summary>Risk skoru nasıl hesaplanıyor?</summary>
       <ul>
         <li>İnsan, şempanze, fare, inek, domuz ve at dizileri kodon düzeyinde hizalandı.</li>
