@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!--
+  ADIM 5 (web sürümü) — index.html
+  Web sitesinin sayfası: başlık, seçim düğmeleri, yazı kutuları ve sonuçların
+  gösterileceği boş alan. Sayfanın görünümü web/stil.css'te, çalışma mantığı
+  web/uygulama.js'te.
+-->
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evrimsel Korunum ile Mutasyon Risk Analizi</title>
+  <meta name="description" content="HBB ve BRCA1 genlerindeki tek nükleotid değişimlerinin zararlı olma olasılığını evrimsel korunuma dayalı bir Random Forest modeliyle tahmin eden TÜBİTAK araştırma projesi.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="web/stil.css">
+  <script src="web/uygulama.js" defer></script>
+</head>
+<body>
+  <main class="sayfa">
+    <h1>Evrimsel Korunum ile Mutasyon Risk Analizi</h1>
+    <p>HBB ve BRCA1 genlerindeki tek nükleotid değişimlerinin zararlı olma olasılığını
+      tahmin eder. Tahmin, 6 memeli türündeki evrimsel korunuma dayanan bir Random Forest
+      modeliyle (Model A) yapılır.</p>
+
+    <!-- 1) Gen seçimi -->
+    <fieldset class="secenekler">
+      <legend>Gen</legend>
+      <label><input type="radio" name="gen" value="HBB" checked> HBB — hemoglobin beta (NM_000518.5, 147 amino asit)</label>
+      <label><input type="radio" name="gen" value="BRCA1"> BRCA1 (NM_007294.4, 1863 amino asit)</label>
+    </fieldset>
+
+    <!-- 2) Giriş türü seçimi -->
+    <fieldset class="secenekler">
+      <legend>Giriş türü</legend>
+      <label><input type="radio" name="giris" value="ad" checked> Mutasyon adı</label>
+      <label><input type="radio" name="giris" value="dizi"> DNA dizisi</label>
+    </fieldset>
+
+    <!-- 3a) Mutasyon adı girişi -->
+    <form id="ad-formu" class="form" autocomplete="off">
+      <label class="etiket" for="mutasyon-adi">Mutasyon (c. gösterimi)</label>
+      <div class="yan-yana">
+        <input id="mutasyon-adi" type="text" spellcheck="false" aria-describedby="ad-ipucu">
+        <button type="submit" class="ana-dugme">Göster</button>
+      </div>
+      <p id="ad-ipucu" class="ipucu">Örnek: c.181T&gt;G, kodlayan dizinin 181. harfinin T'den G'ye değişmesi.</p>
+    </form>
+
+    <!-- 3b) DNA dizisi girişi -->
+    <form id="dizi-formu" class="form" autocomplete="off" hidden>
+      <div class="yan-yana ortala">
+        <button type="button" id="ornek-dizi">Örnek dizi yükle</button>
+        <span class="ipucu">İnsan dizisine biri zararlı, biri zararsız iki mutasyon ekler.</span>
+      </div>
+      <label class="etiket" for="dizi">Kodlayan DNA dizisi (CDS)</label>
+      <textarea id="dizi" rows="7" spellcheck="false"
+        placeholder="ATG ile başlayıp stop kodonuyla biten dizi. FASTA başlığı (>...) olabilir."></textarea>
+      <button type="submit" class="ana-dugme alt-dugme">Analiz et</button>
+    </form>
+
+    <!-- 4) Mesajlar ve sonuçlar (uygulama.js doldurur) -->
+    <div id="mesaj" class="mesaj" role="status" hidden></div>
+    <section id="sonuc" aria-live="polite"></section>
+
+    <details class="aciklama">
+      <summary>Risk skoru nasıl hesaplanıyor?</summary>
+      <ul>
+        <li>İnsan, şempanze, fare, inek, domuz ve at dizileri kodon düzeyinde hizalandı.</li>
+        <li>Her pozisyon için diğer 5 türün kaçında insanla aynı amino asidin olduğu (korunum)
+          ve mutant amino asidin başka bir türde bulunup bulunmadığı hesaplandı.</li>
+        <li>Random Forest modeli, ClinVar'da zararlı ya da zararsız olduğu bilinen 3.143
+          mutasyonla eğitildi.</li>
+        <li>Skor 0 ile 1 arasında: 0,7 ve üstü yüksek, 0,3–0,7 orta, 0,3'ün altı düşük risk.</li>
+        <li>Missense mutasyonlarda, model eğitimde görmediği mutasyonlarda AUC 0,87 başarı
+          gösterdi (çapraz doğrulama).</li>
+      </ul>
+    </details>
+
+    <footer class="alt-bilgi">
+      <p>Bu araç bir TÜBİTAK araştırma projesi kapsamında geliştirildi. Sonuçlar araştırma
+        amaçlıdır; tıbbi tanı ya da tedavi kararı için kullanılamaz.</p>
+      <p>Kodlar ve veriler:
+        <a href="https://github.com/elvedabandini/evrimsel-korunum-mutasyon">github.com/elvedabandini/evrimsel-korunum-mutasyon</a></p>
+    </footer>
+  </main>
+</body>
+</html>
